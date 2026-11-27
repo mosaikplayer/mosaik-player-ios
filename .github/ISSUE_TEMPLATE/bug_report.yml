@@ -1,0 +1,88 @@
+name: Bug report
+description: Something in Mosaik does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. This issue is public: do not include Plex tokens, passwords, server addresses or account email addresses, and check screenshots for them.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what did the app do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. …
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Video playback
+        - Music
+        - Photos
+        - Library browsing or search
+        - Sign-in, profiles or servers
+        - Sync or caches
+        - Settings
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version and build
+      description: Shown in TestFlight, for example 1.0 (2).
+    validations:
+      required: true
+  - type: input
+    id: ios-version
+    attributes:
+      label: iOS version
+      placeholder: "26.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: iPhone model
+      placeholder: iPhone 17 Pro
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Media details (playback problems only)
+      description: Container, video and audio format, resolution, HDR or Dolby Vision, subtitles. Does it happen with every file or only some?
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Optional. Drag files here.
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed Plex tokens, server addresses and personal data from this report and its attachments.
+          required: true

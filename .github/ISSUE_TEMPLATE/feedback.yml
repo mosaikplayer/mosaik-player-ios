@@ -1,0 +1,27 @@
+name: Feedback
+description: Tell us what could be better in Mosaik.
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public: do not include Plex tokens, passwords, server addresses or account email addresses.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would make it better?
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version and build
+      description: Shown in TestFlight, for example 1.0 (2).
+    validations:
+      required: false
