@@ -10,7 +10,7 @@ Mosaik is an iOS app that plays media from your own Plex Media Server. This poli
 
 ## Who is responsible
 
-Steffen Klein
+Steffen Klein<br>
 Email: [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org)
 
 ## Summary
