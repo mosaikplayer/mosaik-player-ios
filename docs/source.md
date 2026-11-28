@@ -23,6 +23,12 @@ FFmpeg is built without GPL, non-free or version-3 parts and is shipped as separ
 
 ## Source code as used in Mosaik
 
-For each Mosaik build, the source of these components exactly as built into the app, including Mosaik's changes, the build scripts and the license texts, will be published as a download under [Releases](https://github.com/mosaikplayer/mosaik-player-ios/releases). No archive has been published yet. Until then, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org) to request it.
+For each Mosaik build, the source of these components exactly as built into the app, including Mosaik's changes, the build scripts and the license texts, is published as a download under [Releases](https://github.com/mosaikplayer/mosaik-player-ios/releases).
+
+| Mosaik build | Source archive | SHA-256 |
+| --- | --- | --- |
+| 1.0 (1) | [mosaik-source-1.0-1.tar.gz](https://github.com/mosaikplayer/mosaik-player-ios/releases/tag/source-1.0-1) | `1e2919dbefe8fa83da602012763795f991d93b4f163614090764f7f9985ea49b` |
+
+Each archive contains build instructions in `README-SOURCE.txt`. If the archive for your build is missing, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org).
 
 The table shows the components of the current build; each source archive carries the list for its own build.
