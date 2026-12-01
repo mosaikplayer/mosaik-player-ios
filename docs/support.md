@@ -23,7 +23,3 @@ Issues and discussions are public. Do not post Plex tokens, passwords, server ad
 If you cannot use GitHub, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org). Security problems: see the [security policy](https://github.com/mosaikplayer/mosaik-player-ios/security/policy).
 
 Mosaik is an independent app and is not affiliated with Plex. For problems with your Plex server or Plex account, use [Plex support](https://support.plex.tv/).
-
----
-
-[Impressum]({{ "/impressum/" | relative_url }}) · [Datenschutz / Privacy]({{ "/privacy/" | relative_url }})

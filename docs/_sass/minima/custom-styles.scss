@@ -1,0 +1,14 @@
+// Minima draws the phone menu button with Font Awesome, which this site does
+// not load (see _includes/footer.html). Draw it with plain characters instead.
+.site-nav .menu-icon::before {
+  font-family: $base-font-family;
+  font-weight: normal;
+}
+
+.site-nav #nav-trigger ~ label[for=nav-trigger] .menu-icon::before {
+  content: "\2630";
+}
+
+.site-nav #nav-trigger:checked ~ label[for=nav-trigger] .menu-icon::before {
+  content: "\2715";
+}

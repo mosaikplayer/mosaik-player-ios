@@ -55,7 +55,3 @@ Steffen Klein, address as above
 Mosaik is an independent app and is not affiliated with Plex, Inc. This legal notice covers the Mosaik app, this website and the [mosaikplayer/mosaik-player-ios](https://github.com/mosaikplayer/mosaik-player-ios) repository.
 
 How Mosaik handles your data is described in the [privacy policy]({{ "/privacy/" | relative_url }}).
-
----
-
-[Impressum]({{ "/impressum/" | relative_url }}) · [Datenschutz / Privacy]({{ "/privacy/" | relative_url }})

@@ -32,7 +32,3 @@ For each Mosaik build, the source of these components exactly as built into the 
 Each archive contains build instructions in `README-SOURCE.txt`. If the archive for your build is missing, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org).
 
 The table shows the components of the current build; each source archive carries the list for its own build.
-
----
-
-[Impressum]({{ "/impressum/" | relative_url }}) · [Datenschutz / Privacy]({{ "/privacy/" | relative_url }})

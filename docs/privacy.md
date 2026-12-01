@@ -175,7 +175,3 @@ You also have the right to lodge a complaint with a data protection supervisory 
 ## 10. Changes
 
 Changes are published on this page with a new effective date. Earlier versions remain visible in the [page history](https://github.com/mosaikplayer/mosaik-player-ios/commits/main/docs/privacy.md).
-
----
-
-[Impressum]({{ "/impressum/" | relative_url }}) · [Datenschutz / Privacy]({{ "/privacy/" | relative_url }})

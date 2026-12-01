@@ -1,4 +1,28 @@
 title: Mosaik
 description: An iOS player for your own Plex Media Server
-theme: jekyll-theme-minimal
 permalink: pretty
+
+# Minima 3 from GitHub, pinned to a commit. GitHub Pages' built-in minima is
+# 2.5, which has no dark skin.
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  skin: dark
+  nav_pages:
+    - support.md
+    - source.md
+    - privacy.md
+    - impressum.md
+  hide_site_feed_link: true
+
+# Pages render their own headings, so they use the plain layout instead of
+# minima's "page" layout, which would repeat the title as a heading.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: base
