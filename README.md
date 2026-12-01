@@ -4,7 +4,8 @@ Mosaik is an iOS app for browsing and playing the movies, series, music, photos 
 
 This repository is Mosaik's public home. The app's own source code is not here.
 
-- [Privacy policy](https://mosaikplayer.github.io/mosaik-player-ios/privacy/)
+- [Privacy policy / Datenschutzerklärung](https://mosaikplayer.github.io/mosaik-player-ios/privacy/)
+- [Impressum / Legal notice](https://mosaikplayer.github.io/mosaik-player-ios/impressum/)
 - [Support](https://mosaikplayer.github.io/mosaik-player-ios/support/)
 - [Report a bug or send feedback](https://github.com/mosaikplayer/mosaik-player-ios/issues/new/choose)
 - [Questions and ideas](https://github.com/mosaikplayer/mosaik-player-ios/discussions)

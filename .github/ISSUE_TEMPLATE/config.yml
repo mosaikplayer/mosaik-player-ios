@@ -6,3 +6,6 @@ contact_links:
   - name: Privacy policy
     url: https://mosaikplayer.github.io/mosaik-player-ios/privacy/
     about: How Mosaik handles your data.
+  - name: Impressum / Legal notice
+    url: https://mosaikplayer.github.io/mosaik-player-ios/impressum/
+    about: Who provides Mosaik and how to reach them.
