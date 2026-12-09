@@ -4,8 +4,8 @@ contact_links:
     url: https://github.com/mosaikplayer/mosaik-player-ios/discussions
     about: Ask a question or suggest an idea in Discussions.
   - name: Privacy policy
-    url: https://mosaikplayer.github.io/mosaik-player-ios/privacy/
+    url: https://mosaikplayer.app/privacy/
     about: How Mosaik handles your data.
   - name: Impressum / Legal notice
-    url: https://mosaikplayer.github.io/mosaik-player-ios/impressum/
+    url: https://mosaikplayer.app/impressum/
     about: Who provides Mosaik and how to reach them.
