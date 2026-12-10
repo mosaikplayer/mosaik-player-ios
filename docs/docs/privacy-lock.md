@@ -1,0 +1,37 @@
+---
+title: Privacy and app lock
+description: How to lock a profile, and what Mosaik keeps on the iPhone.
+---
+
+## Lock a profile
+
+Under **Settings › Privacy**, each profile can be locked. All three switches are off at first.
+
+| Setting | What it does |
+| --- | --- |
+| Face ID or Touch ID | Unlocks the profile with the iPhone's sensor. |
+| Passcode | Unlocks the profile with a passcode of 4 or 6 digits. |
+| Privacy blur | Hides the app's content in the app switcher. |
+
+- With both Face ID or Touch ID and a passcode on, Mosaik asks for both, one after the other.
+- The lock returns when you leave the app.
+- After five wrong passcodes, Mosaik makes you wait before the next try, from 30 seconds up to 15 minutes.
+
+A forgotten passcode cannot be reset.
+{: .note .warning}
+
+Without the passcode, the only way back is to delete the profile and set it up again. Your Plex server and its libraries are not affected.
+
+## What stays on the iPhone
+
+- **Sign-in:** the Plex sign-in of each profile is stored in the iOS Keychain, on this device only. It is not synced to other devices.
+- **Passcode:** Mosaik stores a protected check value, not the passcode itself.
+- **Library data and settings:** stored per profile on the iPhone. See [Sync and storage](/docs/sync/).
+
+Deleting a profile removes all of this from the iPhone.
+
+## What leaves the iPhone
+
+Mosaik talks only to Plex and to the Plex servers you connect it to. It has no analytics, no advertising and no server run by the developer. The [privacy policy](/privacy/) lists the details.
+
+Connections that Mosaik finds by itself are encrypted. An unencrypted connection is used only when you enter such an address under **Settings › Server Info › Custom Address** and confirm it.

@@ -1,6 +1,21 @@
 ---
 title: Support
 layout: support
+description: How to report a bug, send feedback, or reach the developer.
+faq_title: Common questions
+faq:
+  - q: The player says "Direct Play unavailable". What can I do?
+    a: "Mosaik plays only the original file and never asks the server to convert it. The message names the reason the server gave. A movie split into several files is not supported. See [Playback](/docs/playback/)."
+  - q: Video stutters or does not start when I am away from home.
+    a: "Open **Settings › Server Info**. If the connection is **Relay**, Plex limits its bandwidth. Set up remote access on your Plex server, or enter the server's address under **Custom Address**."
+  - q: Filters or search miss items.
+    a: "They use the library data on the iPhone. Open **Settings › Library Sync › Metadata Sync** and check that a sync has finished, or tap **Run Now**."
+  - q: Mosaik does not find my server at home.
+    a: "Check that Mosaik may use the local network: iOS **Settings › Privacy & Security › Local Network**. If the server is still not found, enter its address under **Settings › Server Info › Custom Address**."
+  - q: I forgot the passcode of a profile.
+    a: "A passcode cannot be reset. Delete the profile and set it up again. See [Privacy and app lock](/docs/privacy-lock/)."
+  - q: How do I sign out?
+    a: "Delete the profile under **Settings › Manage Profiles**. This removes its sign-in and cached data from the iPhone."
 ---
 
 ## Report a bug or send feedback

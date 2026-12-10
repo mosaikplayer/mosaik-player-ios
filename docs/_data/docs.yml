@@ -1,3 +1,10 @@
-- items:
-    - { title: Documentation, url: /docs/ }
+- title: Guide
+  items:
+    - { title: Getting started, url: /docs/ }
+    - { title: Libraries and browsing, url: /docs/libraries/ }
+    - { title: Playback, url: /docs/playback/ }
+    - { title: Sync and storage, url: /docs/sync/ }
+    - { title: Privacy and app lock, url: /docs/privacy-lock/ }
+- title: Legal
+  items:
     - { title: Open-Source Components, url: /source/ }
