@@ -7,9 +7,14 @@ baseurl: ""
 permalink: pretty
 
 brand:
-  logo: /assets/site/logo.png
+  logo: /assets/site/logo-light.svg
+  logo_dark: /assets/site/logo-dark.svg
   favicon: /assets/site/favicon.png
   apple_touch_icon: /assets/site/apple-touch-icon.png
+
+# Loaded after the theme: the accent color.
+extra_css:
+  - /assets/site/site.css
 
 # The theme, pinned to a commit. Its README lists every setting.
 remote_theme: mosaikplayer/jekyll-theme-mosaik@9767445dd8f7d12160912f25a78ad77d92b7eadb

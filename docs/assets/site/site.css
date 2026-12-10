@@ -1,0 +1,9 @@
+/* Mosaik's accent: the app's standard blue, darkened in light mode so that
+   links pass WCAG AA on white. */
+:root { --color-accent: #0066CC; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --color-accent: #0A84FF; }
+}
+
+:root[data-theme="dark"] { --color-accent: #0A84FF; }
