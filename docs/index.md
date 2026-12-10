@@ -16,9 +16,17 @@ features:
     text: |
       Movies, Series, Music, Photos and Videos each have their own tab. Open one library, or all libraries of a kind at once.
 
-      - Grid sizes from Tiny to Large, or a list
       - Sorting, filters, search and an A–Z bar
       - Collections, playlists and an Explore page with shelves such as Continue Watching
+    screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
+  - title: Covers as large as you like
+    text: |
+      Choose how much you see at once. The view button offers four grid sizes and a list.
+
+      - Tiny shows four covers in a row, Small three, Medium two and Large one
+      - List shows one title per row
+      - In landscape, more covers fit in each row
+      - Each tab remembers its size, separately for the library, collections, playlists and search results
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: A player that feels at home on iOS
     text: |
