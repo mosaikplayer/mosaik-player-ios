@@ -69,7 +69,7 @@ body:
     id: media
     attributes:
       label: Media details (playback problems only)
-      description: Container, video and audio format, resolution, HDR or Dolby Vision, subtitles. Does it happen with every file or only some?
+      description: Container, video and audio format, resolution, HDR, subtitles. Does it happen with every file or only some?
     validations:
       required: false
   - type: textarea

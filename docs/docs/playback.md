@@ -35,7 +35,6 @@ The player has no speed control, no sleep timer and no button to skip intros or 
 
 - Mosaik saves your audio and subtitle choice to Plex. In a series, the language choice also applies to later episodes.
 - Subtitles can be text, such as SRT or ASS, or images, such as PGS or VobSub. They can be inside the file or separate files.
-- Dolby Vision, Dolby Atmos and DTS:X are handled automatically. There are no settings for them.
 
 ### Black bars
 
