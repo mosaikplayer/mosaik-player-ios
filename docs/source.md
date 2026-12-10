@@ -1,8 +1,8 @@
 ---
 title: Open-Source Components
+layout: docs
+nav: docs
 ---
-
-# Open-Source Components
 
 Mosaik plays video with open-source software. The app lists these components and their full license texts under Settings › Open Source Licenses.
 

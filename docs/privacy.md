@@ -1,5 +1,7 @@
 ---
 title: Datenschutzerklärung / Privacy Policy
+heading: false
+lang: de
 ---
 
 # Datenschutzerklärung {#deutsch}
@@ -90,6 +92,8 @@ Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu b
 
 ---
 
+<div lang="en" markdown="1">
+
 # Privacy Policy {#english}
 
 The German text above is the legally binding version. This is a translation.
@@ -175,3 +179,5 @@ You also have the right to lodge a complaint with a data protection supervisory 
 ## 10. Changes
 
 Changes are published on this page with a new effective date. Earlier versions remain visible in the [page history](https://github.com/mosaikplayer/mosaik-player-ios/commits/main/docs/privacy.md).
+
+</div>

@@ -1,8 +1,7 @@
 ---
 title: Support
+layout: support
 ---
-
-# Support
 
 ## Report a bug or send feedback
 

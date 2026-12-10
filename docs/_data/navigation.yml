@@ -1,0 +1,7 @@
+main:
+  - { id: features, title: Features,      url: / }
+  - { id: docs,     title: Documentation, url: /docs/ }
+  - { id: support,  title: Support,       url: /support/ }
+footer:
+  - { title: Impressum, url: /impressum/ }
+  - { title: Privacy,   url: /privacy/ }

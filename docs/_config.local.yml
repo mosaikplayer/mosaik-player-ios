@@ -1,0 +1,4 @@
+# Local builds only: use the theme from a checkout next to this repository
+# instead of downloading the pinned commit. See the Gemfile.
+remote_theme: false
+theme: jekyll-theme-mosaik

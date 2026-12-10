@@ -1,5 +1,7 @@
 ---
 title: Impressum / Legal Notice
+heading: false
+lang: de
 ---
 
 # Impressum {#deutsch}
@@ -30,6 +32,8 @@ Informationen zum Datenschutz stehen in der [Datenschutzerklärung]({{ "/privacy
 
 ---
 
+<div lang="en" markdown="1">
+
 # Legal Notice {#english}
 
 The German text above is the legally binding version. This is a translation.
@@ -55,3 +59,5 @@ Steffen Klein, address as above
 Mosaik is an independent app and is not affiliated with Plex, Inc. This legal notice covers the Mosaik app, this website and the [mosaikplayer/mosaik-player-ios](https://github.com/mosaikplayer/mosaik-player-ios) repository.
 
 How Mosaik handles your data is described in the [privacy policy]({{ "/privacy/" | relative_url }}).
+
+</div>
