@@ -1,96 +1,99 @@
 ---
 title: Mosaik
 layout: home
-description: "Mosaik is an iPhone app for your whole Plex library: movies, series, music, photos and videos from your own Plex Media Server."
+description: "Mosaik is an independent iPhone app for the movies, series, music, photos and other videos on your own Plex Media Server, with profiles you can lock."
 hero:
   icon: true
-  headline: Your whole Plex library in one app
-  tagline: Movies, series, music, photos and videos from your own Plex Media Server, on your iPhone.
-  note: In beta testing on TestFlight. Coming to the App Store. Requires iOS 26 on iPhone.
+  headline: "Movies, series, music and photos from your own Plex server"
+  tagline: "Every library in one iPhone app. Choose your tile size, and give each person a profile they can lock."
+  note: "In beta on TestFlight, coming to the App Store. For iPhone with iOS 26 or later."
   screenshots:
     - { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
     - { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
     - { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 features:
-  - title: Every library in five tabs
+  - title: "Every kind of media in its own tab"
     text: |
-      Movies, Series, Music, Photos and Videos each have their own tab. Open one library, or all libraries of a kind at once.
+      Movies, Series, Music, Photos and Videos each have their own tab. The Videos tab is for other videos, such as home videos. Open one library, or all libraries of one kind at once, such as All Movies.
 
-      - Sorting, filters, search and an A–Z bar
-      - Collections, playlists and an Explore page with shelves such as Continue Watching
+      - Shelves such as Continue Watching and Recently Added
+      - Sort, filter and search, with an A–Z bar
+      - Collections and playlists from your Plex server
+      - Reorder or hide tabs
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Make it look your way
+  - title: "Choose your tile size and your look"
     text: |
-      Choose how much you see at once, and how the app looks.
+      Pick Tiny, Small, Medium or Large tiles, from four in a row to one, or a list. Colors, type and app icon are up to you.
 
-      - Four grid sizes, from Tiny with four covers in a row to Large with one, or a list
-      - Each tab remembers its size, separately for the library, collections, playlists and search results
-      - Dark, light or system theme, with nine accent colors or one of your own
-      - Regular, serif or rounded type, and three page backgrounds in the dark theme
-      - Three app icons, and tabs in the order you choose
+      - Each tab remembers its size for the library, collections, playlists and search
+      - Light, dark or system theme
+      - Nine accent colors, or a color of your own
+      - Regular, serif or rounded type, and three app icons
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: A player that feels at home on iOS
+  - title: "Keep watching when you leave the app"
     text: |
-      Video continues when you leave the app: in Picture in Picture, as sound in the background, and with controls on the Lock Screen and in Control Center.
+      Your video continues in Picture in Picture, or as sound in the background. Its controls appear on the Lock Screen and in Control Center.
 
-      - Pinch to zoom, and Full and Max picture sizes that leave out black bars stored in the video
-      - Audio tracks and subtitles, as text or as images
-      - Preview pictures while you move through the timeline
-      - Swipe down to keep watching in a miniplayer while you browse
+      - Fill the screen without black bars stored in the video
+      - Pinch to zoom, then drag to move the picture
+      - Audio tracks, and subtitles as text or images
+      - The next episode starts by itself
+      - Swipe down to a miniplayer and keep browsing
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Your music library, with lyrics and stations
+  - title: "Your music, with lyrics and stations"
     text: |
-      Browse by genre, artist, album or song, or start from Explore with your recently played and favorite music.
+      Music has its own tab and player. Browse by genre, artist, album or song, or start from your recently played and favorite music.
 
-      - Stations that continue with matching songs
-      - Timed lyrics that follow the song; tap a line to jump there
-      - A play queue, star ratings and AirPlay or Bluetooth output
-      - Audiobooks resume where you stopped, in libraries that store track progress
+      - Start a station from a song, album or artist
+      - Timed lyrics follow the song; tap a line to jump
+      - Play queue, star ratings, and AirPlay or Bluetooth output
+      - Audiobooks resume where you stopped, if the library stores progress
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Your photos on a timeline
+  - title: "Your photos on a timeline"
     text: |
-      Photos and videos are grouped by year, month and day, with a year bar to jump through the years.
+      Photos and videos are grouped by year, month and day. A year bar jumps to any year.
 
-      - Zoom, swipe and play videos in the viewer
-      - Details with camera, lens and exposure, and a map of where the photo was taken
+      - Pinch to zoom and swipe to the next photo
+      - Videos play in the viewer
+      - Camera, lens and exposure details
+      - A map for photos with a location
       - Favorites, collections and playlists
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: A profile for everyone
+  - title: "A profile for each person"
     text: |
-      A profile is one Plex user on one server with the libraries you choose. Switch between profiles from any tab.
+      A profile is one Plex user on one server, with the libraries you pick. Switch profiles from any tab.
 
       - Plex Home users, with their PIN where one is set
-      - Each profile has its own settings, look and tab order
-      - Lock a profile with Face ID or Touch ID, a passcode, or both
+      - Add profiles for other users or other servers
+      - Each profile keeps its own settings, theme, tab order and lock
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Privacy settings for each profile
+  - title: "Lock any profile with Face ID or a passcode"
     text: |
-      Under Settings › Privacy, each profile can be locked and hidden from view. All options are off until you turn them on.
+      Each profile has its own privacy options under Settings › Privacy. All are off until you turn them on.
 
-      - Face ID or Touch ID unlocks the profile with the iPhone's sensor
-      - A passcode of 4 or 6 digits, alone or together with Face ID or Touch ID
+      - Face ID or Touch ID, a 4- or 6-digit passcode, or both
       - Privacy blur hides the app's content in the app switcher
-      - The lock returns when you leave the app
-      - After five wrong passcodes, Mosaik makes you wait before the next try
+      - The lock returns whenever you leave the app
+      - After five wrong passcodes, Mosaik makes you wait
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
-  title: Built for your own server
-  lead: Mosaik talks to Plex and to your Plex servers, and to nothing else.
+  title: "Built for your own server"
+  lead: "Mosaik talks only to Plex and to the Plex servers you connect it to."
   items:
-    - { title: No tracking, text: "No analytics, no advertising and no server run by the developer." }
-    - { title: Sign-in on Plex, text: "You sign in on Plex's own page. Mosaik never sees your Plex password." }
-    - { title: Stays on your iPhone, text: "Sign-ins are kept in the iOS Keychain on this device only." }
-    - { title: Original files, text: "Mosaik plays the file as it is on your server. The server does not convert anything." }
-    - { title: Resume everywhere, text: "Progress is reported to your Plex server, so other Plex apps continue where you stopped." }
-    - { title: Saved to Plex, text: "Ratings, playlists, collections and your audio and subtitle choice are stored on your Plex server." }
-faq_title: Questions
+    - { title: "No tracking", text: "Mosaik has no analytics, no advertising and no server run by the developer." }
+    - { title: "Password stays with Plex", text: "You sign in on Plex's own page, and Mosaik never sees your password." }
+    - { title: "Sign-in stays on this iPhone", text: "Each profile's sign-in is kept in the iOS Keychain and is not synced." }
+    - { title: "Original files", text: "Mosaik plays the original file and never asks your server to convert it." }
+    - { title: "Continue in another app", text: "Mosaik reports your position to your Plex server, so another app can continue from there." }
+    - { title: "Saved on your server", text: "Mosaik saves ratings, playlists, collections, and audio and subtitle choices to your Plex server." }
+faq_title: "Questions"
 faq:
-  - q: What do I need to use Mosaik?
+  - q: "What do I need?"
     a: "An iPhone with iOS 26 or later, a Plex account, and a Plex Media Server that this account can access. See [Getting started](/docs/)."
-  - q: Is Mosaik made by Plex?
+  - q: "Is Mosaik made by Plex?"
     a: "No. Mosaik is an independent app and is not affiliated with or endorsed by Plex."
-  - q: Does Mosaik collect data about me?
-    a: "No. The app sends no data to the developer. The [privacy policy](/privacy/) lists what the app sends to Plex and what it stores on the iPhone."
-  - q: Can I download media for offline playback?
-    a: "No. Mosaik plays from your server. Without a connection you can still browse the library data that is already on the iPhone."
+  - q: "Does Mosaik collect data about me?"
+    a: "The app itself sends no data to the developer. During the TestFlight beta, Apple gives the developer crash reports, usage information and any feedback you send. The [privacy policy](/privacy/) has the details."
+  - q: "Can I download media to play offline?"
+    a: "No. Mosaik plays from your server. Without a connection, you can still browse the library data already on your iPhone."
 ---
