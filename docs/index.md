@@ -1,11 +1,11 @@
 ---
 title: Mosaik
 layout: home
-description: Mosaik is an iPhone app for browsing and playing the movies, series, music, photos and videos on your own Plex Media Server.
+description: "Mosaik is an iPhone app for your whole Plex library: movies, series, music, photos and videos from your own Plex Media Server."
 hero:
   icon: true
-  headline: Your Plex library, played from the original file
-  tagline: Mosaik is an iPhone app for the movies, series, music, photos and videos on your own Plex Media Server.
+  headline: Your whole Plex library in one app
+  tagline: Movies, series, music, photos and videos from your own Plex Media Server, on your iPhone.
   note: In beta testing on TestFlight. Coming to the App Store. Requires iOS 26 on iPhone.
   screenshots:
     - { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
@@ -14,37 +14,55 @@ hero:
 features:
   - title: Every library in five tabs
     text: |
-      Movies, Series, Music, Photos and Videos each have their own tab. Open one library or all libraries of a kind at once.
+      Movies, Series, Music, Photos and Videos each have their own tab. Open one library, or all libraries of a kind at once.
 
       - Grid sizes from Tiny to Large, or a list
       - Sorting, filters, search and an A–Z bar
       - Collections, playlists and an Explore page with shelves such as Continue Watching
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Video without transcoding
+  - title: A player that feels at home on iOS
     text: |
-      Mosaik plays the original file from your server and decodes it on the iPhone. The server does not convert anything.
+      Video continues when you leave the app: in Picture in Picture, as sound in the background, and with controls on the Lock Screen and in Control Center.
 
+      - Pinch to zoom, and Full and Max picture sizes that leave out black bars stored in the video
       - Audio tracks and subtitles, as text or as images
-      - Pinch to zoom, and a Full and Max picture size that leaves out black bars stored in the video
-      - Picture in Picture, background audio and Lock Screen controls
+      - Preview pictures while you move through the timeline
+      - Swipe down to keep watching in a miniplayer while you browse
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Music and photos too
+  - title: Your music library, with lyrics and stations
     text: |
-      Play albums, songs and stations with a queue, lyrics and star ratings. Browse photos on a timeline by year, month and day.
+      Browse by genre, artist, album or song, or start from Explore with your recently played and favorite music.
 
-      - Timed lyrics that follow the song
-      - Photo details with camera, lens and a map
-      - Favorites and playlists for photos
+      - Stations that continue with matching songs
+      - Timed lyrics that follow the song; tap a line to jump there
+      - A play queue, star ratings and AirPlay or Bluetooth output
+      - Audiobooks resume where you stopped, in libraries that store track progress
+    screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
+  - title: Your photos on a timeline
+    text: |
+      Photos and videos are grouped by year, month and day, with a year bar to jump through the years.
+
+      - Zoom, swipe and play videos in the viewer
+      - Details with camera, lens and exposure, and a map of where the photo was taken
+      - Favorites, collections and playlists
+    screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
+  - title: A profile for everyone
+    text: |
+      A profile is one Plex user on one server with the libraries you choose. Switch between profiles from any tab.
+
+      - Plex Home users, with their PIN where one is set
+      - Each profile has its own settings, look and tab order
+      - Lock a profile with Face ID or Touch ID, a passcode, or both
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
   title: Built for your own server
   lead: Mosaik talks to Plex and to your Plex servers, and to nothing else.
   items:
     - { title: No tracking, text: "No analytics, no advertising and no server run by the developer." }
-    - { title: Profiles, text: "Each profile has its own Plex user, server, libraries, settings and caches." }
-    - { title: App lock, text: "Protect a profile with Face ID or Touch ID, a passcode, or both." }
+    - { title: Original files, text: "Mosaik plays the file as it is on your server. The server does not convert anything." }
     - { title: Resume everywhere, text: "Progress is reported to your Plex server, so other Plex apps continue where you stopped." }
     - { title: Fast browsing, text: "Library data and artwork are synced to the iPhone, so grids, filters and search respond at once." }
+    - { title: Stays on your iPhone, text: "Sign-ins are kept in the iOS Keychain on this device only." }
     - { title: Your look, text: "Dark or light theme, accent color, font style, tab order and three app icons." }
 faq_title: Questions
 faq:
