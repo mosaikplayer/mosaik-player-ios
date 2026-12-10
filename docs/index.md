@@ -19,14 +19,15 @@ features:
       - Sorting, filters, search and an A–Z bar
       - Collections, playlists and an Explore page with shelves such as Continue Watching
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
-  - title: Covers as large as you like
+  - title: Make it look your way
     text: |
-      Choose how much you see at once. The view button offers four grid sizes and a list.
+      Choose how much you see at once, and how the app looks.
 
-      - Tiny shows four covers in a row, Small three, Medium two and Large one
-      - List shows one title per row
-      - In landscape, more covers fit in each row
+      - Four grid sizes, from Tiny with four covers in a row to Large with one, or a list
       - Each tab remembers its size, separately for the library, collections, playlists and search results
+      - Dark, light or system theme, with nine accent colors or one of your own
+      - Regular, serif or rounded type, and three page backgrounds in the dark theme
+      - Three app icons, and tabs in the order you choose
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: A player that feels at home on iOS
     text: |
@@ -67,11 +68,11 @@ grid:
   lead: Mosaik talks to Plex and to your Plex servers, and to nothing else.
   items:
     - { title: No tracking, text: "No analytics, no advertising and no server run by the developer." }
+    - { title: Sign-in on Plex, text: "You sign in on Plex's own page. Mosaik never sees your Plex password." }
+    - { title: Stays on your iPhone, text: "Sign-ins are kept in the iOS Keychain on this device only." }
     - { title: Original files, text: "Mosaik plays the file as it is on your server. The server does not convert anything." }
     - { title: Resume everywhere, text: "Progress is reported to your Plex server, so other Plex apps continue where you stopped." }
-    - { title: Fast browsing, text: "Library data and artwork are synced to the iPhone, so grids, filters and search respond at once." }
-    - { title: Stays on your iPhone, text: "Sign-ins are kept in the iOS Keychain on this device only." }
-    - { title: Your look, text: "Dark or light theme, accent color, font style, tab order and three app icons." }
+    - { title: Saved to Plex, text: "Ratings, playlists, collections and your audio and subtitle choice are stored on your Plex server." }
 faq_title: Questions
 faq:
   - q: What do I need to use Mosaik?
