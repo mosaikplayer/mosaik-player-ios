@@ -63,13 +63,20 @@ features:
       - Each profile has its own settings, look and tab order
       - Lock a profile with Face ID or Touch ID, a passcode, or both
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
+  - title: Private by design
+    text: |
+      Mosaik talks only to Plex and to the Plex servers you connect. Nothing goes to the developer.
+
+      - No analytics, no advertising and no server run by the developer
+      - You sign in on Plex's own page; Mosaik never sees your Plex password
+      - Sign-ins stay in the iOS Keychain on this iPhone and are not synced to other devices
+      - Connections that Mosaik finds by itself are encrypted
+      - Privacy blur hides the app's content in the app switcher
+    screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
   title: Built for your own server
-  lead: Mosaik talks to Plex and to your Plex servers, and to nothing else.
+  lead: Mosaik plays what is on your Plex server and saves your changes back to it.
   items:
-    - { title: No tracking, text: "No analytics, no advertising and no server run by the developer." }
-    - { title: Sign-in on Plex, text: "You sign in on Plex's own page. Mosaik never sees your Plex password." }
-    - { title: Stays on your iPhone, text: "Sign-ins are kept in the iOS Keychain on this device only." }
     - { title: Original files, text: "Mosaik plays the file as it is on your server. The server does not convert anything." }
     - { title: Resume everywhere, text: "Progress is reported to your Plex server, so other Plex apps continue where you stopped." }
     - { title: Saved to Plex, text: "Ratings, playlists, collections and your audio and subtitle choice are stored on your Plex server." }
