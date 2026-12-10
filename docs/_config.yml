@@ -12,7 +12,7 @@ brand:
   apple_touch_icon: /assets/site/apple-touch-icon.png
 
 # The theme, pinned to a commit. Its README lists every setting.
-remote_theme: mosaikplayer/jekyll-theme-mosaik@7d6b39af3ea01624c04d2b2a21eebb7db57d87d1
+remote_theme: mosaikplayer/jekyll-theme-mosaik@9767445dd8f7d12160912f25a78ad77d92b7eadb
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
