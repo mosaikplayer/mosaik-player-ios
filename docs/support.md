@@ -17,7 +17,7 @@ faq_de:
     a: "Lösche das Profil unter **Einstellungen › Profile verwalten**. Das entfernt die Anmeldung und die gespeicherten Daten vom iPhone."
 faq_en:
   - q: The player says "Direct Play unavailable". What can I do?
-    a: "Mosaik plays only the original file and never asks the server to convert it. The message names the reason the server gave. A movie split into several files is not supported. See [Playback](/docs/playback/)."
+    a: "Mosaik starts every video with the original file. The message names the reason why that did not work. A movie split into several files is not supported. Once a video plays, **Video Quality** in the player's **…** menu can let your server convert it to a lower quality."
   - q: Video stutters or does not start when I am away from home.
     a: "Open **Settings › Server Info**. If the connection is **Relay**, Plex limits its bandwidth. Set up remote access on your Plex server, or enter the server's address under **Custom Address**."
   - q: Filters or search miss items.
