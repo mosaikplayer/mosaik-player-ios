@@ -2,8 +2,20 @@
 title: Support
 layout: support
 description: How to report a bug, send feedback, or reach the developer.
-faq_title: Common questions
-faq:
+heading: false
+lang: de
+faq_de:
+  - q: Das Video stockt oder startet unterwegs nicht.
+    a: "Öffne **Einstellungen › Server-Info**. Steht dort **Relay**, begrenzt Plex die Bandbreite. Richte auf deinem Plex-Server den Fernzugriff ein oder trage unter **Eigene Adresse** die Adresse des Servers ein."
+  - q: Filter oder Suche finden nicht alles.
+    a: "Beide nutzen die Mediathek-Daten auf dem iPhone. Öffne **Einstellungen › Mediathek-Sync › Metadaten-Sync** und prüfe, ob ein Sync abgeschlossen ist, oder tippe auf **Jetzt starten**."
+  - q: Mosaik findet meinen Server zu Hause nicht.
+    a: "Prüfe, ob Mosaik das lokale Netzwerk nutzen darf: iOS-**Einstellungen › Datenschutz & Sicherheit › Lokales Netzwerk**. Wird der Server trotzdem nicht gefunden, trage seine Adresse unter **Einstellungen › Server-Info › Eigene Adresse** ein."
+  - q: Ich habe den Code eines Profils vergessen.
+    a: "Ein Code lässt sich nicht zurücksetzen. Lösche das Profil und richte es neu ein."
+  - q: Wie melde ich mich ab?
+    a: "Lösche das Profil unter **Einstellungen › Profile verwalten**. Das entfernt die Anmeldung und die gespeicherten Daten vom iPhone."
+faq_en:
   - q: The player says "Direct Play unavailable". What can I do?
     a: "Mosaik plays only the original file and never asks the server to convert it. The message names the reason the server gave. A movie split into several files is not supported. See [Playback](/docs/playback/)."
   - q: Video stutters or does not start when I am away from home.
@@ -17,6 +29,46 @@ faq:
   - q: How do I sign out?
     a: "Delete the profile under **Settings › Manage Profiles**. This removes its sign-in and cached data from the iPhone."
 ---
+
+# Support {#deutsch}
+
+[Deutsch](#deutsch) · [English](#english)
+
+Fehler melden, Feedback senden oder den Entwickler erreichen.
+
+## Fehler melden oder Feedback senden
+
+Nutze die Formulare im [Issue-Tracker](https://github.com/mosaikplayer/mosaik-player-ios/issues/new/choose). Du brauchst dafür ein kostenloses GitHub-Konto. Fragen und Ideen passen gut in die [Discussions](https://github.com/mosaikplayer/mosaik-player-ios/discussions). Du kannst auf Deutsch oder Englisch schreiben.
+
+Eine gute Fehlermeldung enthält:
+
+- was du getan hast, was passiert ist und was du erwartet hast;
+- App-Version und Build (in Mosaik unter **Einstellungen › Über Mosaik**), deine iOS-Version und dein iPhone-Modell;
+- bei Problemen mit der Wiedergabe: die Art der Datei (Container, Video- und Audioformat, Auflösung) und ob es bei jeder Datei passiert oder nur bei einigen.
+
+## Was du nie veröffentlichen solltest
+
+Issues und Discussions sind öffentlich. Veröffentliche keine Plex-Tokens, Passwörter, Serveradressen oder E-Mail-Adressen von Konten und keine Screenshots, die so etwas zeigen.
+
+## Anderer Kontakt
+
+Wenn du GitHub nicht nutzen kannst, schreib an [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org). Für Sicherheitsprobleme gilt die [Security Policy](https://github.com/mosaikplayer/mosaik-player-ios/security/policy).
+
+Mosaik ist eine unabhängige App und steht in keiner Verbindung zu Plex. Bei Problemen mit deinem Plex-Server oder Plex-Konto hilft der [Support von Plex](https://support.plex.tv/).
+
+## Häufige Fragen
+
+{% include theme/faq.html items=page.faq_de %}
+
+---
+
+<div class="prose" lang="en" markdown="1">
+
+# Support {#english}
+
+[Deutsch](#deutsch) · [English](#english)
+
+How to report a bug, send feedback, or reach the developer.
 
 ## Report a bug or send feedback
 
@@ -37,3 +89,9 @@ Issues and discussions are public. Do not post Plex tokens, passwords, server ad
 If you cannot use GitHub, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org). Security problems: see the [security policy](https://github.com/mosaikplayer/mosaik-player-ios/security/policy).
 
 Mosaik is an independent app and is not affiliated with Plex. For problems with your Plex server or Plex account, use [Plex support](https://support.plex.tv/).
+
+## Common questions
+
+{% include theme/faq.html items=page.faq_en %}
+
+</div>
