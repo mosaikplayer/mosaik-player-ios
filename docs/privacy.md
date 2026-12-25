@@ -8,7 +8,7 @@ lang: de
 
 [Deutsch](#deutsch) · [English](#english)
 
-Stand: 10. Dezember 2026
+Stand: 25. Dezember 2026
 
 Diese Datenschutzerklärung gilt für die iOS-App Mosaik, diese Website und die Kontaktwege zum Entwickler. Mosaik spielt Medien von Ihrem eigenen Plex Media Server ab.
 
@@ -24,7 +24,7 @@ Ein Datenschutzbeauftragter ist nicht benannt, weil keine Pflicht dazu besteht.
 
 ## 2. Überblick
 
-Mosaik hat keine Analyse-, Tracking- oder Werbefunktionen und keinen Server des Entwicklers. Die App sendet dem Entwickler keine Daten. Die App spricht nur mit Plex und mit den Plex-Servern, mit denen Sie sie verbinden. Diese Website setzt keine Cookies und lädt keine Inhalte von Dritten. Sie speichert in Ihrem Browser nur dann einen Wert, wenn Sie selbst zwischen heller und dunkler Darstellung umschalten (Abschnitt 3).
+Mosaik hat keine Analyse-, Tracking- oder Werbefunktionen und keinen Server des Entwicklers. Die App sendet dem Entwickler keine Daten. Die App verbindet sich mit Plex und mit den Plex-Servern, die Sie auswählen. Manche Bilder und Videos lädt sie von anderen Servern, auf die Plex oder Ihr Plex-Server verweist. Wenn Sie Fotos ansehen, sendet sie die darin gespeicherten Aufnahmeorte automatisch an Apple, um Ortsnamen und Karten anzuzeigen (Abschnitt 4). Diese Website setzt keine Cookies und lädt keine Inhalte von Dritten. Sie speichert in Ihrem Browser nur dann einen Wert, wenn Sie selbst zwischen heller und dunkler Darstellung umschalten (Abschnitt 3).
 
 Personenbezogene Daten erhält der Entwickler nur, wenn Sie ihm schreiben, ein Problem auf GitHub melden oder die App über TestFlight testen (Abschnitte 5 bis 7).
 
@@ -44,23 +44,36 @@ Die Speicherung ist nach § 25 Abs. 2 Nr. 2 TDDDG ohne Einwilligung zulässig, w
 
 ### Daten, die die App sendet
 
-- **Anmeldung bei Plex.** Zur Anmeldung kontaktiert die App Plex (`plex.tv`, `clients.plex.tv`) und öffnet die Anmeldeseite von Plex (`app.plex.tv`). Plex erhält, was ein Plex-Client üblicherweise sendet: eine zufällig erzeugte Client-Kennung, Name und Version der App, den Gerätetyp (iPhone) und die iOS-Version. Ihr Plex-Passwort geben Sie nur auf der Seite von Plex ein; Mosaik sieht es nie. Nach der Anmeldung fragt die App bei Plex die Benutzer und Server Ihres Kontos ab.
-- **Ihre Plex-Server.** Die App sendet Anfragen an die Plex Media Server, die Sie auswählen, um Bibliotheken anzuzeigen, Medien abzuspielen und Wiedergabefortschritt, Gesehen-Status, Bewertungen und Playlist-Änderungen zu speichern. Diese Server betreiben Sie selbst oder die Person, die sie mit Ihnen teilt.
-- **Bilder.** Cover und andere Bilder lädt die App von Ihrem Plex-Server. Manche Bildadressen, die der Server liefert, verweisen auf andere Server, etwa die Bildserver von Plex; die App lädt diese Bilder dann von dort.
+- **Anmeldung bei Plex.** Zur Anmeldung kontaktiert die App Plex (`plex.tv`, `clients.plex.tv`) und öffnet die Anmeldeseite von Plex (`app.plex.tv`). Plex erhält, was ein Plex-Client üblicherweise sendet: eine zufällig erzeugte Client-Kennung, Name und Version der App, den Gerätetyp (iPhone) und das Betriebssystem (iOS). Ihr Plex-Passwort geben Sie nur auf der Seite von Plex ein; Mosaik sieht es nie. Die PIN eines geschützten Plex-Home-Benutzers geben Sie in Mosaik ein; die App sendet sie an Plex und speichert sie nicht.
+- **Verbindung zu Plex.** Nach der Anmeldung fragt die App mit Ihrem Plex-Zugangstoken bei Plex die Benutzer und Server Ihres Kontos ab. Ihren Plex-Benutzer und die Server fragt sie auch später ab, zum Beispiel wenn Sie die App öffnen oder das Netzwerk wechseln. Sie lässt sich von Plex auch Ihre IP-Adresse nennen, um zu erkennen, ob Sie im selben Netzwerk wie Ihr Server sind.
+- **Ihre Plex-Server.** Die App sendet Anfragen an die Plex Media Server, die Sie auswählen, um Bibliotheken anzuzeigen und abzugleichen, Medien abzuspielen und herunterzuladen sowie Wiedergabefortschritt, Gesehen-Status, Bewertungen, Favoriten, Playlists, Sammlungen und die Wahl von Tonspur und Untertiteln zu speichern. Der Abgleich läuft auch im Hintergrund. Die Server erhalten Ihr Plex-Zugangstoken, die Client-Kennung, Name und Version der App, den Gerätetyp und die iOS-Version, bei der Wiedergabe auch technische Angaben wie die Ladezeit und die Art der Netzwerkverbindung. Diese Server betreiben Sie selbst oder die Person, die sie mit Ihnen teilt. Ist ein Server nicht direkt erreichbar, kann die Verbindung über den Relay-Dienst von Plex laufen.
+- **Bilder, Trailer und Extras.** Cover, andere Bilder und Videos lädt die App von Ihrem Plex-Server. Manche Adressen, die der Server liefert, verweisen auf andere Server, etwa auf die Bildserver von Plex oder auf den Anbieter eines Trailers; die App lädt diese Bilder und Videos dann von dort. Der andere Server erfährt, was abgerufen wird, bei Trailern auch die Client-Kennung, den Namen der App und die iOS-Version. Ihr Plex-Zugangstoken erhält er nicht. Nur beim Laden der Profilbilder von Plex-Benutzern, deren Adresse Plex nennt, sendet die App das Token mit.
+- **Ortsnamen und Karten von Apple.** Zu einem Foto zeigt die App den Namen des Ortes an, an dem es aufgenommen wurde. Dafür sendet sie, sobald Sie das Foto öffnen, die im Foto gespeicherten Koordinaten automatisch an den Kartendienst von Apple. Damit der Name auch beim Blättern sofort erscheint, sendet sie zugleich die Koordinaten von bis zu zehn folgenden und fünf vorhergehenden Fotos, auch wenn Sie gerade ein Video oder ein Foto ohne Ortsangabe ansehen. Abschalten lässt sich das nicht. Wenn Sie die Details eines Fotos mit Ortsangabe oder die große Karte öffnen, lädt die App den Kartenausschnitt von Apple; Apple erfährt dadurch, welches Gebiet angezeigt wird. Das Foto selbst, seinen Dateinamen, Ihre Plex-Anmeldung und den Standort Ihres Geräts sendet die App nicht an Apple.
 
-Diese Daten fließen auf Ihre Veranlassung direkt zwischen Ihrem Gerät und Plex bzw. Ihren Servern; der Entwickler erhält sie nicht. Für die Verarbeitung durch Plex ist Plex verantwortlich: [Datenschutzerklärung von Plex](https://www.plex.tv/about/privacy-legal/).
+Diese Daten fließen zwischen Ihrem Gerät und den genannten Diensten und Servern; der Entwickler erhält sie nicht. Jeder dieser Dienste und Server erhält dabei auch Ihre IP-Adresse. Für die weitere Verarbeitung sind deren Betreiber verantwortlich, bei Apple im Europäischen Wirtschaftsraum die Apple Distribution International Limited in Irland. Plex und Apple können Daten auch in den USA verarbeiten. Auf welcher Grundlage das geschieht und wie lange sie Daten speichern, steht in ihren Erklärungen: [Datenschutzerklärung von Plex](https://www.plex.tv/about/privacy-legal/), [Apple Karten & Datenschutz](https://www.apple.com/legal/privacy/data/de/apple-maps/) und [Datenschutzrichtlinie von Apple](https://www.apple.com/legal/privacy/de-ww/).
+
+Soweit der Entwickler für diese Übermittlungen verantwortlich ist, beruhen sie auf Art. 6 Abs. 1 lit. b DSGVO, weil die Funktionen, die Sie nutzen, sie erfordern. Für die Übermittlung an Apple gilt Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt darin, den Aufnahmeort der Fotos anzuzeigen, beim Blättern ohne Wartezeit.
 
 ### Daten auf Ihrem Gerät
 
-- Ihr Plex-Zugangstoken, gespeichert im iOS-Schlüsselbund.
-- Einstellungen, Profile, ein optionaler App-Code (nur in geschützter Form gespeichert), Wiedergabefortschritt sowie Caches für Bibliotheksdaten, Bilder und Videovorschauen.
+- Im iOS-Schlüsselbund: Ihre Plex-Anmeldung (die Zugangstokens jedes Profils), die zufällige Client-Kennung und, wenn Sie einen festlegen, der App-Code. Der Code ist nur in geschützter Form gespeichert.
+- Einstellungen und Profile, darunter der Name des Plex-Benutzers sowie Name und Adressen des Servers.
+- Filme, Folgen und andere Videos, die Sie herunterladen, mit Untertiteln, Bildern und Angaben zum Titel.
+- Wiedergabefortschritt, die Wahl von Tonspur und Untertiteln sowie Änderungen am Gesehen-Status, die noch nicht an Ihren Server gesendet sind.
+- Liedtexte sowie Caches für Bibliotheksdaten, Bilder und Videovorschauen. Zu den Bibliotheksdaten gehören auch Gesehen-Status und Bewertungen, bei Fotos außerdem Aufnahmezeit, Kameradaten und Aufnahmeort.
 
-Die App speichert Informationen auf Ihrem Gerät nur, soweit das für die von Ihnen gewünschte Funktion unbedingt erforderlich ist (§ 25 Abs. 2 Nr. 2 TDDDG). Diese Daten verlassen Ihr Gerät nicht in Richtung des Entwicklers. Wenn Sie die App löschen, werden sie entfernt. Caches leeren und abmelden können Sie auch in den Einstellungen der App.
+Die App speichert und liest Informationen auf Ihrem Gerät nur, um Ihnen die Funktionen bereitzustellen, die Sie nutzen (§ 25 Abs. 2 Nr. 2 TDDDG). Der Entwickler erhält diese Daten nicht. Wenn Sie Ihr iPhone sichern, enthält das Backup die Einstellungen der App, darunter den Namen des Plex-Benutzers und die Serveradressen, aber keine heruntergeladenen Videos.
+
+Caches können Sie in den Einstellungen der App leeren. Wenn Sie ein Profil löschen, entfernt die App dessen Anmeldung, Einstellungen, Downloads und Caches vom Gerät; eine eigene Abmeldefunktion gibt es nicht. Cookies der Anmeldeseite von Plex können bleiben, bis Sie die App löschen.
+
+Wenn Sie die App löschen, entfernt iOS ihre Dateien und Einstellungen; Einträge im Schlüsselbund können aber erhalten bleiben. Damit auch Ihre Anmeldung vom Gerät verschwindet, löschen Sie zuerst alle Profile unter **Einstellungen › Profile verwalten** und dann die App; dann bleibt höchstens die zufällige Client-Kennung zurück. Der Zugriff selbst bleibt bei Plex bestehen, bis Sie ihn in Ihrem Plex-Konto widerrufen.
 
 ### Berechtigungen
 
-- **Face ID** entsperrt die App, wenn Sie die App-Sperre einschalten. Die Prüfung führt iOS durch; die App erfährt nur, ob sie erfolgreich war.
+- **Face ID** (auf manchen iPhones Touch ID) entsperrt ein Profil, wenn Sie dafür die App-Sperre einschalten. Die Prüfung führt iOS durch; die App erhält keine biometrischen Daten, sondern nur das Ergebnis.
 - **Lokales Netzwerk** erlaubt der App, einen Plex-Server direkt in Ihrem Netzwerk zu erreichen.
+
+Auf den Standort Ihres Geräts, Ihre Kamera, Ihr Mikrofon und die Fotos auf Ihrem iPhone greift die App nicht zu.
 
 ## 5. TestFlight
 
@@ -80,7 +93,7 @@ Fehlerberichte, Feedback und Fragen werden in einem [öffentlichen GitHub-Reposi
 
 ## 8. Ihre Rechte
 
-Sie haben gegenüber dem Verantwortlichen das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Schreiben Sie dazu an die oben genannte Adresse. Für Daten bei Plex, Apple oder GitHub wenden Sie sich an diese Unternehmen.
+Sie haben gegenüber dem Verantwortlichen das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Schreiben Sie dazu an die oben genannte Adresse. Für Daten bei Plex, Apple oder GitHub wenden Sie sich an diese Unternehmen, für Daten auf einem Plex-Server, den jemand mit Ihnen teilt, an diese Person.
 
 **Widerspruchsrecht (Art. 21 DSGVO):** Soweit eine Verarbeitung auf Art. 6 Abs. 1 lit. f DSGVO beruht, können Sie ihr aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen.
 
@@ -104,7 +117,7 @@ Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu b
 
 The German text above is the legally binding version. This is a translation.
 
-Effective 10 December 2026
+Effective 25 December 2026
 
 This privacy policy covers the Mosaik iOS app, this website and the ways of contacting the developer. Mosaik plays media from your own Plex Media Server.
 
@@ -120,7 +133,7 @@ No data protection officer is appointed, because none is required.
 
 ## 2. Summary
 
-Mosaik has no analytics, tracking or advertising and no developer-run server. The app sends no data to the developer. It talks only to Plex and to the Plex servers you connect it to. This website sets no cookies and loads no content from third parties. It stores a value in your browser only when you yourself switch between the light and the dark appearance (section 3).
+Mosaik has no analytics, tracking or advertising and no developer-run server. The app sends no data to the developer. It connects to Plex and to the Plex servers you choose. It loads some pictures and videos from other servers that Plex or your Plex server points to. When you view photos, it automatically sends the places stored in them to Apple, to show place names and maps (section 4). This website sets no cookies and loads no content from third parties. It stores a value in your browser only when you yourself switch between the light and the dark appearance (section 3).
 
 The developer receives personal data only if you write to the developer, report a problem on GitHub or test the app through TestFlight (sections 5 to 7).
 
@@ -140,23 +153,36 @@ Storing it is permitted without consent under § 25(2) no. 2 TDDDG, because it i
 
 ### Data the app sends
 
-- **Plex account sign-in.** To sign you in, the app contacts Plex (`plex.tv`, `clients.plex.tv`) and opens Plex's sign-in page (`app.plex.tv`). Plex receives what a Plex client normally sends: a randomly generated client identifier, the app's name and version, the device type (iPhone) and the iOS version. You enter your Plex password only on Plex's own page; Mosaik never sees it. After sign-in, the app asks Plex for your account's users and servers.
-- **Your Plex servers.** The app sends requests to the Plex Media Servers you choose, to browse libraries, play media, and store playback progress, watched state, ratings and playlist changes. These servers are run by you or by the person who shared them with you.
-- **Images.** Posters and other artwork are loaded from your Plex server. Some image addresses that the server provides point to other hosts, for example Plex's image servers; the app loads those images from there.
+- **Plex account sign-in.** To sign you in, the app contacts Plex (`plex.tv`, `clients.plex.tv`) and opens Plex's sign-in page (`app.plex.tv`). Plex receives what a Plex client normally sends: a randomly generated client identifier, the app's name and version, the device type (iPhone) and the operating system (iOS). You enter your Plex password only on Plex's own page; Mosaik never sees it. You enter the PIN of a protected Plex Home user in Mosaik; the app sends it to Plex and does not store it.
+- **Connection to Plex.** After sign-in, the app uses your Plex access token to ask Plex for your account's users and servers. It asks for your Plex user and the servers again later, for example when you open the app or change networks. It also asks Plex for your IP address, to tell whether you are on the same network as your server.
+- **Your Plex servers.** The app sends requests to the Plex Media Servers you choose, to show and sync libraries, play and download media, and store playback progress, watched state, ratings, favorites, playlists, collections and the choice of audio track and subtitles. The sync also runs in the background. The servers receive your Plex access token, the client identifier, the app's name and version, the device type and the iOS version, and during playback also technical details such as the loading time and the type of network connection. These servers are run by you or by the person who shared them with you. If a server cannot be reached directly, the connection may run through Plex's relay service.
+- **Images, trailers and extras.** Posters, other pictures and videos are loaded from your Plex server. Some addresses that the server provides point to other servers, for example Plex's image servers or the provider of a trailer; the app loads those pictures and videos from there. The other server learns what is requested, and for trailers also the client identifier, the app's name and the iOS version. It does not receive your Plex access token. Only when loading the profile pictures of Plex users, whose address Plex provides, does the app send the token.
+- **Place names and maps from Apple.** For a photo, the app shows the name of the place where it was taken. To do this, as soon as you open the photo, it automatically sends the coordinates stored in the photo to Apple's map service. So that the name also appears at once when you swipe, it sends the coordinates of up to ten following and five previous photos at the same time, even when you are viewing a video or a photo without a place. This cannot be turned off. When you open the details of a photo with a place, or the large map, the app loads the map section from Apple; Apple thereby learns which area is shown. The app does not send Apple the photo itself, its file name, your Plex sign-in or the location of your device.
 
-This data travels at your request directly between your device and Plex or your servers; the developer does not receive it. Plex is responsible for its own processing: [Plex's privacy policy](https://www.plex.tv/about/privacy-legal/).
+This data travels between your device and the services and servers named; the developer does not receive it. Each of these services and servers also receives your IP address. Their operators are responsible for any further processing; for Apple in the European Economic Area, this is Apple Distribution International Limited in Ireland. Plex and Apple may also process data in the USA. Their policies explain on what basis they do so and how long they keep data: [Plex's privacy policy](https://www.plex.tv/about/privacy-legal/), [Apple Maps & Privacy](https://www.apple.com/legal/privacy/data/en/apple-maps/) and [Apple's privacy policy](https://www.apple.com/legal/privacy/en-ww/).
+
+To the extent that the developer is responsible for sending this data, the legal basis is Art. 6(1)(b) GDPR, because the features you use require it. For the data sent to Apple, it is Art. 6(1)(f) GDPR; the legitimate interest is showing where the photos were taken, without a wait when you swipe.
 
 ### Data kept on your device
 
-- Your Plex access token, stored in the iOS Keychain.
-- Settings, profiles, an optional app passcode (stored only in a protected form), playback progress, and caches of library information, artwork and video previews.
+- In the iOS Keychain: your Plex sign-in (the access tokens of each profile), the random client identifier and, if you set one, the app passcode. The passcode is stored only in a protected form.
+- Settings and profiles, including the name of the Plex user and the name and addresses of the server.
+- Movies, episodes and other videos you download, with subtitles, pictures and information about the title.
+- Playback progress, the choice of audio track and subtitles, and changes to the watched state that have not yet been sent to your server.
+- Lyrics, and caches of library information, artwork and video previews. The library information also includes watched state and ratings, and for photos when and where they were taken and details of the camera.
 
-The app stores information on your device only as far as strictly necessary for the features you use (§ 25(2) no. 2 TDDDG). This data is not sent to the developer. Deleting the app removes it. You can also clear caches and sign out in the app's settings.
+The app stores and reads information on your device only to provide the features you use (§ 25(2) no. 2 TDDDG). The developer does not receive this data. If you back up your iPhone, the backup contains the app's settings, including the name of the Plex user and the server addresses, but no downloaded videos.
+
+You can clear caches in the app's settings. When you delete a profile, the app removes its sign-in, settings, downloads and caches from the device; there is no separate sign-out. Cookies of Plex's sign-in page may stay until you delete the app.
+
+When you delete the app, iOS removes its files and settings, but entries in the Keychain may remain. To remove your sign-in from the device as well, first delete all profiles under **Settings › Manage Profiles** and then the app; at most the random client identifier then remains. The access itself stays valid at Plex until you revoke it in your Plex account.
 
 ### Permissions
 
-- **Face ID** unlocks the app if you turn on the app lock. iOS performs the check; the app only learns whether it succeeded.
+- **Face ID** (Touch ID on some iPhones) unlocks a profile if you turn on the app lock for it. iOS performs the check; the app receives no biometric data, only the result.
 - **Local network** access lets the app reach a Plex server directly on your network.
+
+The app does not access the location of your device, your camera, your microphone or the photos on your iPhone.
 
 ## 5. TestFlight
 
@@ -176,7 +202,7 @@ Bug reports, feedback and questions are handled in a [public GitHub repository](
 
 ## 8. Your rights
 
-You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). Write to the address above. For data held by Plex, Apple or GitHub, contact those companies.
+You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). Write to the address above. For data held by Plex, Apple or GitHub, contact those companies; for data on a Plex server that someone shares with you, contact that person.
 
 **Right to object (Art. 21 GDPR):** Where processing is based on Art. 6(1)(f) GDPR, you may object to it at any time on grounds relating to your particular situation.
 
