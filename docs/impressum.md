@@ -32,7 +32,7 @@ Informationen zum Datenschutz stehen in der [Datenschutzerklärung]({{ "/privacy
 
 ---
 
-<div lang="en" markdown="1">
+<div class="prose" lang="en" markdown="1">
 
 # Legal Notice {#english}
 
