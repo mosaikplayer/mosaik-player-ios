@@ -1,0 +1,49 @@
+# Interface texts per language; the theme's README lists the keys.
+en:
+  tagline: An iOS player for your own Plex Media Server
+  description: An iOS player for your own Plex Media Server
+de:
+  tagline: Ein iOS-Player für deinen eigenen Plex Media Server
+  description: Ein iOS-Player für deinen eigenen Plex Media Server
+  skip: Zum Inhalt springen
+  menu: Menü
+  main_nav: Hauptnavigation
+  footer_nav: Fußzeile
+  dark_mode: Dunkle Darstellung
+  docs_nav: Dokumentation
+  docs_menu: Seiten der Dokumentation
+  pager: Vorherige und nächste Seite
+  previous: Zurück
+  next: Weiter
+  home: Zur Startseite
+  language: Sprache
+fr:
+  tagline: Un lecteur iOS pour votre propre Plex Media Server
+  description: Un lecteur iOS pour votre propre Plex Media Server
+  skip: Aller au contenu
+  menu: Menu
+  main_nav: Navigation principale
+  footer_nav: Pied de page
+  dark_mode: Apparence sombre
+  docs_nav: Documentation
+  docs_menu: Pages de la documentation
+  pager: Page précédente et page suivante
+  previous: Précédent
+  next: Suivant
+  home: Retour à la page d’accueil
+  language: Langue
+es:
+  tagline: Un reproductor de iOS para tu propio Plex Media Server
+  description: Un reproductor de iOS para tu propio Plex Media Server
+  skip: Saltar al contenido
+  menu: Menú
+  main_nav: Navegación principal
+  footer_nav: Pie de página
+  dark_mode: Aspecto oscuro
+  docs_nav: Documentación
+  docs_menu: Páginas de la documentación
+  pager: Página anterior y página siguiente
+  previous: Anterior
+  next: Siguiente
+  home: Volver a la página de inicio
+  language: Idioma

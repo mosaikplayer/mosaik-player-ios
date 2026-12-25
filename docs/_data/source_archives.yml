@@ -1,0 +1,5 @@
+# One entry per Mosaik build, newest first. Every language shows this list.
+- build: "1.0 (1)"
+  archive: mosaik-source-1.0-1.tar.gz
+  url: https://github.com/mosaikplayer/mosaik-player-ios/releases/tag/source-1.0-1
+  sha256: 1e2919dbefe8fa83da602012763795f991d93b4f163614090764f7f9985ea49b

@@ -1,0 +1,10 @@
+<table>
+  <thead>
+    <tr><th>{{ page.table.component }}</th><th>{{ page.table.version }}</th><th>{{ page.table.license }}</th><th>{{ page.table.upstream }}</th><th>{{ page.table.changed }}</th></tr>
+  </thead>
+  <tbody>
+    {%- for c in site.data.components %}
+    <tr><td>{{ c.name }}</td><td>{{ c.version }}</td><td>{{ c.license }}</td><td><a href="{{ c.url }}">{{ c.upstream }}</a></td><td>{% if c.changed %}{{ page.table.yes }}{% else %}{{ page.table.no }}{% endif %}</td></tr>
+    {%- endfor %}
+  </tbody>
+</table>

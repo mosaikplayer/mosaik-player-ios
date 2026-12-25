@@ -6,6 +6,15 @@ url: https://mosaikplayer.app
 baseurl: ""
 permalink: pretty
 
+# The languages of the menu in the footer. English is at the root, every other
+# language has a folder with the same file names. Links from released app
+# versions still end in old_anchor, for example /privacy/#deutsch.
+languages:
+  - { code: de, name: Deutsch,  prefix: /de, old_anchor: deutsch }
+  - { code: en, name: English,  prefix: "" }
+  - { code: es, name: Español,  prefix: /es, old_anchor: espanol }
+  - { code: fr, name: Français, prefix: /fr, old_anchor: francais }
+
 brand:
   logo: /assets/site/logo-light.svg
   logo_dark: /assets/site/logo-dark.svg
@@ -17,12 +26,13 @@ extra_css:
   - /assets/site/site.css
 
 # The theme, pinned to a commit. Its README lists every setting.
-remote_theme: mosaikplayer/jekyll-theme-mosaik@9767445dd8f7d12160912f25a78ad77d92b7eadb
+remote_theme: mosaikplayer/jekyll-theme-mosaik@6bc0d7d9d8e79e4d045cbd004e1349a750934715
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
 
-# The theme's layouts write the page heading from "title".
+# The theme's layouts write the page heading from "title". The folder of a page
+# sets its language.
 defaults:
   - scope:
       path: ""
@@ -30,6 +40,33 @@ defaults:
       layout: page
   - scope:
       path: docs
+    values:
+      layout: docs
+      nav: docs
+  - scope:
+      path: de
+    values:
+      lang: de
+  - scope:
+      path: de/docs
+    values:
+      layout: docs
+      nav: docs
+  - scope:
+      path: es
+    values:
+      lang: es
+  - scope:
+      path: es/docs
+    values:
+      layout: docs
+      nav: docs
+  - scope:
+      path: fr
+    values:
+      lang: fr
+  - scope:
+      path: fr/docs
     values:
       layout: docs
       nav: docs

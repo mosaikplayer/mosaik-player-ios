@@ -1,0 +1,10 @@
+<table>
+  <thead>
+    <tr><th>{{ page.table.build }}</th><th>{{ page.table.archive }}</th><th>SHA-256</th></tr>
+  </thead>
+  <tbody>
+    {%- for a in site.data.source_archives %}
+    <tr><td>{{ a.build }}</td><td><a href="{{ a.url }}">{{ a.archive }}</a></td><td><code>{{ a.sha256 }}</code></td></tr>
+    {%- endfor %}
+  </tbody>
+</table>

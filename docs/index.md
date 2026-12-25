@@ -69,7 +69,7 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Lock any profile with Face ID or a passcode"
     text: |
-      Each profile has its own privacy options under Settings › Privacy. All are off until you turn them on.
+      Each profile has its own privacy options under Settings › Privacy. The lock and the privacy blur are off until you turn them on.
 
       - Face ID or Touch ID, a 4- or 6-digit passcode, or both
       - Privacy blur hides the app's content in the app switcher
