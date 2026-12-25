@@ -23,11 +23,11 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Choose your tile size and your look"
     text: |
-      Pick Tiny, Small, Medium or Large tiles, from four in a row to one, or a list. Colors, type and app icon are up to you.
+      Pick Tiny, Small, Medium or Large tiles, or a list. An upright iPhone shows four Tiny tiles in a row, or one Large tile. Colors, type and app icon are up to you.
 
       - Each tab remembers its size for the library, collections, playlists and search
       - Light, dark or system theme
-      - Nine accent colors, or a color of your own
+      - Twelve accent colors, with sliders for saturation and brightness
       - Regular, serif or rounded type, and three app icons
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Keep watching when you leave the app"
@@ -78,12 +78,12 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
   title: "Built for your own server"
-  lead: "Mosaik talks only to Plex and to the Plex servers you connect it to."
+  lead: "Mosaik connects to Plex and to the Plex servers you choose. Some trailers and pictures load from other servers that Plex points to, and Apple Maps shows where a photo was taken."
   items:
     - { title: "No tracking", text: "Mosaik has no analytics, no advertising and no server run by the developer." }
     - { title: "Password stays with Plex", text: "You sign in on Plex's own page, and Mosaik never sees your password." }
     - { title: "Sign-in stays on this iPhone", text: "Each profile's sign-in is kept in the iOS Keychain and is not synced." }
-    - { title: "Original files", text: "Mosaik plays the original file and never asks your server to convert it." }
+    - { title: "Original files", text: "Mosaik plays the original file. Your server converts a video only when you choose a lower quality." }
     - { title: "Continue in another app", text: "Mosaik reports your position to your Plex server, so another app can continue from there." }
     - { title: "Saved on your server", text: "Mosaik saves ratings, playlists, collections, and audio and subtitle choices to your Plex server." }
 faq_title: "Questions"
@@ -95,5 +95,5 @@ faq:
   - q: "Does Mosaik collect data about me?"
     a: "The app itself sends no data to the developer. During the TestFlight beta, Apple gives the developer crash reports, usage information and any feedback you send. The [privacy policy](/privacy/) has the details."
   - q: "Can I download media to play offline?"
-    a: "No. Mosaik plays from your server. Without a connection, you can still browse the library data already on your iPhone."
+    a: "Yes. You can download movies, episodes, whole seasons and other videos, in the original quality or converted to a smaller file by your server. Music and photos cannot be downloaded. See [Downloads](/docs/sync/#downloads)."
 ---
