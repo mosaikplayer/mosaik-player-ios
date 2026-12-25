@@ -6,7 +6,7 @@ url: https://mosaikplayer.app
 baseurl: ""
 permalink: pretty
 
-# The languages of the menu in the footer. English is at the root, every other
+# The languages of the language menu. English is at the root, every other
 # language has a folder with the same file names. Links from released app
 # versions still end in old_anchor, for example /privacy/#deutsch.
 languages:
@@ -26,7 +26,7 @@ extra_css:
   - /assets/site/site.css
 
 # The theme, pinned to a commit. Its README lists every setting.
-remote_theme: mosaikplayer/jekyll-theme-mosaik@6bc0d7d9d8e79e4d045cbd004e1349a750934715
+remote_theme: mosaikplayer/jekyll-theme-mosaik@54a984da35b4a4dcbec10a6a40507b9d333cdde8
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
