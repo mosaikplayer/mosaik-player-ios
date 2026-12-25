@@ -115,6 +115,8 @@ Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu b
 
 # Privacy Policy {#english}
 
+[Deutsch](#deutsch) · [English](#english) · [Français](#francais)
+
 The German text above is the legally binding version. This is a translation.
 
 Effective 25 December 2026
