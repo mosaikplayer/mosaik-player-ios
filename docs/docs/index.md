@@ -26,11 +26,11 @@ After setup, Mosaik starts to copy the library data to the iPhone. Until this fi
 
 ## Profiles
 
-A profile is one Plex user on one server with the libraries you selected. Each profile has its own settings, sign-in, caches, app lock and appearance. You can create several profiles, also for the same user and server.
+A profile is one Plex user on one server with the libraries you selected. Each profile has its own settings, sign-in, caches, downloads, app lock and appearance. You can create several profiles, also for the same user and server.
 
 - **Switch or add a profile:** tap the profile picture at the top right, then **Switch Profile**. The sheet has an **Add** button.
 - **Rename a profile or change its libraries:** open **Settings**. The card at the top has **Change Profile Name** and **Select Libraries**.
-- **Delete a profile:** **Settings › Manage Profiles › Delete Current Profile**. This removes the profile's settings and cached data from the iPhone. Your Plex server is not changed.
+- **Delete a profile:** **Settings › Manage Profiles › Delete Current Profile**. This removes the profile's sign-in, settings, cached data and downloads from the iPhone. Your Plex server is not changed.
 
 The Plex user and the server of a profile cannot be changed. For another user or server, add a profile.
 

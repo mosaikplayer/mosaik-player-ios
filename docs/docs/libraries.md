@@ -24,17 +24,19 @@ The bar below the title switches between the ways to look at a library:
 - **Explore** shows shelves such as Continue Watching, Recently Added and Best Unwatched.
 - **Browse** shows everything in the library.
 - **Collections** and **Playlists** show the ones from your Plex server.
-- **People**, in Movies only, shows cast and crew. Tap a person to see their movies and series.
+- **People**, in Movies only, shows cast and crew. Tap a person to see their movies.
 
 Photos has **Timeline**, **Collections** and **Playlists**. Music's Browse mode is divided into Genres, Artists, Albums and Songs.
 
 ## View, sort and filter
 
-- **View:** the grid button at the top right offers **List**, **Tiny**, **Small**, **Medium** and **Large**.
+- **View:** the grid button at the top right offers **List**, **Tiny**, **Small**, **Medium** and **Large**. Some pages offer fewer sizes. Explore, for example, has only **Tiny**, **Small** and **Medium**.
 - **Sort:** choose a sort order such as Title, Release date, Date added or Duration. Tap the selected order again to reverse it.
-- **A–Z bar:** when a library is sorted by title, a bar at the edge jumps to a letter.
-- **Filter:** narrow a library by watch status, genre, release date, rating, cast and crew, resolution, audio or subtitle language, HDR and more. Filters that allow several values can match any or all of them.
+- **A–Z bar:** when a library with many titles is sorted by title, a bar at the edge jumps to a letter.
+- **Filter:** narrow Movies and Videos by watch status, genre, release date, rating, cast and crew, resolution, audio or subtitle language, HDR and more. Series and Music have their own filters. Some filters, such as genre and language, allow several values and can match any (**OR**) or all (**AND**) of them.
 - **Search:** the magnifier searches the current tab.
+
+Photos has no sort orders and no filters.
 
 Filters and search use the library data on the iPhone, not the server. They are complete once the metadata sync has finished.
 
@@ -42,18 +44,22 @@ Pull down in a library to refresh it from the server.
 
 ## Details
 
-Tap a movie, series, season or episode to open its details: description, ratings, cast and crew, and related titles.
+Tap a movie, video, series, season or episode to open its details with the description and ratings. All except videos also show cast and crew, and movies and series show related titles.
 
-- **Play** starts playback. With a saved position, the button resumes there, and a separate button starts over.
-- The **…** menu has **Rate**, **Play Next**, **Add to Queue**, **Add to Playlist**, **Add to Collection**, **Mark as Watched** or **Mark as Unwatched**, and **Show Info** with the technical data of the file.
-- A series or season can also be shuffled from this menu.
+- The large button starts playback, for example **Play Movie** or **Play Episode**. With a saved position, it resumes there, and a separate button starts over.
+- The **…** menu has **Rate**, **Play Next**, **Add to Queue**, **Add to Playlist**, and **Mark as Watched** or **Mark as Unwatched**. **Play Next** and **Add to Queue** are gray unless a video is playing.
+- Movies, videos and series also have **Add to Collection**.
+- Movies, videos and episodes have [**Download**](/docs/sync/#downloads), and **Show File Details** with the technical data of the file. A season has **Download Season**.
+- **Refresh Metadata**, or **Refresh Metadata and Artwork**, loads the data of the title from the server again.
+- **Show Editions**, for movies and series, switches to another edition. It is gray when there is none.
+- A series or season can also be shuffled from the **…** menu.
 
 ## Photos
 
 - The **Timeline** groups photos and videos by year, month and day. A year bar at the edge jumps to a year.
 - In the viewer, pinch or double-tap to zoom and swipe to the next photo. Swipe down to close.
 - Drag a photo up to see its details: date, file name, camera, lens, exposure values, and a map when the photo has a location.
-- The **…** menu adds a photo to **Favorites** or to a playlist.
-- Videos in a photo library play in the viewer. They start muted.
+- The **…** menu has **Show Info**, which opens the same details, **Add to Favorites** and **Add to Playlist**.
+- Videos in a photo library play in the viewer. They are muted until you turn the sound on with the speaker button. Mosaik remembers your choice.
 
 Mosaik does not delete or move anything on your server.

@@ -10,35 +10,35 @@ faq_de:
   - q: Filter oder Suche finden nicht alles.
     a: "Beide nutzen die Mediathek-Daten auf dem iPhone. Öffne **Einstellungen › Mediathek-Sync › Metadaten-Sync** und prüfe, ob ein Sync abgeschlossen ist, oder tippe auf **Jetzt starten**."
   - q: Mosaik findet meinen Server zu Hause nicht.
-    a: "Prüfe, ob Mosaik das lokale Netzwerk nutzen darf: iOS-**Einstellungen › Datenschutz & Sicherheit › Lokales Netzwerk**. Wird der Server trotzdem nicht gefunden, trage seine Adresse unter **Einstellungen › Server-Info › Eigene Adresse** ein."
+    a: "Prüfe, ob Mosaik das lokale Netzwerk nutzen darf: iOS-**Einstellungen › Datenschutz & Sicherheit › Lokales Netzwerk**. Wird der Server trotzdem nicht gefunden und hast du schon ein Profil, trage seine Adresse unter **Einstellungen › Server-Info › Eigene Adresse** ein."
   - q: Ich habe den Code eines Profils vergessen.
-    a: "Ein Code lässt sich nicht zurücksetzen. Lösche das Profil und richte es neu ein."
+    a: "Ein Code lässt sich nicht zurücksetzen. Wenn du ein anderes Profil öffnen kannst, lege unter **Einstellungen › Profile verwalten › Profil hinzufügen** ein neues Profil für denselben Plex-Benutzer an. Öffnet sich Mosaik mit dem gesperrten Profil, lösche die App und installiere sie neu. Das entfernt alle Profile und ihre Downloads vom iPhone."
   - q: Wie melde ich mich ab?
-    a: "Lösche das Profil unter **Einstellungen › Profile verwalten**. Das entfernt die Anmeldung und die gespeicherten Daten vom iPhone."
+    a: "Lösche das Profil unter **Einstellungen › Profile verwalten**. Das entfernt die Anmeldung, die Einstellungen, die gespeicherten Daten und die Downloads vom iPhone."
 faq_en:
   - q: The player says "Direct Play unavailable". What can I do?
-    a: "Mosaik starts every video with the original file. The message names the reason why that did not work. A movie split into several files is not supported. Once a video plays, **Video Quality** in the player's **…** menu can let your server convert it to a lower quality."
+    a: "Mosaik starts a video from your server with the original file. The message names the reason why that did not work. A movie split into several files is not supported. **Video Quality** does not help here, because it can be changed only once a video plays."
   - q: Video stutters or does not start when I am away from home.
     a: "Open **Settings › Server Info**. If the connection is **Relay**, Plex limits its bandwidth. Set up remote access on your Plex server, or enter the server's address under **Custom Address**."
   - q: Filters or search miss items.
     a: "They use the library data on the iPhone. Open **Settings › Library Sync › Metadata Sync** and check that a sync has finished, or tap **Run Now**."
   - q: Mosaik does not find my server at home.
-    a: "Check that Mosaik may use the local network: iOS **Settings › Privacy & Security › Local Network**. If the server is still not found, enter its address under **Settings › Server Info › Custom Address**."
+    a: "Check that Mosaik may use the local network: iOS **Settings › Privacy & Security › Local Network**. If you already have a profile and the server is still not found, enter its address under **Settings › Server Info › Custom Address**."
   - q: I forgot the passcode of a profile.
-    a: "A passcode cannot be reset. Delete the profile and set it up again. See [Privacy and app lock](/docs/privacy-lock/)."
+    a: "A passcode cannot be reset. If you can open another profile, set up a new profile for the same Plex user under **Settings › Manage Profiles › Add Profile**. If Mosaik opens with the locked profile, delete the app and install it again. This removes all profiles and their downloads from the iPhone. See [Privacy and app lock](/docs/privacy-lock/)."
   - q: How do I sign out?
-    a: "Delete the profile under **Settings › Manage Profiles**. This removes its sign-in and cached data from the iPhone."
+    a: "Delete the profile under **Settings › Manage Profiles**. This removes its sign-in, settings, cached data and downloads from the iPhone."
 faq_fr:
   - q: La vidéo saccade ou ne démarre pas quand je ne suis pas chez moi.
     a: "Ouvrez **Réglages › Infos du serveur**. Si **Relay** s’affiche, Plex limite la bande passante. Configurez l’accès à distance sur votre serveur Plex ou saisissez son adresse dans **Adresse personnalisée**."
   - q: La recherche ou les filtres ne trouvent pas tout.
     a: "Tous deux utilisent les données de la bibliothèque enregistrées sur l’iPhone. Ouvrez **Réglages › Synchronisation › Métadonnées** et vérifiez qu’une synchronisation est terminée, ou touchez **Lancer**."
   - q: Mosaik ne trouve pas mon serveur à la maison.
-    a: "Vérifiez que Mosaik peut utiliser le réseau local dans les réglages d’iOS : **Confidentialité et sécurité › Réseau local**. Si le serveur reste introuvable, saisissez son adresse dans **Réglages › Infos du serveur › Adresse personnalisée**."
+    a: "Vérifiez que Mosaik peut utiliser le réseau local dans les réglages d’iOS : **Confidentialité et sécurité › Réseau local**. Si le serveur reste introuvable et que vous avez déjà un profil, saisissez son adresse dans **Réglages › Infos du serveur › Adresse personnalisée**."
   - q: J’ai oublié le code d’un profil.
-    a: "Un code ne peut pas être réinitialisé. Supprimez le profil et configurez-le à nouveau."
+    a: "Un code ne peut pas être réinitialisé. Si vous pouvez ouvrir un autre profil, créez un nouveau profil pour le même utilisateur Plex dans **Réglages › Gérer les profils › Ajouter un profil**. Si Mosaik s’ouvre sur le profil verrouillé, supprimez l’app, puis réinstallez-la. Tous les profils et leurs téléchargements sont alors supprimés de l’iPhone."
   - q: Comment me déconnecter ?
-    a: "Supprimez le profil dans **Réglages › Gérer les profils**. Ses informations de connexion et ses données enregistrées sont alors supprimées de l’iPhone."
+    a: "Supprimez le profil dans **Réglages › Gérer les profils**. Ses informations de connexion, ses réglages, ses données enregistrées et ses téléchargements sont alors supprimés de l’iPhone."
 ---
 
 # Support {#deutsch}
@@ -88,7 +88,7 @@ Use the forms in the [issue tracker](https://github.com/mosaikplayer/mosaik-play
 A good bug report says:
 
 - what you did, what happened, and what you expected;
-- the app version and build (shown in TestFlight or in iOS Settings), your iOS version and iPhone model;
+- the app version and build (in Mosaik under **Settings › About**), your iOS version and iPhone model;
 - for playback problems: the kind of file (container, video and audio format, resolution) and whether it happens with every file or only some.
 
 ## What never to post

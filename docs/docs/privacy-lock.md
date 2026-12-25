@@ -20,18 +20,25 @@ Under **Settings › Privacy**, each profile can be locked. All three switches a
 A forgotten passcode cannot be reset.
 {: .note .warning}
 
-Without the passcode, the only way back is to delete the profile and set it up again. Your Plex server and its libraries are not affected.
+Without the passcode, you cannot open this profile again:
+
+- **If you can open another profile:** tap **Settings › Manage Profiles › Add Profile** and set up a new profile for the same Plex user. Your other profiles stay. **Delete all Profiles** in the same place also removes the locked one.
+- **If Mosaik opens with the locked profile:** delete the app and install it again.
+
+Deleting all profiles or the app removes every profile and its downloads from the iPhone. Your Plex server and its libraries are not affected.
 
 ## What stays on the iPhone
 
 - **Sign-in:** the Plex sign-in of each profile is stored in the iOS Keychain, on this device only. It is not synced to other devices.
 - **Passcode:** Mosaik stores a protected check value, not the passcode itself.
-- **Library data and settings:** stored per profile on the iPhone. See [Sync and storage](/docs/sync/).
+- **Library data, downloads and settings:** stored per profile on the iPhone. See [Sync and storage](/docs/sync/).
 
-Deleting a profile removes all of this from the iPhone.
+Deleting a profile removes all of this from the iPhone. If you delete only the app, iOS may keep the sign-in in its Keychain. Mosaik does not use it again.
 
 ## What leaves the iPhone
 
-Mosaik talks only to Plex and to the Plex servers you connect it to. It has no analytics, no advertising and no server run by the developer. The [privacy policy](/privacy/) lists the details.
+Mosaik connects to Plex and to the Plex servers you choose. Some trailers and pictures load from other servers that Plex points to. For photos with a location, Mosaik sends the location to Apple Maps to show the name of the place and a map.
+
+Mosaik has no analytics, no advertising and no server run by the developer. The [privacy policy](/privacy/) has more about your data.
 
 Connections that Mosaik finds by itself are encrypted. An unencrypted connection is used only when you enter such an address under **Settings › Server Info › Custom Address** and confirm it.
