@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 Seul le [texte allemand](/de/privacy/) fait foi. La version française en est une traduction.
 
-Dernière mise à jour : 25 décembre 2026
+Dernière mise à jour : 26 décembre 2026
 
 La présente politique de confidentialité s’applique à l’app iOS Mosaik, à ce site web et aux moyens de contacter le développeur. Mosaik permet de regarder et d’écouter les contenus de votre propre Plex Media Server.
 
@@ -38,7 +38,7 @@ Cet enregistrement est autorisé sans consentement en vertu de l’article 25, 
 
 ### Langue du site web
 
-Sans action de votre part, la page d’accueil s’ouvre dans la première langue des réglages de votre navigateur dans laquelle le site web existe ou, à défaut, en anglais. Si vous venez d’une autre page de ce site web, la page d’accueil ne change pas de langue ; pour le savoir, elle vérifie de quelle page vous venez. Le site web n’analyse ces informations que dans votre navigateur et n’enregistre rien à cette occasion. Si vous choisissez vous-même une langue dans le menu « Langue » de l’en-tête ou du pied de page, le site web enregistre ce choix dans le stockage local de votre navigateur (`localStorage`), sous la clé `language` avec la valeur `de`, `en`, `es` ou `fr`, afin que la page d’accueil s’ouvre aussi dans cette langue lors de vos prochaines visites. La valeur enregistrée reste dans votre navigateur. Elle n’est transmise ni à GitHub ni au développeur et ne contient aucun identifiant.
+Sans action de votre part, la page d’accueil s’ouvre dans la première langue des réglages de votre navigateur dans laquelle le site web existe ou, à défaut, en anglais. Si vous venez d’une autre page de ce site web, la page d’accueil ne change pas de langue ; pour le savoir, elle vérifie de quelle page vous venez. Le site web n’analyse ces informations que dans votre navigateur et n’enregistre rien à cette occasion. Si vous choisissez vous-même une langue dans le menu « Langue » de l’en-tête ou du pied de page, le site web enregistre ce choix dans le stockage local de votre navigateur (`localStorage`), sous la clé `language` avec la valeur `de`, `en`, `es`, `fr` ou `pt-BR`, afin que la page d’accueil s’ouvre aussi dans cette langue lors de vos prochaines visites. La valeur enregistrée reste dans votre navigateur. Elle n’est transmise ni à GitHub ni au développeur et ne contient aucun identifiant.
 
 Cet enregistrement est lui aussi autorisé sans consentement en vertu de l’article 25, paragraphe 2, point 2, de la TDDDG, car il est strictement nécessaire pour fournir la langue que vous avez expressément demandée. Pour supprimer cette valeur, effacez les données de ce site web dans votre navigateur.
 

@@ -1,9 +1,9 @@
 # One list for all languages. "titles" holds the other languages; the theme adds
 # the language's folder to the address.
 main:
-  - { id: features, title: Features,      url: /,         titles: { de: Funktionen,    fr: Fonctionnalités, es: Funciones } }
-  - { id: docs,     title: Documentation, url: /docs/,    titles: { de: Dokumentation, fr: Documentation,   es: Documentación } }
-  - { id: support,  title: Support,       url: /support/, titles: { de: Support,       fr: Assistance,      es: Ayuda } }
+  - { id: features, title: Features,      url: /,         titles: { de: Funktionen,    fr: Fonctionnalités, es: Funciones, pt-BR: Recursos } }
+  - { id: docs,     title: Documentation, url: /docs/,    titles: { de: Dokumentation, fr: Documentation,   es: Documentación, pt-BR: Documentação } }
+  - { id: support,  title: Support,       url: /support/, titles: { de: Support,       fr: Assistance,      es: Ayuda, pt-BR: Suporte } }
 footer:
-  - { title: Impressum, url: /impressum/, titles: { de: Impressum,   fr: Mentions légales, es: Aviso legal } }
-  - { title: Privacy,   url: /privacy/,   titles: { de: Datenschutz, fr: Confidentialité,  es: Privacidad } }
+  - { title: Impressum, url: /impressum/, titles: { de: Impressum,   fr: Mentions légales, es: Aviso legal, pt-BR: Aviso legal } }
+  - { title: Privacy,   url: /privacy/,   titles: { de: Datenschutz, fr: Confidentialité,  es: Privacidad, pt-BR: Privacidade } }

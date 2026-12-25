@@ -14,6 +14,7 @@ languages:
   - { code: en, name: English,  prefix: "" }
   - { code: es, name: Español,  prefix: /es, old_anchor: espanol }
   - { code: fr, name: Français, prefix: /fr, old_anchor: francais }
+  - { code: pt-BR, name: Português (Brasil), prefix: /pt-br }
 
 brand:
   logo: /assets/site/logo-light.svg
@@ -26,7 +27,7 @@ extra_css:
   - /assets/site/site.css
 
 # The theme, pinned to a commit. Its README lists every setting.
-remote_theme: mosaikplayer/jekyll-theme-mosaik@54a984da35b4a4dcbec10a6a40507b9d333cdde8
+remote_theme: mosaikplayer/jekyll-theme-mosaik@6d71c1fe34a840833ffeb2eb61d4f152b8969e97
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
@@ -67,6 +68,15 @@ defaults:
       lang: fr
   - scope:
       path: fr/docs
+    values:
+      layout: docs
+      nav: docs
+  - scope:
+      path: pt-br
+    values:
+      lang: pt-BR
+  - scope:
+      path: pt-br/docs
     values:
       layout: docs
       nav: docs

@@ -4,7 +4,7 @@ title: Privacy Policy
 
 The [German text](/de/privacy/) is the legally binding version. This is a translation.
 
-Effective 25 December 2026
+Effective 26 December 2026
 
 This privacy policy covers the Mosaik iOS app, this website and the ways of contacting the developer. Mosaik plays media from your own Plex Media Server.
 
@@ -38,7 +38,7 @@ Storing it is permitted without consent under § 25(2) no. 2 TDDDG, because it i
 
 ### Language of the website
 
-Unless you act, the home page opens in the first language from your browser's language settings in which the website is available, or otherwise in English. If you come from another page of this website, the home page does not switch the language; to determine this, it checks which page you came from. The website evaluates this information only in your browser and stores nothing in doing so. If you choose a language yourself in the “Language” menu in the header or footer, the website stores that choice in your browser's local storage (`localStorage`) under the key `language` with the value `de`, `en`, `es` or `fr`, so that the home page also opens in that language on later visits. The stored value stays in your browser. It is not sent to GitHub or to the developer and contains no identifier.
+Unless you act, the home page opens in the first language from your browser's language settings in which the website is available, or otherwise in English. If you come from another page of this website, the home page does not switch the language; to determine this, it checks which page you came from. The website evaluates this information only in your browser and stores nothing in doing so. If you choose a language yourself in the “Language” menu in the header or footer, the website stores that choice in your browser's local storage (`localStorage`) under the key `language` with the value `de`, `en`, `es`, `fr` or `pt-BR`, so that the home page also opens in that language on later visits. The stored value stays in your browser. It is not sent to GitHub or to the developer and contains no identifier.
 
 Storing this value is also permitted without consent under § 25(2) no. 2 TDDDG, because it is strictly necessary to provide the language you explicitly asked for. You remove the value by deleting the website data in your browser.
 

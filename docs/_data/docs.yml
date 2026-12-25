@@ -1,24 +1,24 @@
 - title: Guide
-  titles: { de: Anleitung, fr: Guide, es: Guía }
+  titles: { de: Anleitung, fr: Guide, es: Guía, pt-BR: Guia }
   items:
     - title: Getting started
-      titles: { de: Erste Schritte, fr: Premiers pas, es: Primeros pasos }
+      titles: { de: Erste Schritte, fr: Premiers pas, es: Primeros pasos, pt-BR: Primeiros passos }
       url: /docs/
     - title: Libraries and browsing
-      titles: { de: Mediatheken und Ansichten, fr: Bibliothèques et navigation, es: Bibliotecas y navegación }
+      titles: { de: Mediatheken und Ansichten, fr: Bibliothèques et navigation, es: Bibliotecas y navegación, pt-BR: Bibliotecas e navegação }
       url: /docs/libraries/
     - title: Playback
-      titles: { de: Wiedergabe, fr: Lecture, es: Reproducción }
+      titles: { de: Wiedergabe, fr: Lecture, es: Reproducción, pt-BR: Reprodução }
       url: /docs/playback/
     - title: Sync and storage
-      titles: { de: Synchronisierung und Speicher, fr: Synchronisation et stockage, es: Sincronización y almacenamiento }
+      titles: { de: Synchronisierung und Speicher, fr: Synchronisation et stockage, es: Sincronización y almacenamiento, pt-BR: Sincronização e armazenamento }
       url: /docs/sync/
     - title: Privacy and app lock
-      titles: { de: Datenschutz und App-Sperre, fr: Confidentialité et verrouillage de l’app, es: Privacidad y bloqueo de la app }
+      titles: { de: Datenschutz und App-Sperre, fr: Confidentialité et verrouillage de l’app, es: Privacidad y bloqueo de la app, pt-BR: Privacidade e bloqueio do app }
       url: /docs/privacy-lock/
 - title: Legal
-  titles: { de: Rechtliches, fr: Informations légales, es: Información legal }
+  titles: { de: Rechtliches, fr: Informations légales, es: Información legal, pt-BR: Informações legais }
   items:
     - title: Open-Source Components
-      titles: { de: Open-Source-Komponenten, fr: Composants open source, es: Componentes de código abierto }
+      titles: { de: Open-Source-Komponenten, fr: Composants open source, es: Componentes de código abierto, pt-BR: Componentes de código aberto }
       url: /source/

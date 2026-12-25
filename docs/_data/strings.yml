@@ -47,3 +47,18 @@ es:
   next: Siguiente
   home: Volver a la página de inicio
   language: Idioma
+pt-BR:
+  tagline: Um reprodutor de iOS para seu próprio Plex Media Server
+  description: Um reprodutor de iOS para seu próprio Plex Media Server
+  skip: Ir para o conteúdo
+  menu: Menu
+  main_nav: Navegação principal
+  footer_nav: Rodapé
+  dark_mode: Aparência escura
+  docs_nav: Documentação
+  docs_menu: Páginas da documentação
+  pager: Página anterior e próxima página
+  previous: Anterior
+  next: Próxima
+  home: Voltar à página inicial
+  language: Idioma

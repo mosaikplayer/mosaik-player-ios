@@ -4,7 +4,7 @@ title: Política de privacidad
 
 Solo el [texto alemán](/de/privacy/) es jurídicamente vinculante. La versión española es una traducción.
 
-Última actualización: 25 de diciembre de 2026
+Última actualización: 26 de diciembre de 2026
 
 Esta política de privacidad se aplica a la app Mosaik para iOS, a este sitio web y a los medios de contacto con el desarrollador. Con Mosaik puedes ver y escuchar los contenidos de tu propio Plex Media Server.
 
@@ -38,7 +38,7 @@ Guardar este valor está permitido sin consentimiento en virtud del artículo 2
 
 ### Idioma del sitio web
 
-Si no haces nada, la página de inicio se abre en el primer idioma de los ajustes de tu navegador en el que está disponible el sitio web o, si no hay ninguno, en inglés. Si vienes de otra página de este sitio web, la página de inicio no cambia de idioma; para saberlo, comprueba desde qué página llegas. El sitio web evalúa esta información solo en tu navegador y no guarda nada al hacerlo. Si eliges tú un idioma en el menú “Idioma” de la cabecera o del pie de página, el sitio web guarda esta elección en el almacenamiento local de tu navegador (`localStorage`), con la clave `language` y el valor `de`, `en`, `es` o `fr`, para que la página de inicio se abra también en ese idioma en visitas posteriores. El valor guardado permanece en tu navegador. No se transmite ni a GitHub ni al desarrollador y no contiene ningún identificador.
+Si no haces nada, la página de inicio se abre en el primer idioma de los ajustes de tu navegador en el que está disponible el sitio web o, si no hay ninguno, en inglés. Si vienes de otra página de este sitio web, la página de inicio no cambia de idioma; para saberlo, comprueba desde qué página llegas. El sitio web evalúa esta información solo en tu navegador y no guarda nada al hacerlo. Si eliges tú un idioma en el menú “Idioma” de la cabecera o del pie de página, el sitio web guarda esta elección en el almacenamiento local de tu navegador (`localStorage`), con la clave `language` y el valor `de`, `en`, `es`, `fr` o `pt-BR`, para que la página de inicio se abra también en ese idioma en visitas posteriores. El valor guardado permanece en tu navegador. No se transmite ni a GitHub ni al desarrollador y no contiene ningún identificador.
 
 Guardar este valor también está permitido sin consentimiento en virtud del artículo 25, apartado 2, punto 2, de la TDDDG, porque es estrictamente necesario para ofrecer el idioma que has solicitado expresamente. Para eliminarlo, borra los datos de este sitio web en tu navegador.
 
