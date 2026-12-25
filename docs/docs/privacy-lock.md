@@ -5,7 +5,7 @@ description: How to lock a profile, and what Mosaik keeps on the iPhone.
 
 ## Lock a profile
 
-Under **Settings › Privacy**, each profile can be locked. All three switches are off at first.
+Under **Settings › Privacy**, each profile can be locked. These three switches are off at first.
 
 | Setting | What it does |
 | --- | --- |
@@ -37,7 +37,7 @@ Deleting a profile removes all of this from the iPhone. If you delete only the a
 
 ## What leaves the iPhone
 
-Mosaik connects to Plex and to the Plex servers you choose. Some trailers and pictures load from other servers that Plex points to. For photos with a location, Mosaik sends the location to Apple Maps to show the name of the place and a map.
+Mosaik connects to Plex and to the Plex servers you choose. Some trailers and pictures load from other servers that Plex points to. When you open a photo with a location, Mosaik sends the approximate location to Apple Maps to show the name of the place, and the photo's info shows a map of the area. **Photo places and maps** under **Settings › Privacy** turns both off.
 
 Mosaik has no analytics, no advertising and no server run by the developer. The [privacy policy](/privacy/) has more about your data.
 
