@@ -30,12 +30,12 @@ Puedes descargar películas, episodios, temporadas completas y los vídeos de la
 | Calidad | Qué obtienes |
 | --- | --- |
 | **Original** | El archivo sin cambios, con todas sus pistas de audio y todos sus subtítulos. |
-| Calidades más bajas, de 1080p a 480p | Un archivo más pequeño, que tu servidor convierte antes. Tiene una sola pista de audio, y los subtítulos que elegiste para el vídeo forman parte de la imagen. La conversión requiere un Plex Pass. |
+| Calidades más bajas, de 1080p a 480p | Solo con Plex. Un archivo más pequeño, que tu servidor convierte antes. Tiene una sola pista de audio, y los subtítulos que elegiste para el vídeo forman parte de la imagen. La conversión requiere un Plex Pass. |
 
-- El propietario del servidor debe permitir las descargas para tu cuenta de Plex.
+- El propietario del servidor debe permitir las descargas para tu usuario.
 - Las descargas continúan cuando sales de Mosaik, pero no si cierras la app en el selector de apps. Es posible que un archivo convertido también tenga que esperar hasta que vuelvas a abrir Mosaik.
 - En la vista de miniaturas, las descargas terminadas tienen una flecha en la imagen. El filtro **En el dispositivo** muestra solo las descargas terminadas. En Series, un solo episodio descargado basta para ambas cosas.
-- Si ves algo sin conexión, Mosaik comunica más tarde a tu servidor Plex dónde lo dejaste y si llegaste al final.
+- Si ves algo sin conexión, Mosaik comunica más tarde a tu servidor dónde lo dejaste y si llegaste al final.
 - Para eliminar una descarga, abre el menú **…** y toca **Eliminar descarga**.
 
 En **Ajustes › Descargas** están estas opciones:
@@ -60,7 +60,7 @@ En **Ajustes › Sincronización › Límites de caché** eliges cuánto espac
 | Imágenes | Pósteres, portadas y otras imágenes |
 | Metadatos | Datos de la biblioteca |
 
-**Información de caché** muestra cuánto espacio ocupa cada caché. Allí puedes borrar las cachés, una por una o todas a la vez. También aparecen allí las letras de canciones guardadas, que no tienen límite de tamaño. Si borras todas las cachés, se borran también las posiciones de reproducción guardadas en el iPhone. Las posiciones que tu servidor Plex ya recibió se conservan en él.
+**Información de caché** muestra cuánto espacio ocupa cada caché. Allí puedes borrar las cachés, una por una o todas a la vez. También aparecen allí las letras de canciones guardadas, que no tienen límite de tamaño. Si borras todas las cachés, se borran también las posiciones de reproducción guardadas en el iPhone. Las posiciones que tu servidor ya recibió se conservan en él.
 
 Las descargas no son cachés: los límites de caché no se aplican a ellas, y no se eliminan al borrar las cachés. Las descargas no forman parte de las copias de seguridad del iPhone.
 

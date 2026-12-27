@@ -1,10 +1,10 @@
 ---
 title: Mosaik
 layout: home
-description: "Mosaik est une app iPhone indépendante pour les films, les séries, la musique, les photos et les autres vidéos de votre propre Plex Media Server, avec des profils que vous pouvez verrouiller."
+description: "Mosaik est une app iPhone indépendante pour les films, les séries, la musique, les photos et les autres vidéos de votre propre serveur Plex ou Jellyfin, avec des profils que vous pouvez verrouiller."
 hero:
   icon: true
-  headline: "Films, séries, musique et photos de votre propre serveur Plex"
+  headline: "Films, séries, musique et photos de votre propre serveur Plex ou Jellyfin"
   tagline: "Toutes vos bibliothèques dans une seule app iPhone. Choisissez la taille des vignettes et donnez à chaque personne un profil qu’elle peut verrouiller."
   note: "En version bêta sur TestFlight, à venir sur l’App Store. Pour iPhone avec iOS 26 ou version ultérieure."
   screenshots:
@@ -18,7 +18,7 @@ features:
 
       - Rangées comme « Continuer à regarder » et « Derniers films ajoutés »
       - Tri, filtres et recherche, avec une barre A–Z
-      - Collections et playlists de votre serveur Plex
+      - Collections et playlists de votre serveur
       - Onglets à réorganiser ou à masquer
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Choisissez la taille des vignettes et l’apparence"
@@ -61,7 +61,7 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Un profil pour chaque personne"
     text: |
-      Un profil correspond à un utilisateur Plex sur un serveur, avec les bibliothèques que vous choisissez. Changez de profil depuis n’importe quel onglet.
+      Un profil correspond à un utilisateur sur un serveur Plex ou Jellyfin, avec les bibliothèques que vous choisissez. Changez de profil depuis n’importe quel onglet.
 
       - Utilisateurs Plex Home, avec leur code PIN s’il y en a un
       - Ajoutez des profils pour d’autres utilisateurs ou d’autres serveurs
@@ -78,22 +78,22 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
   title: "Une app conçue pour votre propre serveur"
-  lead: "Mosaik se connecte à Plex et aux serveurs Plex que vous choisissez. Certaines bandes-annonces et certaines images proviennent d’autres serveurs vers lesquels Plex renvoie, et Apple Plans montre où une photo a été prise."
+  lead: "Mosaik se connecte à Plex et aux serveurs Plex que vous choisissez, ou uniquement à votre serveur Jellyfin. Avec Plex, certaines bandes-annonces et certaines images proviennent d’autres serveurs vers lesquels Plex renvoie. Apple Plans montre où une photo a été prise."
   items:
     - { title: "Aucun suivi", text: "Mosaik ne contient ni outil d’analyse ni publicité et n’utilise aucun serveur du développeur." }
-    - { title: "Le mot de passe reste chez Plex", text: "Vous vous connectez sur la page de Plex, et Mosaik ne voit jamais votre mot de passe." }
+    - { title: "Votre mot de passe n’est pas enregistré", text: "Avec Plex, vous vous connectez sur la page de Plex. Pour Jellyfin, Mosaik envoie le mot de passe à votre serveur et ne le conserve pas." }
     - { title: "Les informations de connexion restent sur l’iPhone", text: "Les informations de connexion de chaque profil sont conservées dans le trousseau d’iOS et ne sont pas synchronisées." }
     - { title: "Fichiers originaux", text: "Mosaik lit le fichier original. Votre serveur ne convertit une vidéo que si vous choisissez une qualité inférieure." }
-    - { title: "Reprise dans une autre app", text: "Mosaik transmet votre position de lecture à votre serveur Plex, pour qu’une autre app puisse reprendre au même endroit." }
-    - { title: "Enregistré sur votre serveur", text: "Mosaik enregistre sur votre serveur Plex les notes, les playlists, les collections et vos choix de piste audio et de sous-titres." }
+    - { title: "Reprise dans une autre app", text: "Mosaik transmet votre position de lecture à votre serveur, pour qu’une autre app puisse reprendre au même endroit." }
+    - { title: "Enregistré sur votre serveur", text: "Mosaik enregistre sur votre serveur les favoris, les playlists, les collections et vos choix de piste audio et de sous-titres et, avec Plex, aussi les notes." }
 faq_title: "Questions fréquentes"
 faq:
   - q: "De quoi ai-je besoin ?"
-    a: "D’un iPhone avec iOS 26 ou version ultérieure, d’un compte Plex et d’un Plex Media Server auquel ce compte a accès. Voir [Premiers pas](/fr/docs/)."
-  - q: "Mosaik est-elle une app de Plex ?"
-    a: "Non. Mosaik est une app indépendante. Elle n’est ni affiliée à Plex ni approuvée par Plex."
+    a: "D’un iPhone avec iOS 26 ou version ultérieure, et soit d’un compte Plex avec un Plex Media Server auquel il a accès, soit d’un compte utilisateur sur un serveur Jellyfin, version 12 ou ultérieure. Voir [Premiers pas](/fr/docs/)."
+  - q: "Mosaik est-elle une app de Plex ou de Jellyfin ?"
+    a: "Non. Mosaik est une app indépendante. Elle n’est affiliée ni à Plex ni au projet Jellyfin, et n’est approuvée ni par l’un ni par l’autre."
   - q: "Est-ce que Mosaik collecte des données sur moi ?"
     a: "L’app elle-même n’envoie aucune donnée au développeur. Pendant la phase bêta sur TestFlight, Apple fournit au développeur des rapports de plantage, des informations d’utilisation et les commentaires que vous envoyez. Les détails figurent dans la [politique de confidentialité](/fr/privacy/)."
   - q: "Puis-je télécharger des contenus pour les lire hors ligne ?"
-    a: "Oui. Vous pouvez télécharger des films, des épisodes, des saisons entières et d’autres vidéos, en qualité d’origine ou convertis par votre serveur en un fichier plus petit. La musique et les photos ne peuvent pas être téléchargées. Voir [Téléchargements](/fr/docs/sync/#downloads)."
+    a: "Oui. Vous pouvez télécharger des films, des épisodes, des saisons entières et d’autres vidéos, en qualité d’origine ou, avec Plex, convertis par votre serveur en un fichier plus petit. La musique et les photos ne peuvent pas être téléchargées. Voir [Téléchargements](/fr/docs/sync/#downloads)."
 ---

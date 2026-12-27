@@ -5,13 +5,13 @@ description: Die fünf Tabs und wie du eine Mediathek ansiehst, sortierst, filte
 
 ## Die fünf Tabs {#the-five-tabs}
 
-| Tab | Mediatheken in Plex |
-| --- | --- |
-| Filme | Filmmediatheken |
-| Serien | Serienmediatheken |
-| Musik | Musikmediatheken |
-| Fotos | Fotomediatheken |
-| Videos | Mediatheken mit anderen Videos, zum Beispiel selbst gedrehten |
+| Tab | Mediatheken in Plex | Mediatheken in Jellyfin |
+| --- | --- | --- |
+| Filme | Filme | Filme |
+| Serien | Serien | Serien |
+| Musik | Musik | Musik |
+| Fotos | Fotos | Heimvideos und -bilder |
+| Videos | Andere Videos, zum Beispiel selbst gedrehte | Musikvideos |
 
 Tippe oben links auf die Mediathektaste, um eine einzelne Mediathek oder den gemeinsamen Eintrag zu wählen, zum Beispiel **Alle Filme**. In einem neuen Profil ist in jedem Tab zuerst der gemeinsame Eintrag ausgewählt.
 
@@ -23,7 +23,7 @@ Mit der Leiste unter dem Titel wechselst du zwischen den Ansichten einer Mediath
 
 - **Entdecken** zeigt Reihen wie „Weiter ansehen“, „Zuletzt hinzugefügte Filme“ und „Beste ungesehene Filme“.
 - **Mediathek** zeigt alles, was in der Mediathek liegt.
-- **Sammlungen** und **Playlists** zeigen die von deinem Plex-Server.
+- **Sammlungen** und **Playlists** zeigen die von deinem Server.
 - **Personen**, nur unter „Filme“, zeigt Besetzung und Crew. Tippe auf eine Person, um ihre Filme zu sehen.
 
 Unter „Fotos“ gibt es **Zeitleiste**, **Sammlungen** und **Playlists**. Unter „Musik“ ist der Modus „Kategorien“ in „Genres“, „Künstler:innen“, „Alben“ und „Titel“ unterteilt.
@@ -47,11 +47,11 @@ Ziehe in einer Mediathek nach unten, um sie vom Server zu aktualisieren.
 Tippe auf einen Film, ein Video, eine Serie, eine Staffel oder eine Folge, um die Details mit Beschreibung und Bewertungen zu öffnen. Außer bei Videos siehst du dort auch Besetzung und Crew, bei Filmen und Serien außerdem ähnliche Filme oder Serien.
 
 - Die große Taste startet die Wiedergabe, zum Beispiel **Film abspielen** oder **Folge abspielen**. Ist eine Position gespeichert, geht es dort weiter, und mit einer weiteren Taste beginnst du von vorn.
-- Im Menü **…** findest du **Bewerten**, **Als Nächstes abspielen**, **Zur Warteliste hinzufügen**, **Zur Playlist hinzufügen** und **Als gesehen markieren** oder **Als ungesehen markieren**. **Als Nächstes abspielen** und **Zur Warteliste hinzufügen** sind grau, solange kein Video läuft.
+- Im Menü **…** findest du **Bewerten** oder bei Jellyfin **Zu Favoriten hinzufügen**, außerdem **Als Nächstes abspielen**, **Zur Warteliste hinzufügen**, **Zur Playlist hinzufügen** und **Als gesehen markieren** oder **Als ungesehen markieren**. **Als Nächstes abspielen** und **Zur Warteliste hinzufügen** sind grau, solange kein Video läuft.
 - Bei Filmen, Videos und Serien gibt es auch **Zur Sammlung hinzufügen**.
 - Bei Filmen, Videos und Folgen gibt es [**Laden**](/de/docs/sync/#downloads) und **Dateidetails öffnen** mit den technischen Daten der Datei. Bei einer Staffel gibt es **Staffel laden**.
 - **Metadaten aktualisieren** oder **Metadaten und Bilder aktualisieren** lädt die zugehörigen Daten noch einmal vom Server.
-- Mit **Editionen einblenden** wechselst du bei Filmen und Serien zu einer anderen Edition. Der Eintrag ist grau, wenn es keine gibt.
+- Mit **Editionen einblenden** wechselst du bei Filmen und Serien auf einem Plex-Server zu einer anderen Edition. Der Eintrag ist grau, wenn es keine gibt.
 - Eine Serie oder Staffel kannst du über das Menü **…** auch in zufälliger Reihenfolge abspielen.
 
 ## Fotos {#photos}

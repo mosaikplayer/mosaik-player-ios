@@ -32,7 +32,7 @@ Si tu conexión es demasiado lenta para el original, abre el menú **…** del r
 | Título | Abre los detalles de la película o del episodio. |
 | Botón de bloqueo | Mantiene la orientación actual. |
 | Botón del tamaño de la imagen | “Imagen completa” muestra toda la imagen. “Pantalla llena” ocupa toda la pantalla. |
-| Menú **…** | **Pista de audio**, **Subtítulos**, **Calidad de vídeo**, **Puntuar**, **Descargar**, **Ver información del archivo** y **Ver detalles de la película** o **Ver detalles del episodio**. |
+| Menú **…** | **Pista de audio**, **Subtítulos**, **Calidad de vídeo**, **Puntuar** (con Jellyfin, **Añadir a favoritos**), **Descargar**, **Ver información del archivo** y **Ver detalles de la película** o **Ver detalles del episodio**. |
 | Botón de la cola | Aparece mientras se reproduce una cola, por ejemplo un episodio y los que lo siguen. Abre la lista; toca un vídeo para saltar a él. |
 
 Gestos sobre la imagen:
@@ -44,7 +44,7 @@ El reproductor no tiene control de velocidad ni temporizador de apagado.
 
 ### Saltar intros y créditos {#skip-intros-and-credits}
 
-**Saltar intro** aparece durante la intro de un episodio, y **Saltar créditos**, durante los créditos de cualquier vídeo. Tu servidor Plex debe haber marcado estas partes, y para eso se necesita un Plex Pass en el servidor.
+**Saltar intro** aparece durante la intro de un episodio, y **Saltar créditos**, durante los créditos de cualquier vídeo. Tu servidor debe haber marcado estas partes. Con Plex, para eso se necesita un Plex Pass en el servidor; con Jellyfin, un complemento que las encuentre.
 
 - El botón se muestra durante 5 segundos y vuelve a aparecer siempre que los controles están visibles.
 - Si hay una escena después de los créditos, **Saltar créditos** te lleva a ella.
@@ -53,7 +53,7 @@ El reproductor no tiene control de velocidad ni temporizador de apagado.
 
 ### Audio y subtítulos {#audio-and-subtitles}
 
-- Mosaik guarda en Plex la pista de audio y los subtítulos que eliges. En una serie, el idioma elegido se aplica también a los episodios posteriores. Mientras se reproduce un vídeo descargado, tu elección no se guarda y solo se aplica hasta que detienes la reproducción.
+- Mosaik guarda la pista de audio y los subtítulos que eliges. En una serie, el idioma elegido se aplica también a los episodios posteriores. Mientras se reproduce un vídeo descargado, tu elección no se guarda y solo se aplica hasta que detienes la reproducción.
 - Los subtítulos pueden ser texto, como SRT o ASS, o imágenes, como PGS o VobSub. Pueden estar dentro del archivo o en archivos separados.
 
 ### Barras negras {#black-bars}
@@ -69,7 +69,7 @@ Cuando reproduces un episodio, los siguientes se añaden a la cola, y el reprodu
 
 ## Reanudar {#resume}
 
-Mosaik comunica la posición de reproducción al servidor Plex mientras ves un vídeo, para que puedas continuar en otras apps de Plex. Con un vídeo descargado, Mosaik envía la posición cuando detienes la reproducción, o más tarde si no hay conexión.
+Mosaik comunica la posición de reproducción a tu servidor mientras ves un vídeo, para que puedas continuar en otras apps. Con un vídeo descargado, Mosaik envía la posición cuando detienes la reproducción, o más tarde si no hay conexión.
 
 Puedes reanudar un título si detuviste la reproducción al menos 15 segundos después del principio y más de 20 segundos antes del final. En una serie, el botón indica con qué episodio continúa, por ejemplo **Reanudar (S01E02)**.
 
@@ -97,7 +97,7 @@ La función Imagen dentro de imagen se activa automáticamente; el reproductor n
 - En el reproductor completo están **Letra**, el selector de la salida de audio para AirPlay y Bluetooth, y la **Cola**.
 - En el menú **…** del reproductor completo están **Crear radio**, **Puntuar canción**, **Puntuar álbum**, **Puntuar artista**, **Ir al álbum**, **Ir al artista** y **Mostrar información** y, en los audiolibros, **Mostrar capítulos**.
 
-Las letras de canciones vienen de tu servidor Plex o del archivo. Las letras sincronizadas siguen la canción, y al tocar una línea saltas a ese punto.
+Las letras de canciones vienen de tu servidor o del archivo. Las letras sincronizadas siguen la canción, y al tocar una línea saltas a ese punto.
 
 Cuando inicias un álbum, una canción o una reproducción aleatoria, se reemplaza la cola actual. El reproductor no tiene un botón para repetir.
 
@@ -108,4 +108,4 @@ La música se reproduce desde el archivo original con el reproductor de audio de
 - Si se pierde la conexión, el reproductor indica que está cargando mientras Mosaik intenta volver a conectarse. Si no lo consigue, aparece un mensaje con **Reintentar**.
 - Si un vídeo falla por otro motivo, aparece un mensaje con **Reintentar**. **Reintentar** vuelve a cargar el mismo vídeo.
 - Si falla una canción, toca **Reintentar** en la página o la flecha circular en el reproductor completo.
-- Si el vídeo se entrecorta cuando no estás en casa, elige una [calidad de vídeo](#video-quality) más baja y comprueba **Ajustes › Información del servidor**. Plex limita las conexiones **Relay**.
+- Si el vídeo se entrecorta cuando no estás en casa, elige una [calidad de vídeo](#video-quality) más baja y comprueba **Ajustes › Información del servidor**. Con Plex, las conexiones **Relay** tienen un ancho de banda limitado.

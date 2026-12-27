@@ -30,12 +30,12 @@ Du kannst Filme, Folgen, ganze Staffeln und die Videos im Tab „Videos“ laden
 | Qualität | Was du bekommst |
 | --- | --- |
 | **Original** | Die unveränderte Datei mit allen Audiospuren und Untertiteln. |
-| Niedrigere Qualitäten, von 1080p bis 480p | Eine kleinere Datei, die dein Server zuerst umwandelt. Sie hat eine Audiospur, und die Untertitel, die du für das Video ausgewählt hast, sind Teil des Bildes. Für die Umwandlung ist ein Plex Pass nötig. |
+| Niedrigere Qualitäten, von 1080p bis 480p | Nur bei Plex. Eine kleinere Datei, die dein Server zuerst umwandelt. Sie hat eine Audiospur, und die Untertitel, die du für das Video ausgewählt hast, sind Teil des Bildes. Für die Umwandlung ist ein Plex Pass nötig. |
 
-- Wer den Server besitzt, muss Downloads für dein Plex-Konto erlauben.
+- Wer den Server besitzt, muss Downloads für dein Konto erlauben.
 - Downloads laufen weiter, wenn du Mosaik verlässt, aber nicht, wenn du die App im App-Umschalter wegwischst. Bei einer umgewandelten Datei geht es eventuell erst weiter, wenn du Mosaik wieder öffnest.
 - In der Kachelansicht hat ein fertiger Download einen Pfeil auf dem Cover. Der Filter **Geladen** zeigt nur fertige Downloads. Unter „Serien“ genügt für beides eine geladene Folge.
-- Wenn du ohne Verbindung etwas ansiehst, teilt Mosaik deinem Plex-Server später mit, wo du aufgehört hast und ob du bis zum Ende geschaut hast.
+- Wenn du ohne Verbindung etwas ansiehst, teilt Mosaik deinem Server später mit, wo du aufgehört hast und ob du bis zum Ende geschaut hast.
 - Um einen Download zu löschen, tippe im Menü **…** auf **Download entfernen**.
 
 **Einstellungen › Downloads** hat diese Optionen:
@@ -60,7 +60,7 @@ Unter **Einstellungen › Mediathek-Sync › Cache-Limits festlegen** bestimms
 | Bilder | Poster, Cover und andere Bilder |
 | Metadaten | Daten der Mediathek |
 
-**Cache-Informationen** zeigt, wie viel jeder Cache belegt. Dort kannst du die Caches einzeln oder alle auf einmal löschen. Auch gespeicherte Liedtexte sind dort aufgeführt; für sie gibt es kein Limit. Löschst du alle Caches, werden auch die auf dem iPhone gespeicherten Wiedergabepositionen entfernt. Positionen, die schon an deinen Plex-Server gemeldet sind, bleiben dort erhalten.
+**Cache-Informationen** zeigt, wie viel jeder Cache belegt. Dort kannst du die Caches einzeln oder alle auf einmal löschen. Auch gespeicherte Liedtexte sind dort aufgeführt; für sie gibt es kein Limit. Löschst du alle Caches, werden auch die auf dem iPhone gespeicherten Wiedergabepositionen entfernt. Positionen, die schon an deinen Server gemeldet sind, bleiben dort erhalten.
 
 Downloads sind keine Caches: Die Cache-Limits gelten nicht für sie, und wenn du die Caches löschst, bleiben sie erhalten. Downloads sind nicht Teil eines iPhone-Backups.
 

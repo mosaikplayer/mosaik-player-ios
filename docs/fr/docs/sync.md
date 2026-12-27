@@ -30,12 +30,12 @@ Vous pouvez télécharger des films, des épisodes, des saisons entières et les
 | Qualité | Ce que vous obtenez |
 | --- | --- |
 | **Qualité d’origine** | Le fichier inchangé, avec toutes ses pistes audio et tous ses sous-titres. |
-| Qualités inférieures, de 1080p à 480p | Un fichier plus petit, que votre serveur convertit d’abord. Il a une seule piste audio, et les sous-titres que vous avez sélectionnés pour la vidéo font partie de l’image. La conversion nécessite un Plex Pass. |
+| Qualités inférieures, de 1080p à 480p | Plex uniquement. Un fichier plus petit, que votre serveur convertit d’abord. Il a une seule piste audio, et les sous-titres que vous avez sélectionnés pour la vidéo font partie de l’image. La conversion nécessite un Plex Pass. |
 
-- Le propriétaire du serveur doit autoriser les téléchargements pour votre compte Plex.
+- Le propriétaire du serveur doit autoriser les téléchargements pour votre compte utilisateur.
 - Les téléchargements continuent quand vous quittez Mosaik, mais pas si vous fermez l’app dans le sélecteur d’app. Il arrive aussi qu’un fichier converti doive attendre que vous ouvriez de nouveau Mosaik.
 - Dans l’affichage en vignettes, une flèche sur l’image signale un téléchargement terminé. Le filtre **Sur cet appareil** affiche uniquement les téléchargements terminés. Dans Séries, un seul épisode téléchargé suffit dans les deux cas.
-- Si vous regardez une vidéo sans connexion, Mosaik indique plus tard à votre serveur Plex où vous avez arrêté la lecture et si vous avez vu la vidéo jusqu’au bout.
+- Si vous regardez une vidéo sans connexion, Mosaik indique plus tard à votre serveur où vous avez arrêté la lecture et si vous avez vu la vidéo jusqu’au bout.
 - Pour supprimer un téléchargement, ouvrez le menu **…** et touchez **Supprimer le téléchargement**.
 
 **Réglages › Téléchargements** contient ces options :
@@ -60,7 +60,7 @@ Dans **Réglages › Synchronisation › Limites du cache**, vous définissez 
 | Images | Affiches, pochettes et autres images |
 | Métadonnées | Données des bibliothèques |
 
-La page **Infos sur le cache** indique l’espace occupé par chaque cache. Vous pouvez y effacer les caches, un par un ou tous à la fois. Les paroles enregistrées y figurent aussi ; leur taille n’est pas limitée. Effacer tous les caches supprime aussi les positions de lecture enregistrées sur l’iPhone. Les positions déjà transmises à votre serveur Plex y sont conservées.
+La page **Infos sur le cache** indique l’espace occupé par chaque cache. Vous pouvez y effacer les caches, un par un ou tous à la fois. Les paroles enregistrées y figurent aussi ; leur taille n’est pas limitée. Effacer tous les caches supprime aussi les positions de lecture enregistrées sur l’iPhone. Les positions déjà transmises à votre serveur y sont conservées.
 
 Les téléchargements ne sont pas des caches : les limites du cache ne les concernent pas, et effacer les caches ne les supprime pas. Les téléchargements ne font pas partie des sauvegardes de l’iPhone.
 

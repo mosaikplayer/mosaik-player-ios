@@ -30,12 +30,12 @@ Você pode baixar filmes, episódios, temporadas inteiras e os vídeos da aba V�
 | Qualidade | O que você recebe |
 | --- | --- |
 | **Original** | O arquivo sem alterações, com todas as faixas de áudio e legendas. |
-| Qualidades mais baixas, de 1080p a 480p | Um arquivo menor, que seu servidor converte antes. Ele tem uma única faixa de áudio, e as legendas que você selecionou para o vídeo fazem parte da imagem. A conversão exige um Plex Pass. |
+| Qualidades mais baixas, de 1080p a 480p | Só no Plex. Um arquivo menor, que seu servidor converte antes. Ele tem uma única faixa de áudio, e as legendas que você selecionou para o vídeo fazem parte da imagem. A conversão exige um Plex Pass. |
 
-- O proprietário do servidor precisa permitir downloads para sua conta do Plex.
+- O proprietário do servidor precisa permitir downloads para seu usuário.
 - Os downloads continuam quando você sai do Mosaik, mas não quando você fecha o app no seletor de apps. Um arquivo convertido também pode ter que esperar até você abrir o Mosaik de novo.
 - Na visualização com miniaturas, um download concluído tem uma seta na capa. O filtro **No dispositivo** mostra só os downloads concluídos. Em Séries, um único episódio baixado basta para as duas coisas.
-- Se você assistir a algo sem conexão, o Mosaik informa mais tarde ao seu servidor Plex onde você parou e se chegou ao fim.
+- Se você assistir a algo sem conexão, o Mosaik informa mais tarde ao seu servidor onde você parou e se chegou ao fim.
 - Para remover um download, toque em **Remover download** no menu **…**.
 
 **Ajustes › Downloads** tem estas opções:
@@ -60,7 +60,7 @@ Você pode baixar filmes, episódios, temporadas inteiras e os vídeos da aba V�
 | Imagens | Pôsteres, capas e outras imagens |
 | Metadados | Dados da biblioteca |
 
-**Informações do cache** mostra quanto espaço cada cache ocupa. Ali você pode limpar os caches, um por um ou todos de uma vez. As letras de músicas salvas também aparecem ali; elas não têm limite de tamanho. Limpar todos os caches também apaga as posições de reprodução salvas no iPhone. As posições já informadas ao seu servidor Plex continuam nele.
+**Informações do cache** mostra quanto espaço cada cache ocupa. Ali você pode limpar os caches, um por um ou todos de uma vez. As letras de músicas salvas também aparecem ali; elas não têm limite de tamanho. Limpar todos os caches também apaga as posições de reprodução salvas no iPhone. As posições já informadas ao seu servidor continuam nele.
 
 Os downloads não são caches: os limites do cache não se aplicam a eles, e limpar os caches não os remove. Os downloads não fazem parte do backup do iPhone.
 

@@ -20,6 +20,6 @@ Steffen Klein, Anschrift wie oben
 
 ## Hinweis
 
-Mosaik ist eine unabhängige App und steht in keiner Verbindung zu Plex, Inc. Dieses Impressum gilt für die App Mosaik, diese Website und das Repository [mosaikplayer/mosaik-player-ios](https://github.com/mosaikplayer/mosaik-player-ios).
+Mosaik ist eine unabhängige App und steht in keiner Verbindung zu Plex, Inc. oder zum Jellyfin-Projekt. Dieses Impressum gilt für die App Mosaik, diese Website und das Repository [mosaikplayer/mosaik-player-ios](https://github.com/mosaikplayer/mosaik-player-ios).
 
 Informationen zum Datenschutz stehen in der [Datenschutzerklärung](/de/privacy/).

@@ -32,7 +32,7 @@ Se sua conexão for lenta demais para o original, abra o menu **…** do reprodu
 | Título | Abre os detalhes do filme ou do episódio. |
 | Botão do cadeado | Mantém a orientação atual. |
 | Botão do tamanho da imagem | “Imagem inteira” mostra a imagem completa. “Tela preenchida” ocupa a tela toda. |
-| Menu **…** | **Faixa de áudio**, **Legendas**, **Qualidade do vídeo**, **Avaliar**, **Baixar**, **Ver informações do arquivo** e **Ver detalhes do filme** ou **Ver detalhes do episódio**. |
+| Menu **…** | **Faixa de áudio**, **Legendas**, **Qualidade do vídeo**, **Avaliar** (no Jellyfin, **Adicionar aos favoritos**), **Baixar**, **Ver informações do arquivo** e **Ver detalhes do filme** ou **Ver detalhes do episódio**. |
 | Botão da fila | Aparece durante a reprodução de uma fila, por exemplo um episódio e os seguintes. Abre a lista; toque em um vídeo para ir até ele. |
 
 Gestos na imagem:
@@ -44,7 +44,7 @@ O reprodutor não tem controle de velocidade nem timer de repouso.
 
 ### Pular abertura e créditos {#skip-intros-and-credits}
 
-**Pular abertura** aparece durante a abertura de um episódio, e **Pular créditos**, durante os créditos de qualquer vídeo. Seu servidor Plex precisa ter marcado esses trechos, e para isso é necessário um Plex Pass no servidor.
+**Pular abertura** aparece durante a abertura de um episódio, e **Pular créditos**, durante os créditos de qualquer vídeo. Seu servidor precisa ter marcado esses trechos. No Plex, isso exige um Plex Pass no servidor; no Jellyfin, um plugin que encontre os trechos.
 
 - O botão aparece por 5 segundos e volta sempre que os controles estão visíveis.
 - Se houver uma cena depois dos créditos, **Pular créditos** vai direto para ela.
@@ -53,7 +53,7 @@ O reprodutor não tem controle de velocidade nem timer de repouso.
 
 ### Áudio e legendas {#audio-and-subtitles}
 
-- O Mosaik salva no Plex a faixa de áudio e as legendas que você escolhe. Em uma série, o idioma escolhido vale também para os episódios seguintes. Durante a reprodução de um vídeo baixado, sua escolha não é salva e só vale até você parar a reprodução.
+- O Mosaik salva a faixa de áudio e as legendas que você escolhe. Em uma série, o idioma escolhido vale também para os episódios seguintes. Durante a reprodução de um vídeo baixado, sua escolha não é salva e só vale até você parar a reprodução.
 - As legendas podem ser texto, como SRT ou ASS, ou imagens, como PGS ou VobSub. Podem estar dentro do arquivo ou em arquivos separados.
 
 ### Barras pretas {#black-bars}
@@ -69,7 +69,7 @@ Quando você reproduz um episódio, os seguintes entram na fila, e o reprodutor 
 
 ## Retomar {#resume}
 
-O Mosaik informa a posição da reprodução ao servidor Plex enquanto você assiste, para que outros apps do Plex possam continuar dali. No caso de um vídeo baixado, o Mosaik envia a posição depois que você para, ou mais tarde, se não houver conexão.
+O Mosaik informa a posição da reprodução ao seu servidor enquanto você assiste, para que outros apps possam continuar dali. No caso de um vídeo baixado, o Mosaik envia a posição depois que você para, ou mais tarde, se não houver conexão.
 
 É possível retomar um título quando você parou pelo menos 15 segundos depois do início e mais de 20 segundos antes do fim. Em uma série, o botão mostra com qual episódio a reprodução continua, por exemplo **Retomar (S01E02)**.
 
@@ -97,7 +97,7 @@ O PIP (Picture in Picture) começa automaticamente; o reprodutor não tem um bot
 - O reprodutor completo tem **Letra**, o seletor da saída de áudio para AirPlay e Bluetooth e a **Fila**.
 - O menu **…** do reprodutor completo tem **Criar rádio**, **Avaliar música**, **Avaliar álbum**, **Avaliar artista**, **Ver álbum**, **Ver artista** e **Mostrar informações** e, nos audiolivros, **Mostrar capítulos**.
 
-As letras vêm do seu servidor Plex ou do arquivo. As letras sincronizadas acompanham a música, e um toque em uma linha leva até aquele trecho.
+As letras vêm do seu servidor ou do arquivo. As letras sincronizadas acompanham a música, e um toque em uma linha leva até aquele trecho.
 
 Quando você inicia um álbum, uma música ou uma reprodução aleatória, a fila atual é substituída. O reprodutor não tem um botão para repetir.
 
@@ -108,4 +108,4 @@ A música é reproduzida a partir do arquivo original pelo reprodutor de áudio 
 - Se a conexão cair, o reprodutor mostra que está carregando enquanto o Mosaik tenta reconectar. Se isso não funcionar, aparece uma mensagem com **Tentar novamente**.
 - Se um vídeo falhar por outro motivo, aparece uma mensagem com **Tentar novamente**. **Tentar novamente** carrega o mesmo vídeo outra vez.
 - Se uma música falhar, toque em **Tentar novamente** na página ou na seta circular do reprodutor completo.
-- Se o vídeo travar quando você estiver fora de casa, escolha uma [qualidade de vídeo](#video-quality) mais baixa e verifique **Ajustes › Informações do servidor**. O Plex limita as conexões **Relay**.
+- Se o vídeo travar quando você estiver fora de casa, escolha uma [qualidade de vídeo](#video-quality) mais baixa e verifique **Ajustes › Informações do servidor**. No Plex, as conexões **Relay** são limitadas.

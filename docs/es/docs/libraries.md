@@ -5,13 +5,13 @@ description: Las cinco pestañas y cómo ver, ordenar, filtrar y buscar en una b
 
 ## Las cinco pestañas {#the-five-tabs}
 
-| Pestaña | Bibliotecas de Plex |
-| --- | --- |
-| Películas | Bibliotecas de películas |
-| Series | Bibliotecas de series |
-| Música | Bibliotecas musicales |
-| Fotos | Bibliotecas de fotos |
-| Vídeos | Bibliotecas de otros vídeos, por ejemplo vídeos caseros |
+| Pestaña | Bibliotecas de Plex | Bibliotecas de Jellyfin |
+| --- | --- | --- |
+| Películas | Películas | Películas |
+| Series | Series | Series |
+| Música | Música | Música |
+| Fotos | Fotos | Vídeos caseros y fotos |
+| Vídeos | Otros vídeos, por ejemplo vídeos caseros | Vídeos musicales |
 
 Toca el botón de la biblioteca, arriba a la izquierda, para elegir una sola biblioteca o la opción que las reúne todas, por ejemplo **Todas las películas**. En un perfil nuevo, cada pestaña se abre con esa opción.
 
@@ -23,7 +23,7 @@ En la barra situada debajo del título eliges cómo quieres ver una biblioteca:
 
 - **Explorar** muestra secciones como “Seguir viendo”, “Recién añadidas” y “Las mejores no vistas”.
 - **Biblioteca** muestra todo lo que contiene la biblioteca.
-- **Colecciones** y **Playlists** muestran las de tu servidor Plex.
+- **Colecciones** y **Playlists** muestran las de tu servidor.
 - **Personas**, solo en Películas, muestra el reparto y el equipo técnico. Toca una persona para ver sus películas.
 
 En Fotos hay **Cronología**, **Colecciones** y **Playlists**. En Música, el modo “Categorías” se divide en Géneros, Artistas, Álbumes y Canciones.
@@ -47,11 +47,11 @@ Desliza hacia abajo en una biblioteca para actualizarla desde el servidor.
 Toca una película, un vídeo, una serie, una temporada o un episodio para abrir sus detalles, con la descripción y las puntuaciones. Excepto los vídeos, todos muestran también el reparto y el equipo técnico, y las películas y las series muestran títulos similares.
 
 - El botón grande inicia la reproducción, por ejemplo **Reproducir película** o **Reproducir episodio**. Si hay una posición guardada, la reproducción se reanuda desde ahí, y otro botón permite volver a empezar.
-- En el menú **…** están **Puntuar**, **Reproducir a continuación**, **Añadir a la cola**, **Añadir a una playlist** y **Marcar como visto** o **Marcar como no visto**. **Reproducir a continuación** y **Añadir a la cola** aparecen en gris si no se está reproduciendo ningún vídeo.
+- En el menú **…** están **Puntuar** (con Jellyfin, **Añadir a favoritos**), **Reproducir a continuación**, **Añadir a la cola**, **Añadir a una playlist** y **Marcar como visto** o **Marcar como no visto**. **Reproducir a continuación** y **Añadir a la cola** aparecen en gris si no se está reproduciendo ningún vídeo.
 - En las películas, los vídeos y las series también está **Añadir a una colección**.
 - En las películas, los vídeos y los episodios están [**Descargar**](/es/docs/sync/#downloads) y **Ver información del archivo**, con los datos técnicos del archivo. En las temporadas está **Descargar temporada**.
 - **Actualizar metadatos**, o **Actualizar metadatos e imágenes**, vuelve a cargar desde el servidor los datos del título.
-- **Ver ediciones**, en películas y series, permite cambiar a otra edición. Aparece en gris si no hay ninguna otra.
+- **Ver ediciones**, en películas y series de un servidor Plex, permite cambiar a otra edición. Aparece en gris si no hay ninguna otra.
 - En el menú **…** también puedes reproducir una serie o una temporada en aleatorio.
 
 ## Fotos {#photos}

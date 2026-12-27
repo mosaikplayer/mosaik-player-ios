@@ -32,7 +32,7 @@ Si votre connexion est trop lente pour la qualité d’origine, ouvrez le menu 
 | Titre | Ouvre la fiche du film ou de l’épisode. |
 | Bouton de verrouillage | Conserve l’orientation actuelle. |
 | Bouton Image entière/Écran rempli | « Image entière » montre toute l’image. Avec « Écran rempli », l’image occupe tout l’écran. |
-| Menu **…** | **Piste audio**, **Sous-titres**, **Qualité vidéo**, **Noter**, **Télécharger**, **Afficher les infos du fichier**, et **Ouvrir la fiche du film** ou **Ouvrir la fiche de l’épisode**. |
+| Menu **…** | **Piste audio**, **Sous-titres**, **Qualité vidéo**, **Noter** ou, pour Jellyfin, **Ajouter aux favoris**, **Télécharger**, **Afficher les infos du fichier**, et **Ouvrir la fiche du film** ou **Ouvrir la fiche de l’épisode**. |
 | Bouton de la file d’attente | Visible pendant la lecture d’une file d’attente, par exemple un épisode et ceux qui le suivent. Ouvre la liste ; touchez une vidéo pour y passer. |
 
 Gestes sur l’image :
@@ -44,7 +44,7 @@ Le lecteur n’a ni réglage de la vitesse ni minuterie de veille.
 
 ### Passer l’intro et le générique {#skip-intros-and-credits}
 
-**Passer l’intro** apparaît pendant l’intro d’un épisode, et **Passer le générique** pendant le générique de n’importe quelle vidéo. Votre serveur Plex doit avoir repéré ces passages, ce qui nécessite un Plex Pass sur le serveur.
+**Passer l’intro** apparaît pendant l’intro d’un épisode, et **Passer le générique** pendant le générique de n’importe quelle vidéo. Votre serveur doit avoir repéré ces passages. Avec Plex, cela nécessite un Plex Pass sur le serveur ; avec Jellyfin, un plugin qui les détecte.
 
 - Le bouton s’affiche pendant 5 secondes, puis chaque fois que les commandes sont visibles.
 - Si une scène suit le générique, **Passer le générique** y mène directement.
@@ -53,7 +53,7 @@ Le lecteur n’a ni réglage de la vitesse ni minuterie de veille.
 
 ### Audio et sous-titres {#audio-and-subtitles}
 
-- Mosaik enregistre dans Plex votre choix de piste audio et de sous-titres. Dans une série, le choix de la langue s’applique aussi aux épisodes suivants. Pendant la lecture d’une vidéo téléchargée, votre choix n’est pas enregistré et ne vaut que jusqu’à l’arrêt de la lecture.
+- Mosaik enregistre votre choix de piste audio et de sous-titres. Dans une série, le choix de la langue s’applique aussi aux épisodes suivants. Pendant la lecture d’une vidéo téléchargée, votre choix n’est pas enregistré et ne vaut que jusqu’à l’arrêt de la lecture.
 - Les sous-titres peuvent être du texte, comme SRT ou ASS, ou des images, comme PGS ou VobSub. Ils peuvent se trouver dans le fichier ou dans des fichiers séparés.
 
 ### Bandes noires {#black-bars}
@@ -69,7 +69,7 @@ Quand vous lancez un épisode, les épisodes suivants sont placés dans la file 
 
 ## Reprendre la lecture {#resume}
 
-Pendant que vous regardez une vidéo, Mosaik transmet votre position de lecture au serveur Plex, pour que d’autres apps Plex puissent reprendre au même endroit. Pour une vidéo téléchargée, Mosaik envoie la position après l’arrêt de la lecture, ou plus tard s’il n’y a pas de connexion.
+Pendant que vous regardez une vidéo, Mosaik transmet votre position de lecture à votre serveur, pour que d’autres apps puissent reprendre au même endroit. Pour une vidéo téléchargée, Mosaik envoie la position après l’arrêt de la lecture, ou plus tard s’il n’y a pas de connexion.
 
 Un titre propose de reprendre la lecture si vous l’avez arrêtée au moins 15 secondes après le début et plus de 20 secondes avant la fin. Pour une série, le bouton indique l’épisode qui sera repris, par exemple **Reprendre (S01E02)**.
 
@@ -97,7 +97,7 @@ Sur la même page, **Mémoire tampon** définit la durée de vidéo que Mosaik c
 - Le lecteur complet contient les **Paroles**, le choix de la sortie audio pour AirPlay et Bluetooth, et la **File d’attente**.
 - Le menu **…** du lecteur complet contient **Créer une station**, **Noter le morceau**, **Noter l’album**, **Noter l’artiste**, **Voir l’album**, **Voir l’artiste** et **Afficher les infos**, et pour les livres audio **Afficher les chapitres**.
 
-Les paroles proviennent de votre serveur Plex ou du fichier. Les paroles synchronisées suivent le morceau ; touchez une ligne pour aller à ce passage.
+Les paroles proviennent de votre serveur ou du fichier. Les paroles synchronisées suivent le morceau ; touchez une ligne pour aller à ce passage.
 
 Quand vous lancez un album, un morceau ou une lecture aléatoire, la file d’attente actuelle est remplacée. Le lecteur n’a pas de bouton de répétition.
 
@@ -108,4 +108,4 @@ La musique est lue à partir du fichier original par le lecteur audio d’iOS. S
 - Si la connexion est perdue, un indicateur de chargement s’affiche pendant que Mosaik se reconnecte. En cas d’échec, un message avec **Réessayer** apparaît.
 - Si la lecture d’une vidéo échoue pour une autre raison, un message avec **Réessayer** apparaît. **Réessayer** charge de nouveau la même vidéo.
 - Si la lecture d’un morceau échoue, touchez **Réessayer** sur la page, ou la flèche circulaire dans le lecteur complet.
-- Si la vidéo saccade quand vous n’êtes pas chez vous, choisissez une [qualité vidéo](#video-quality) inférieure et vérifiez **Réglages › Infos du serveur**. Plex limite les connexions **Relay**.
+- Si la vidéo saccade quand vous n’êtes pas chez vous, choisissez une [qualité vidéo](#video-quality) inférieure et vérifiez **Réglages › Infos du serveur**. Avec Plex, les connexions **Relay** sont limitées.

@@ -1,10 +1,10 @@
 # Interface texts per language; the theme's README lists the keys.
 en:
-  tagline: An iOS player for your own Plex Media Server
-  description: An iOS player for your own Plex Media Server
+  tagline: An iOS player for your own Plex or Jellyfin server
+  description: An iOS player for your own Plex or Jellyfin server
 de:
-  tagline: Ein iOS-Player für deinen eigenen Plex Media Server
-  description: Ein iOS-Player für deinen eigenen Plex Media Server
+  tagline: Ein iOS-Player für deinen eigenen Plex- oder Jellyfin-Server
+  description: Ein iOS-Player für deinen eigenen Plex- oder Jellyfin-Server
   skip: Zum Inhalt springen
   menu: Menü
   main_nav: Hauptnavigation
@@ -18,8 +18,8 @@ de:
   home: Zur Startseite
   language: Sprache
 fr:
-  tagline: Un lecteur iOS pour votre propre Plex Media Server
-  description: Un lecteur iOS pour votre propre Plex Media Server
+  tagline: Un lecteur iOS pour votre propre serveur Plex ou Jellyfin
+  description: Un lecteur iOS pour votre propre serveur Plex ou Jellyfin
   skip: Aller au contenu
   menu: Menu
   main_nav: Navigation principale
@@ -33,8 +33,8 @@ fr:
   home: Retour à la page d’accueil
   language: Langue
 es:
-  tagline: Un reproductor de iOS para tu propio Plex Media Server
-  description: Un reproductor de iOS para tu propio Plex Media Server
+  tagline: Un reproductor de iOS para tu propio servidor Plex o Jellyfin
+  description: Un reproductor de iOS para tu propio servidor Plex o Jellyfin
   skip: Saltar al contenido
   menu: Menú
   main_nav: Navegación principal
@@ -48,8 +48,8 @@ es:
   home: Volver a la página de inicio
   language: Idioma
 pt-BR:
-  tagline: Um reprodutor de iOS para seu próprio Plex Media Server
-  description: Um reprodutor de iOS para seu próprio Plex Media Server
+  tagline: Um reprodutor de iOS para seu próprio servidor Plex ou Jellyfin
+  description: Um reprodutor de iOS para seu próprio servidor Plex ou Jellyfin
   skip: Ir para o conteúdo
   menu: Menu
   main_nav: Navegação principal

@@ -5,13 +5,13 @@ description: Les cinq onglets, et comment afficher, trier et filtrer une bibliot
 
 ## Les cinq onglets {#the-five-tabs}
 
-| Onglet | Bibliothèques Plex |
-| --- | --- |
-| Films | Bibliothèques de films |
-| Séries | Bibliothèques de séries |
-| Musique | Bibliothèques musicales |
-| Photos | Bibliothèques de photos |
-| Vidéos | Bibliothèques d’autres vidéos, par exemple de vidéos personnelles |
+| Onglet | Bibliothèques Plex | Bibliothèques Jellyfin |
+| --- | --- | --- |
+| Films | Films | Films |
+| Séries | Séries | Séries |
+| Musique | Musique | Musique |
+| Photos | Photos | Vidéos et photos personnelles |
+| Vidéos | Autres vidéos, par exemple des vidéos personnelles | Clips musicaux |
 
 Touchez le bouton de la bibliothèque, en haut à gauche, pour choisir une seule bibliothèque ou l’entrée qui les réunit toutes, comme **Tous les films**. Dans un nouveau profil, chaque onglet s’ouvre sur cette entrée commune.
 
@@ -23,7 +23,7 @@ La barre située sous le titre permet de passer d’une présentation de la bibl
 
 - **Explorer** affiche des rangées comme « Continuer à regarder », « Derniers films ajoutés » et « Meilleurs films non vus ».
 - **Bibliothèque** affiche tout le contenu de la bibliothèque.
-- **Collections** et **Playlists** affichent celles de votre serveur Plex.
+- **Collections** et **Playlists** affichent celles de votre serveur.
 - **Personnes**, uniquement dans Films, affiche la distribution et l’équipe technique. Touchez une personne pour voir ses films.
 
 Photos propose **Chronologie**, **Collections** et **Playlists**. Dans Musique, le mode « Catégories » est divisé en Genres, Artistes, Albums et Morceaux.
@@ -47,11 +47,11 @@ Dans une bibliothèque, tirez la page vers le bas pour l’actualiser depuis le 
 Touchez un film, une vidéo, une série, une saison ou un épisode pour ouvrir sa fiche, avec la description et les notes. Toutes les fiches, sauf celles des vidéos, présentent aussi la distribution et l’équipe technique, et celles des films et des séries montrent des titres associés.
 
 - Le grand bouton lance la lecture, par exemple **Lire le film** ou **Lire l’épisode**. Si une position est enregistrée, la lecture reprend à cet endroit, et un autre bouton permet de lire depuis le début.
-- Le menu **…** contient **Noter**, **Lire ensuite**, **Ajouter à la file d’attente**, **Ajouter à une playlist**, et **Marquer comme vu** ou **Marquer comme non vu**. **Lire ensuite** et **Ajouter à la file d’attente** sont grisés si aucune vidéo n’est en cours de lecture.
+- Le menu **…** contient **Noter** ou, pour Jellyfin, **Ajouter aux favoris**, **Lire ensuite**, **Ajouter à la file d’attente**, **Ajouter à une playlist**, et **Marquer comme vu** ou **Marquer comme non vu**. **Lire ensuite** et **Ajouter à la file d’attente** sont grisés si aucune vidéo n’est en cours de lecture.
 - Pour les films, les vidéos et les séries, ce menu contient aussi **Ajouter à une collection**.
 - Pour les films, les vidéos et les épisodes, le menu contient [**Télécharger**](/fr/docs/sync/#downloads), et **Afficher les infos du fichier** avec les données techniques du fichier. Pour une saison, il contient **Télécharger la saison**.
 - **Actualiser les métadonnées**, ou **Actualiser les métadonnées et les images**, recharge les données du titre depuis le serveur.
-- **Afficher les éditions**, pour les films et les séries, permet de passer à une autre édition. L’option est grisée s’il n’y en a pas.
+- **Afficher les éditions**, pour les films et les séries d’un serveur Plex, permet de passer à une autre édition. L’option est grisée s’il n’y en a pas.
 - Le menu **…** permet aussi de lire une série ou une saison en aléatoire.
 
 ## Photos {#photos}

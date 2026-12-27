@@ -7,13 +7,13 @@ faq:
   - q: The player says "Direct Play unavailable". What can I do?
     a: "Mosaik starts a video from your server with the original file. The message names the reason why that did not work. A movie split into several files is not supported. **Video Quality** does not help here, because it can be changed only once a video plays."
   - q: Video stutters or does not start when I am away from home.
-    a: "Open **Settings › Server Info**. If the connection is **Relay**, Plex limits its bandwidth. Set up remote access on your Plex server, or enter the server's address under **Custom Address**."
+    a: "Open **Settings › Server Info**. With Plex, a **Relay** connection has a limited bandwidth: set up remote access on your Plex server, or enter the server's address under **Custom Address**. With both kinds of server, a lower **Video Quality** in the player helps on a slow connection."
   - q: Filters or search miss items.
     a: "They use the library data on the iPhone. Open **Settings › Library Sync › Metadata Sync** and check that a sync has finished, or tap **Run Now**."
   - q: Mosaik does not find my server at home.
-    a: "Check that Mosaik may use the local network: iOS **Settings › Privacy & Security › Local Network**. If you already have a profile and the server is still not found, enter its address under **Settings › Server Info › Custom Address**."
+    a: "Check that Mosaik may use the local network: iOS **Settings › Privacy & Security › Local Network**. If you already have a profile and the server is still not found, enter its address under **Settings › Server Info**: **Custom Address** for Plex, **Address** for Jellyfin."
   - q: I forgot the passcode of a profile.
-    a: "A passcode cannot be reset. If you can open another profile, set up a new profile for the same Plex user under **Settings › Manage Profiles › Add Profile**. If Mosaik opens with the locked profile, delete the app and install it again. This removes all profiles and their downloads from the iPhone. See [Privacy and app lock](/docs/privacy-lock/)."
+    a: "A passcode cannot be reset. If you can open another profile, set up a new profile for the same user under **Settings › Manage Profiles › Add Profile**. If Mosaik opens with the locked profile, delete the app and install it again. This removes all profiles and their downloads from the iPhone. See [Privacy and app lock](/docs/privacy-lock/)."
   - q: How do I sign out?
     a: "Delete the profile under **Settings › Manage Profiles**. This removes its sign-in, settings, cached data and downloads from the iPhone."
 ---
@@ -30,10 +30,10 @@ A good bug report says:
 
 ## What never to post
 
-Issues and discussions are public. Do not post Plex tokens, passwords, server addresses, account email addresses, or screenshots that show them.
+Issues and discussions are public. Do not post access tokens, passwords, server addresses, account email addresses, or screenshots that show them.
 
 ## Other contact
 
 If you cannot use GitHub, write to [mosaikplayer@mailbox.org](mailto:mosaikplayer@mailbox.org). Security problems: see the [security policy](https://github.com/mosaikplayer/mosaik-player-ios/security/policy).
 
-Mosaik is an independent app and is not affiliated with Plex. For problems with your Plex server or Plex account, use [Plex support](https://support.plex.tv/).
+Mosaik is an independent app and is not affiliated with Plex or the Jellyfin project. For problems with your server or account, use [Plex support](https://support.plex.tv/) or the [Jellyfin help page](https://jellyfin.org/contact/).

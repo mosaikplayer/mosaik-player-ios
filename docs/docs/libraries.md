@@ -5,13 +5,13 @@ description: The five tabs, and how to view, sort, filter and search a library.
 
 ## The five tabs
 
-| Tab | Plex libraries |
-| --- | --- |
-| Movies | Movie libraries |
-| Series | TV show libraries |
-| Music | Music libraries |
-| Photos | Photo libraries |
-| Videos | Other-video libraries, such as home videos |
+| Tab | Plex libraries | Jellyfin libraries |
+| --- | --- | --- |
+| Movies | Movies | Movies |
+| Series | TV shows | Shows |
+| Music | Music | Music |
+| Photos | Photos | Home videos and photos |
+| Videos | Other videos, such as home videos | Music videos |
 
 Tap the library button at the top left to choose one library, or the combined entry such as **All Movies**. A new profile opens every tab on its combined entry.
 
@@ -23,7 +23,7 @@ The bar below the title switches between the ways to look at a library:
 
 - **Explore** shows shelves such as Continue Watching, Recently Added and Best Unwatched.
 - **Browse** shows everything in the library.
-- **Collections** and **Playlists** show the ones from your Plex server.
+- **Collections** and **Playlists** show the ones from your server.
 - **People**, in Movies only, shows cast and crew. Tap a person to see their movies.
 
 Photos has **Timeline**, **Collections** and **Playlists**. Music's Browse mode is divided into Genres, Artists, Albums and Songs.
@@ -47,11 +47,11 @@ Pull down in a library to refresh it from the server.
 Tap a movie, video, series, season or episode to open its details with the description and ratings. All except videos also show cast and crew, and movies and series show related titles.
 
 - The large button starts playback, for example **Play Movie** or **Play Episode**. With a saved position, it resumes there, and a separate button starts over.
-- The **…** menu has **Rate**, **Play Next**, **Add to Queue**, **Add to Playlist**, and **Mark as Watched** or **Mark as Unwatched**. **Play Next** and **Add to Queue** are gray unless a video is playing.
+- The **…** menu has **Rate**, or for Jellyfin **Add to Favorites**, **Play Next**, **Add to Queue**, **Add to Playlist**, and **Mark as Watched** or **Mark as Unwatched**. **Play Next** and **Add to Queue** are gray unless a video is playing.
 - Movies, videos and series also have **Add to Collection**.
 - Movies, videos and episodes have [**Download**](/docs/sync/#downloads), and **Show File Details** with the technical data of the file. A season has **Download Season**.
 - **Refresh Metadata**, or **Refresh Metadata and Artwork**, loads the data of the title from the server again.
-- **Show Editions**, for movies and series, switches to another edition. It is gray when there is none.
+- **Show Editions**, for movies and series on a Plex server, switches to another edition. It is gray when there is none.
 - A series or season can also be shuffled from the **…** menu.
 
 ## Photos

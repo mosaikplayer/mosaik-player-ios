@@ -1,10 +1,10 @@
 ---
 title: Mosaik
 layout: home
-description: "Mosaik ist eine unabhängige iPhone-App für Filme, Serien, Musik, Fotos und andere Videos auf deinem eigenen Plex Media Server, mit Profilen, die du sperren kannst."
+description: "Mosaik ist eine unabhängige iPhone-App für Filme, Serien, Musik, Fotos und andere Videos auf deinem eigenen Plex- oder Jellyfin-Server, mit Profilen, die du sperren kannst."
 hero:
   icon: true
-  headline: "Filme, Serien, Musik und Fotos von deinem eigenen Plex-Server"
+  headline: "Filme, Serien, Musik und Fotos von deinem eigenen Plex- oder Jellyfin-Server"
   tagline: "Alle Mediatheken in einer iPhone-App. Wähle deine Kachelgröße und gib jeder Person ein Profil, das sie sperren kann."
   note: "Zurzeit als Beta in TestFlight, später im App Store. Für iPhones mit iOS 26 oder neuer."
   screenshots:
@@ -18,7 +18,7 @@ features:
 
       - Reihen wie „Weiter ansehen“ und „Zuletzt hinzugefügte Filme“
       - Sortieren, filtern und suchen, mit einer A–Z-Leiste
-      - Sammlungen und Playlists von deinem Plex-Server
+      - Sammlungen und Playlists von deinem Server
       - Tabs neu anordnen oder ausblenden
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Kachelgröße und Aussehen nach deiner Wahl"
@@ -61,7 +61,7 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
   - title: "Ein Profil für jede Person"
     text: |
-      Ein Profil gehört zu einer Person und einem Server in Plex und umfasst die Mediatheken, die du auswählst. Profile wechselst du von jedem Tab aus.
+      Ein Profil gehört zu einer Person und einem Plex- oder Jellyfin-Server und umfasst die Mediatheken, die du auswählst. Profile wechselst du von jedem Tab aus.
 
       - Personen aus Plex Home, mit ihrer PIN, falls eine festgelegt ist
       - Weitere Profile für andere Personen oder andere Server
@@ -78,22 +78,22 @@ features:
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }
 grid:
   title: "Für deinen eigenen Server gemacht"
-  lead: "Mosaik verbindet sich mit Plex und mit den Plex-Servern, die du auswählst. Manche Trailer und Bilder kommen von anderen Servern, auf die Plex verweist, und Apple Karten zeigt, wo ein Foto aufgenommen wurde."
+  lead: "Mosaik verbindet sich mit Plex und mit den Plex-Servern, die du auswählst, oder nur mit deinem Jellyfin-Server. Bei Plex kommen manche Trailer und Bilder von anderen Servern, auf die Plex verweist. Apple Karten zeigt, wo ein Foto aufgenommen wurde."
   items:
     - { title: "Kein Tracking", text: "Mosaik hat keine Analysefunktionen, keine Werbung und keinen Server des Entwicklers." }
-    - { title: "Das Passwort bleibt bei Plex", text: "Du meldest dich auf der Seite von Plex an. Mosaik sieht dein Passwort nie." }
+    - { title: "Dein Passwort wird nicht gespeichert", text: "Bei Plex meldest du dich auf der Seite von Plex an. Bei Jellyfin sendet Mosaik das Passwort an deinen Server und behält es nicht." }
     - { title: "Die Anmeldung bleibt auf dem iPhone", text: "Die Anmeldung jedes Profils liegt im Schlüsselbund von iOS und wird nicht synchronisiert." }
     - { title: "Originaldateien", text: "Mosaik spielt die Originaldatei ab. Dein Server wandelt ein Video nur um, wenn du eine niedrigere Qualität wählst." }
-    - { title: "In einer anderen App fortsetzen", text: "Mosaik meldet deine Position an deinen Plex-Server, damit du in einer anderen App dort weitermachen kannst." }
-    - { title: "Auf deinem Server gesichert", text: "Mosaik sichert Bewertungen, Playlists, Sammlungen und die Auswahl von Audiospur und Untertiteln auf deinem Plex-Server." }
+    - { title: "In einer anderen App fortsetzen", text: "Mosaik meldet deine Position an deinen Server, damit du in einer anderen App dort weitermachen kannst." }
+    - { title: "Auf deinem Server gesichert", text: "Mosaik sichert Favoriten, Playlists, Sammlungen und deine Auswahl von Audiospur und Untertiteln auf deinem Server, bei Plex auch Bewertungen." }
 faq_title: "Fragen und Antworten"
 faq:
   - q: "Was brauche ich?"
-    a: "Ein iPhone mit iOS 26 oder neuer, ein Plex-Konto und einen Plex Media Server, auf den dieses Konto zugreifen kann. Siehe [Erste Schritte](/de/docs/)."
-  - q: "Kommt Mosaik von Plex?"
-    a: "Nein. Mosaik ist eine unabhängige App. Sie steht in keiner Verbindung zu Plex und wird nicht von Plex unterstützt."
+    a: "Ein iPhone mit iOS 26 oder neuer und entweder ein Plex-Konto mit einem Plex Media Server, auf den es zugreifen kann, oder ein Benutzerkonto auf einem Jellyfin-Server ab Version 12. Siehe [Erste Schritte](/de/docs/)."
+  - q: "Kommt Mosaik von Plex oder Jellyfin?"
+    a: "Nein. Mosaik ist eine unabhängige App. Sie steht in keiner Verbindung zu Plex oder zum Jellyfin-Projekt und wird von keinem der beiden unterstützt."
   - q: "Sammelt Mosaik Daten über mich?"
     a: "Die App selbst sendet dem Entwickler keine Daten. Während der Beta in TestFlight erhält der Entwickler von Apple Absturzberichte, Nutzungsinformationen und das Feedback, das du sendest. Einzelheiten stehen in der [Datenschutzerklärung](/de/privacy/)."
   - q: "Kann ich Medien laden, um sie offline abzuspielen?"
-    a: "Ja. Du kannst Filme, Folgen, ganze Staffeln und andere Videos laden, in Originalqualität oder von deinem Server in eine kleinere Datei umgewandelt. Musik und Fotos lassen sich nicht laden. Siehe [Downloads](/de/docs/sync/#downloads)."
+    a: "Ja. Du kannst Filme, Folgen, ganze Staffeln und andere Videos laden, in Originalqualität oder, bei Plex, von deinem Server in eine kleinere Datei umgewandelt. Musik und Fotos lassen sich nicht laden. Siehe [Downloads](/de/docs/sync/#downloads)."
 ---

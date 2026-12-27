@@ -30,12 +30,12 @@ You can download movies, episodes, whole seasons and the videos in the Videos ta
 | Quality | What you get |
 | --- | --- |
 | **Original** | The unchanged file, with all its audio tracks and subtitles. |
-| Lower qualities, from 1080p to 480p | A smaller file that your server converts first. It has one audio track, and the subtitle you selected for the video is part of the picture. Converting needs a Plex Pass. |
+| Lower qualities, from 1080p to 480p | Plex only. A smaller file that your server converts first. It has one audio track, and the subtitle you selected for the video is part of the picture. Converting needs a Plex Pass. |
 
-- The server's owner must allow downloads for your Plex account.
+- The server's owner must allow downloads for your user.
 - Downloads continue when you leave Mosaik, but not when you swipe it away in the app switcher. A converted file may also have to wait until you open Mosaik again.
 - In the tile view, a finished download has an arrow on its cover. The **Downloaded** filter shows only finished downloads. In Series, one downloaded episode is enough for both.
-- If you watch without a connection, Mosaik later tells your Plex server where you stopped and whether you finished.
+- If you watch without a connection, Mosaik later tells your server where you stopped and whether you finished.
 - To delete a download, tap **Remove Download** in the **…** menu.
 
 **Settings › Downloads** has these options:
@@ -60,7 +60,7 @@ You can download movies, episodes, whole seasons and the videos in the Videos ta
 | Artwork | Posters, covers and other pictures |
 | Metadata | Library data |
 
-**Show Cache Information** shows how much each cache uses. You can clear the caches there, one by one or all at once. Stored lyrics are listed there too; they have no size limit. Clearing all caches also removes the resume positions stored on the iPhone. Positions already reported to your Plex server stay there.
+**Show Cache Information** shows how much each cache uses. You can clear the caches there, one by one or all at once. Stored lyrics are listed there too; they have no size limit. Clearing all caches also removes the resume positions stored on the iPhone. Positions already reported to your server stay there.
 
 Downloads are not caches: the cache limits do not apply to them, and clearing the caches does not delete them. Downloads are not part of an iPhone backup.
 

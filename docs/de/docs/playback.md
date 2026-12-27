@@ -32,7 +32,7 @@ Ist deine Verbindung zu langsam für das Original, öffne im Player das Menü *
 | Titel | Öffnet die Details des Films oder der Folge. |
 | Taste mit dem Schloss | Sperrt die aktuelle Ausrichtung. |
 | Taste für „Ganzes Bild“ und „Bildschirmfüllend“ | „Ganzes Bild“ zeigt das Bild vollständig. „Bildschirmfüllend“ füllt den Bildschirm. |
-| Menü **…** | **Audiospur**, **Untertitel**, **Videoqualität**, **Bewerten**, **Laden**, **Dateidetails öffnen** und **Filmdetails öffnen** oder **Folgendetails öffnen**. |
+| Menü **…** | **Audiospur**, **Untertitel**, **Videoqualität**, **Bewerten** oder bei Jellyfin **Zu Favoriten hinzufügen**, **Laden**, **Dateidetails öffnen** und **Filmdetails öffnen** oder **Folgendetails öffnen**. |
 | Taste für die Warteliste | Erscheint, während eine Warteliste läuft, zum Beispiel eine Folge und die nachfolgenden. Sie öffnet die Liste; tippe auf ein Video, um dorthin zu springen. |
 
 Gesten auf dem Bild:
@@ -44,7 +44,7 @@ Der Player hat keine Geschwindigkeitsregelung und keinen Sleep-Timer.
 
 ### Intro und Abspann überspringen {#skip-intros-and-credits}
 
-**Intro überspringen** erscheint während des Intros einer Folge, **Abspann überspringen** bei jedem Video während des Abspanns. Dein Plex-Server muss diese Stellen markiert haben. Dafür braucht der Server einen Plex Pass.
+**Intro überspringen** erscheint während des Intros einer Folge, **Abspann überspringen** bei jedem Video während des Abspanns. Dein Server muss diese Stellen markiert haben. Bei Plex braucht der Server dafür einen Plex Pass, bei Jellyfin ein Plugin, das sie findet.
 
 - Die Taste erscheint für 5 Sekunden und danach immer, wenn die Bedienelemente zu sehen sind.
 - Folgt nach dem Abspann noch eine Szene, springt **Abspann überspringen** dorthin.
@@ -53,7 +53,7 @@ Der Player hat keine Geschwindigkeitsregelung und keinen Sleep-Timer.
 
 ### Audio und Untertitel {#audio-and-subtitles}
 
-- Mosaik sichert deine Auswahl von Audiospur und Untertiteln in Plex. Bei einer Serie gilt die gewählte Sprache auch für spätere Folgen. Während ein geladenes Video läuft, wird deine Auswahl nicht gesichert und gilt nur, bis du die Wiedergabe beendest.
+- Mosaik sichert deine Auswahl von Audiospur und Untertiteln. Bei einer Serie gilt die gewählte Sprache auch für spätere Folgen. Während ein geladenes Video läuft, wird deine Auswahl nicht gesichert und gilt nur, bis du die Wiedergabe beendest.
 - Untertitel können Text sein, etwa SRT oder ASS, oder Bilder, etwa PGS oder VobSub. Sie können in der Datei enthalten oder eigene Dateien sein.
 
 ### Schwarze Balken {#black-bars}
@@ -69,7 +69,7 @@ Wenn du eine Folge abspielst, kommen die nächsten Folgen in die Warteliste, und
 
 ## Fortsetzen {#resume}
 
-Mosaik meldet deine Position während der Wiedergabe an den Plex-Server, damit du in anderen Plex-Apps dort weitermachen kannst. Bei einem geladenen Video sendet Mosaik die Position, nachdem du die Wiedergabe beendet hast, oder später, falls gerade keine Verbindung besteht.
+Mosaik meldet deine Position während der Wiedergabe an deinen Server, damit du in anderen Apps dort weitermachen kannst. Bei einem geladenen Video sendet Mosaik die Position, nachdem du die Wiedergabe beendet hast, oder später, falls gerade keine Verbindung besteht.
 
 Du kannst ein Video fortsetzen, wenn du mindestens 15 Sekunden nach dem Anfang und mehr als 20 Sekunden vor dem Ende aufgehört hast. Bei einer Serie nennt die Taste die Folge, mit der es weitergeht, zum Beispiel **Fortsetzen (S01E02)**.
 
@@ -97,7 +97,7 @@ Bild-in-Bild startet von selbst; der Player hat keine Taste dafür. Es zeigt das
 - Im großen Player findest du **Liedtext**, die Auswahl der Audioausgabe für AirPlay und Bluetooth und die **Warteliste**.
 - Im Menü **…** des großen Players findest du **Sender erstellen**, **Titel bewerten**, **Album bewerten**, **Künstler:in bewerten**, **Album öffnen**, **Künstler:in öffnen** und **Info einblenden**, bei Hörbüchern auch **Kapitel einblenden**.
 
-Liedtexte kommen von deinem Plex-Server oder aus der Datei. Mitlaufende Liedtexte folgen der Musik. Tippst du auf eine Zeile, springt die Wiedergabe dorthin.
+Liedtexte kommen von deinem Server oder aus der Datei. Mitlaufende Liedtexte folgen der Musik. Tippst du auf eine Zeile, springt die Wiedergabe dorthin.
 
 Startest du ein Album, einen Titel oder eine Zufallswiedergabe, ersetzt das die aktuelle Warteliste. Der Player hat keine Taste zum Wiederholen.
 
@@ -108,4 +108,4 @@ Mosaik spielt Musik aus der Originaldatei ab, und zwar mit dem Audioplayer von i
 - Bricht die Verbindung ab, zeigt der Player an, dass er lädt, während Mosaik versucht, sie wiederherzustellen. Gelingt das nicht, erscheint eine Meldung mit **Erneut versuchen**.
 - Lässt sich ein Video aus einem anderen Grund nicht abspielen, erscheint ebenfalls eine Meldung mit **Erneut versuchen**. **Erneut versuchen** lädt dasselbe Video noch einmal.
 - Lässt sich ein Titel nicht abspielen, tippe auf der Seite auf **Erneut versuchen** oder im großen Player auf den runden Pfeil.
-- Stockt ein Video unterwegs, wähle eine niedrigere [Videoqualität](#video-quality) und prüfe **Einstellungen › Server-Info**. Eine Verbindung über **Relay** wird von Plex begrenzt.
+- Stockt ein Video unterwegs, wähle eine niedrigere [Videoqualität](#video-quality) und prüfe **Einstellungen › Server-Info**. Bei Plex ist eine Verbindung über **Relay** begrenzt.

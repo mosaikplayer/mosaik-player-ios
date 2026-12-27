@@ -1,6 +1,6 @@
 title: Mosaik
-tagline: An iOS player for your own Plex Media Server
-description: An iOS player for your own Plex Media Server
+tagline: An iOS player for your own Plex or Jellyfin server
+description: An iOS player for your own Plex or Jellyfin server
 lang: en
 url: https://mosaikplayer.app
 baseurl: ""

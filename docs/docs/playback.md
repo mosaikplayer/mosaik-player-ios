@@ -32,7 +32,7 @@ If your connection is too slow for the original, open the player's **…** menu,
 | Title | Opens the details of the movie or episode. |
 | Lock button | Keeps the current orientation. |
 | Full and Max button | Full shows the whole picture. Max fills the screen. |
-| **…** menu | **Audio Stream**, **Subtitles**, **Video Quality**, **Rate**, **Download**, **Show File Info**, and **Show Movie Details** or **Show Episode Details**. |
+| **…** menu | **Audio Stream**, **Subtitles**, **Video Quality**, **Rate** or for Jellyfin **Add to Favorites**, **Download**, **Show File Info**, and **Show Movie Details** or **Show Episode Details**. |
 | Queue button | Shown while a queue plays, for example an episode and the ones after it. Opens the list; tap an item to jump to it. |
 
 Gestures on the picture:
@@ -44,7 +44,7 @@ The player has no speed control and no sleep timer.
 
 ### Skip intros and credits
 
-**Skip Intro** appears during the intro of an episode, and **Skip Credits** during the credits of any video. Your Plex server must have marked these parts, which needs a Plex Pass on the server.
+**Skip Intro** appears during the intro of an episode, and **Skip Credits** during the credits of any video. Your server must have marked these parts. With Plex this needs a Plex Pass on the server, with Jellyfin a plugin that finds them.
 
 - The button shows for 5 seconds, and again whenever the controls are visible.
 - If a scene follows the credits, **Skip Credits** jumps to it.
@@ -53,7 +53,7 @@ The player has no speed control and no sleep timer.
 
 ### Audio and subtitles
 
-- Mosaik saves your audio and subtitle choice to Plex. In a series, the language choice also applies to later episodes. While a downloaded video plays, your choice is not saved and applies only until you stop.
+- Mosaik saves your audio and subtitle choice. In a series, the language choice also applies to later episodes. While a downloaded video plays, your choice is not saved and applies only until you stop.
 - Subtitles can be text, such as SRT or ASS, or images, such as PGS or VobSub. They can be inside the file or separate files.
 
 ### Black bars
@@ -69,7 +69,7 @@ Playing an episode queues the following episodes, and the player continues with 
 
 ## Resume
 
-Mosaik reports your position to the Plex server while you watch, so other Plex apps can continue there. For a downloaded video, Mosaik sends the position after you stop, or later if there is no connection.
+Mosaik reports your position to your server while you watch, so other apps can continue there. For a downloaded video, Mosaik sends the position after you stop, or later if there is no connection.
 
 A title offers to resume when you stopped at least 15 seconds after the start and more than 20 seconds before the end. For a series, the button names the episode it continues with, for example **Resume (S01E02)**.
 
@@ -97,7 +97,7 @@ Picture in Picture starts by itself; the player has no button for it. It shows t
 - The full player has **Lyrics**, the audio output picker for AirPlay and Bluetooth, and the **Play Queue**.
 - The full player's **…** menu has **Create Station**, **Rate Song**, **Rate Album**, **Rate Artist**, **Go to Album**, **Go to Artist** and **Show Info**, and for audiobooks **Show Chapter**.
 
-Lyrics come from your Plex server or from the file. Timed lyrics follow the song, and tapping a line jumps to it.
+Lyrics come from your server or from the file. Timed lyrics follow the song, and tapping a line jumps to it.
 
 Starting an album, a song or a shuffle replaces the current queue. The player has no repeat switch.
 
@@ -108,4 +108,4 @@ Music is played from the original file by the audio player of iOS. A file in a f
 - A lost connection shows as buffering while Mosaik reconnects. If that fails, a message with **Retry** appears.
 - If a video fails for another reason, a message with **Retry** appears. **Retry** loads the same video again.
 - If a song fails, tap **Try Again** on the page, or the circular arrow in the full player.
-- If video stutters away from home, choose a lower [video quality](#video-quality) and check **Settings › Server Info**. A **Relay** connection is limited by Plex.
+- If video stutters away from home, choose a lower [video quality](#video-quality) and check **Settings › Server Info**. With Plex, a **Relay** connection is limited.

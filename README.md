@@ -1,6 +1,6 @@
 # Mosaik
 
-Mosaik is an iOS app for browsing and playing the movies, series, music, photos and videos on your own Plex Media Server. It is an independent client and is not affiliated with or endorsed by Plex.
+Mosaik is an iOS app for browsing and playing the movies, series, music, photos and videos on your own Plex or Jellyfin server. It is an independent client and is not affiliated with or endorsed by Plex or the Jellyfin project.
 
 This repository is Mosaik's public home. The app's own source code is private.
 
