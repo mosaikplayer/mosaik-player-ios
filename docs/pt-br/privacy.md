@@ -4,9 +4,9 @@ title: Política de privacidade
 
 Somente o [texto em alemão](/de/privacy/) é juridicamente vinculante. A versão em português é uma tradução.
 
-Última atualização: 26 de dezembro de 2026
+Última atualização: 27 de dezembro de 2026
 
-Esta política de privacidade se aplica ao app Mosaik para iOS, a este site e aos canais de contato com o desenvolvedor. O Mosaik reproduz a mídia do seu próprio Plex Media Server.
+Esta política de privacidade se aplica ao app Mosaik para iOS, a este site e aos canais de contato com o desenvolvedor. O Mosaik reproduz a mídia do seu próprio Plex Media Server ou servidor Jellyfin.
 
 ## 1. Controlador
 
@@ -20,7 +20,7 @@ Nenhum encarregado da proteção de dados foi nomeado, porque a nomeação não 
 
 ## 2. Resumo
 
-O Mosaik não tem funções de análise, rastreamento ou publicidade nem usa nenhum servidor do desenvolvedor. O app não envia nenhum dado ao desenvolvedor. Ele se conecta ao Plex e aos servidores Plex que você escolhe. Algumas imagens e alguns vídeos são carregados de outros servidores indicados pelo Plex ou pelo seu servidor Plex. Quando você abre uma foto que contém o lugar onde foi tirada, o app pede à Apple o nome do lugar e um mapa; você pode desativar isso (seção 4). Este site não usa cookies e não carrega conteúdo de terceiros. Ele só salva um valor no seu navegador quando você alterna entre a aparência clara e a escura ou escolhe um idioma (seção 3).
+O Mosaik não tem funções de análise, rastreamento ou publicidade nem usa nenhum servidor do desenvolvedor. O app não envia nenhum dado ao desenvolvedor. Ele se conecta ao Plex e aos servidores Plex que você escolhe, ou ao servidor Jellyfin cujo endereço você digita. Algumas imagens e alguns vídeos são carregados de outros servidores indicados pelo Plex ou pelo seu servidor Plex. Quando você abre uma foto que contém o lugar onde foi tirada, o app pede à Apple o nome do lugar e um mapa; você pode desativar isso (seção 4). Este site não usa cookies e não carrega conteúdo de terceiros. Ele só salva um valor no seu navegador quando você alterna entre a aparência clara e a escura ou escolhe um idioma (seção 3).
 
 O desenvolvedor só recebe dados pessoais se você escrever para ele, relatar um problema no GitHub ou testar o app pelo TestFlight (seções 5 a 7).
 
@@ -49,8 +49,9 @@ Salvar esse valor também é permitido sem consentimento, de acordo com o artigo
 - **Login no Plex.** Para fazer o login, o app se conecta ao Plex (`plex.tv`, `clients.plex.tv`) e abre a página de login do Plex (`app.plex.tv`). O Plex recebe o que um app cliente do Plex costuma enviar: um identificador de cliente gerado aleatoriamente, o nome e a versão do app, o tipo de dispositivo (iPhone) e o sistema operacional (iOS). Você digita sua senha do Plex somente na página do Plex; o Mosaik nunca tem acesso a ela. O PIN de um usuário protegido do Plex Home é digitado no Mosaik; o app o envia ao Plex e não o salva.
 - **Conexão com o Plex.** Depois do login, o app usa seu token de acesso do Plex para consultar no Plex os usuários e os servidores da sua conta. Mais tarde, ele volta a consultar as informações do seu usuário do Plex e dos servidores, por exemplo quando você abre o app ou troca de rede. O app também pergunta ao Plex qual é o seu endereço IP, para saber se você está na mesma rede que seu servidor.
 - **Seus servidores Plex.** O app envia solicitações aos servidores Plex Media Server que você escolhe, para mostrar e sincronizar as bibliotecas, reproduzir e baixar mídia e salvar o progresso de reprodução, o status de assistido ou não assistido, as avaliações, os favoritos, as playlists, as coleções e a escolha da faixa de áudio e das legendas. A sincronização também é feita em segundo plano. Os servidores recebem seu token de acesso do Plex, o identificador de cliente, o nome e a versão do app, o tipo de dispositivo e a versão do iOS e, durante a reprodução, também dados técnicos, como o tempo de carregamento e o tipo de conexão de rede. Esses servidores são administrados por você ou pela pessoa que os compartilha com você. Se não for possível acessar um servidor diretamente, a conexão pode passar pelo serviço Relay do Plex.
-- **Imagens, trailers e extras.** O app carrega pôsteres, outras imagens e vídeos do seu servidor Plex. Alguns endereços fornecidos pelo servidor levam a outros servidores, por exemplo aos servidores de imagens do Plex ou ao provedor de um trailer; nesse caso, o app carrega essas imagens e esses vídeos de lá. O outro servidor fica sabendo o que é solicitado, mas não recebe seu token de acesso do Plex nem o identificador de cliente. Isso também vale para as fotos de perfil de usuários do Plex que não estão armazenadas no próprio Plex.
-- **Nomes de lugares e mapas da Apple.** O app mostra o nome do lugar onde uma foto foi tirada. Para isso, ele envia ao serviço de mapas da Apple a localização salva na foto, arredondada para uma precisão de cerca de um quilômetro, assim que você abre a foto. Nada é enviado no caso de fotos que você não abre ou pelas quais só passa rapidamente. Quando você abre as informações da foto ou o mapa grande, o app carrega da Apple a parte do mapa em torno do lugar exato onde a foto foi tirada; com isso, a Apple fica sabendo qual área é mostrada. Você pode desativar os dois recursos em **Ajustes › Privacidade › Lugares e mapas das fotos**. O app não envia à Apple a foto em si, o nome do arquivo, seus dados de login do Plex nem a localização do seu dispositivo.
+- **Seu servidor Jellyfin.** Se você criar um perfil para um servidor Jellyfin, o app se conecta somente ao endereço que você digita; o Plex não participa. Para fazer o login, ele envia seu nome de usuário e sua senha a esse servidor e não salva a senha. Com o Quick Connect, ele envia, em vez da senha, um identificador ligado ao código mostrado. O servidor também recebe o nome e a versão do app, o tipo de dispositivo (“iPhone”), informações sobre a versão do iOS, um identificador aleatório para cada perfil e, depois do login, o token de acesso que ele mesmo emitiu. O app envia solicitações a ele para mostrar e sincronizar as bibliotecas, também em segundo plano, e para reproduzir e baixar mídia. Durante a reprodução, informa ao servidor quais formatos de vídeo seu dispositivo reproduz, o que está sendo reproduzido, em que posição, se a reprodução está pausada e qual faixa de áudio e quais legendas foram escolhidas. Quando você altera o status de assistido, os favoritos, as playlists ou as coleções, ele também envia essas alterações e os nomes que você dá. O servidor é administrado por você ou pela pessoa que dá acesso a você. Se o endereço dele não for criptografado (`http://`), outras pessoas nas redes por onde a conexão passa podem ler esses dados, inclusive a senha; o app pergunta antes de usar um endereço assim.
+- **Imagens, trailers e extras do Plex.** O app carrega pôsteres, outras imagens e vídeos do seu servidor Plex. Alguns endereços fornecidos pelo servidor levam a outros servidores, por exemplo aos servidores de imagens do Plex ou ao provedor de um trailer; nesse caso, o app carrega essas imagens e esses vídeos de lá. O outro servidor fica sabendo o que é solicitado, mas não recebe seu token de acesso do Plex nem o identificador de cliente. Isso também vale para as fotos de perfil de usuários do Plex que não estão armazenadas no próprio Plex.
+- **Nomes de lugares e mapas da Apple.** O app mostra o nome do lugar onde uma foto foi tirada. Para isso, ele envia ao serviço de mapas da Apple a localização salva na foto, arredondada para uma precisão de cerca de um quilômetro, assim que você abre a foto. Nada é enviado no caso de fotos que você não abre ou pelas quais só passa rapidamente. Quando você abre as informações da foto ou o mapa grande, o app carrega da Apple a parte do mapa em torno do lugar exato onde a foto foi tirada; com isso, a Apple fica sabendo qual área é mostrada. Você pode desativar os dois recursos em **Ajustes › Privacidade › Lugares e mapas das fotos**. O app não envia à Apple a foto em si, o nome do arquivo, seus dados de login do Plex ou do Jellyfin nem a localização do seu dispositivo.
 
 Esses dados circulam entre seu dispositivo e os serviços e servidores mencionados; o desenvolvedor não os recebe. Cada um desses serviços e servidores também recebe seu endereço IP. Quem os administra é responsável pelo tratamento posterior; no caso da Apple, a responsável no Espaço Econômico Europeu é a Apple Distribution International Limited, na Irlanda. O Plex e a Apple também podem tratar dados nos EUA. As declarações deles explicam com que base isso acontece e por quanto tempo os dados são armazenados: [política de privacidade do Plex](https://www.plex.tv/about/privacy-legal/) (em inglês), [Mapas da Apple e privacidade](https://www.apple.com/legal/privacy/data/pt-br/apple-maps/) e [política de privacidade da Apple](https://www.apple.com/legal/privacy/br/).
 
@@ -58,22 +59,22 @@ Na medida em que o desenvolvedor for responsável por essas transmissões, elas 
 
 ### Dados no seu dispositivo
 
-- Nas Chaves do iOS (Keychain): seus dados de login do Plex (os tokens de acesso de cada perfil), o identificador de cliente aleatório e, se você criar um, o código de bloqueio do app. O código é salvo somente de forma protegida.
-- Os ajustes e os perfis, incluindo o nome do usuário do Plex e o nome e os endereços do servidor.
+- Nas Chaves do iOS (Keychain): seus dados de login do Plex ou do Jellyfin (os tokens de acesso de cada perfil), o identificador de cliente aleatório, um identificador aleatório próprio para cada perfil do Jellyfin e, se você criar um, o código de bloqueio do app. O código é salvo somente de forma protegida.
+- Os ajustes e os perfis, incluindo o nome do usuário do Plex ou do Jellyfin e o nome e os endereços do servidor.
 - Os filmes, episódios e outros vídeos que você baixa, com legendas, imagens e informações sobre o título.
 - O progresso de reprodução, a escolha da faixa de áudio e das legendas e as alterações no status de assistido ou não assistido que ainda não foram enviadas ao seu servidor.
 - As letras de músicas e os caches de dados das bibliotecas, imagens e prévias de vídeo. Os dados das bibliotecas também incluem o status de assistido ou não assistido e as avaliações e, no caso das fotos, a data e a hora em que foram tiradas, os dados da câmera e o lugar.
 
-O app salva e lê informações no seu dispositivo somente para oferecer os recursos que você usa (artigo 25, parágrafo 2, número 2, da TDDDG). O desenvolvedor não recebe esses dados. Se você fizer backup do iPhone, o backup contém os ajustes do app, incluindo o nome do usuário do Plex e os endereços do servidor, mas nenhum vídeo baixado.
+O app salva e lê informações no seu dispositivo somente para oferecer os recursos que você usa (artigo 25, parágrafo 2, número 2, da TDDDG). O desenvolvedor não recebe esses dados. Se você fizer backup do iPhone, o backup contém os ajustes do app, incluindo o nome do usuário do Plex ou do Jellyfin e os endereços do servidor, mas nenhum vídeo baixado.
 
-Você pode limpar os caches nos ajustes do app. Quando você apaga um perfil, o app remove do dispositivo os dados de login, os ajustes, os downloads e os caches desse perfil; não há uma função separada para sair da conta. Os cookies da página de login do Plex podem permanecer até você apagar o app.
+Você pode limpar os caches nos ajustes do app. Quando você apaga um perfil, o app remove do dispositivo os dados de login, os ajustes, os downloads e os caches desse perfil; não há uma função separada para sair da conta. No caso de um perfil do Jellyfin, o app também encerra a sessão no servidor, se conseguir se conectar a ele. Os cookies da página de login do Plex podem permanecer até você apagar o app.
 
-Quando você apaga o app, o iOS remove os arquivos e os ajustes dele, mas alguns dados podem permanecer nas Chaves. Se você instalar o Mosaik novamente mais tarde, o app remove os dados de login antigos na primeira vez que for aberto. Para que seus dados de login desapareçam imediatamente do dispositivo, apague primeiro todos os perfis em **Ajustes › Gerenciar perfis** e depois o app; assim, resta no máximo o identificador de cliente aleatório. O acesso em si continua válido no Plex até você revogá-lo na sua conta do Plex.
+Quando você apaga o app, o iOS remove os arquivos e os ajustes dele, mas alguns dados podem permanecer nas Chaves. Se você instalar o Mosaik novamente mais tarde, o app remove os dados de login antigos na primeira vez que for aberto. Para que seus dados de login desapareçam imediatamente do dispositivo, apague primeiro todos os perfis em **Ajustes › Gerenciar perfis** e depois o app; assim, resta no máximo o identificador de cliente aleatório. O acesso em si continua válido no Plex até você revogá-lo na sua conta do Plex. Em um servidor Jellyfin, ele termina quando você apaga o perfil; se não foi possível se conectar ao servidor nesse momento, o administrador dele pode remover o acesso em “Dispositivos”.
 
 ### Permissões
 
 - O **Face ID** (Touch ID em alguns iPhones) desbloqueia um perfil se você ativar o bloqueio do app para ele. A verificação é feita pelo iOS; o app não recebe dados biométricos, somente o resultado.
-- O **acesso à rede local** permite que o app se conecte diretamente a um servidor Plex na sua rede.
+- O **acesso à rede local** permite que o app se conecte diretamente a um servidor Plex ou Jellyfin na sua rede.
 
 O app não acessa a localização do seu dispositivo, a câmera, o microfone nem as fotos do seu iPhone.
 
@@ -91,11 +92,11 @@ A caixa de e-mail é mantida pela Heinlein Hosting GmbH, Schwedter Straße 8/9A,
 
 ## 7. Relatos no GitHub
 
-Os relatos de erros, o feedback e as perguntas são atendidos em um [repositório público do GitHub](https://github.com/mosaikplayer/mosaik-player-ios). O que você escreve lá é público. Para sua conta do GitHub e o tratamento feito pelo GitHub, vale a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement). O desenvolvedor lê e modera as mensagens e responde a elas; a base legal é o artigo 6, parágrafo 1, alínea f), do RGPD (interesse em atender aos relatos). Não publique lá tokens do Plex, endereços de servidores nem outros dados pessoais; essas informações são removidas assim que são notadas.
+Os relatos de erros, o feedback e as perguntas são atendidos em um [repositório público do GitHub](https://github.com/mosaikplayer/mosaik-player-ios). O que você escreve lá é público. Para sua conta do GitHub e o tratamento feito pelo GitHub, vale a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement). O desenvolvedor lê e modera as mensagens e responde a elas; a base legal é o artigo 6, parágrafo 1, alínea f), do RGPD (interesse em atender aos relatos). Não publique lá tokens de acesso, endereços de servidores nem outros dados pessoais; essas informações são removidas assim que são notadas.
 
 ## 8. Seus direitos
 
-Como titular dos dados, você tem, perante o controlador, o direito de acesso (artigo 15 do RGPD), de retificação (artigo 16), de exclusão (artigo 17), de limitação do tratamento (artigo 18) e de portabilidade dos dados (artigo 20). Para exercer esses direitos, escreva para o endereço indicado acima. Para dados que estão com o Plex, a Apple ou o GitHub, entre em contato com essas empresas; para dados em um servidor Plex que alguém compartilha com você, entre em contato com essa pessoa.
+Como titular dos dados, você tem, perante o controlador, o direito de acesso (artigo 15 do RGPD), de retificação (artigo 16), de exclusão (artigo 17), de limitação do tratamento (artigo 18) e de portabilidade dos dados (artigo 20). Para exercer esses direitos, escreva para o endereço indicado acima. Para dados que estão com o Plex, a Apple ou o GitHub, entre em contato com essas empresas; para dados em um servidor Plex ou Jellyfin que alguém compartilha com você, entre em contato com essa pessoa.
 
 **Direito de oposição (artigo 21 do RGPD):** quando um tratamento se baseia no artigo 6, parágrafo 1, alínea f), do RGPD, você pode se opor a ele a qualquer momento, por motivos relacionados à sua situação particular. Para se opor à consulta de nomes de lugares e mapas na Apple, desative-a nos ajustes do app.
 
@@ -103,7 +104,7 @@ Você também tem o direito de apresentar uma reclamação a uma autoridade de p
 
 ## 9. Outras informações
 
-- Você não tem a obrigação de fornecer dados pessoais. Sem o login no Plex, porém, o app não pode reproduzir sua mídia.
+- Você não tem a obrigação de fornecer dados pessoais. Sem o login no Plex ou em um servidor Jellyfin, porém, o app não pode reproduzir sua mídia.
 - Não há tomada de decisão automatizada nem perfilamento (artigo 22 do RGPD).
 - O Mosaik não se destina a crianças e não coleta conscientemente dados de crianças.
 
