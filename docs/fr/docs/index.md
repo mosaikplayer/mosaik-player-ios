@@ -49,5 +49,5 @@ Mosaik n’a pas de bouton de déconnexion. Pour que vos informations de connexi
 Sur la même page :
 
 - **Adresse personnalisée :** saisissez l’adresse du serveur si Mosaik ne trouve pas de connexion directe par ses propres moyens. Mosaik essaie cette adresse en premier et ne la conserve que si c’est bien ce serveur qui répond.
-- **Se reconnecter à Plex :** connectez-vous de nouveau quand le serveur refuse les informations de connexion du profil. Toutes les données du profil sont conservées.
+- **S’identifier à nouveau :** connectez-vous de nouveau quand le serveur refuse les informations de connexion du profil. Toutes les données du profil sont conservées.
 - **Rétablir la connexion au serveur :** vérifiez de nouveau la connexion.
