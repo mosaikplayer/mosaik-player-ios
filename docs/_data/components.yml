@@ -1,27 +1,33 @@
 # The components of the current build, in the order of the page /source/.
 - name: AetherEngine
-  version: "7.53.1"
+  version: "7.87.0"
   license: LGPL-3.0 with Apple Store / DRM Exception
   upstream: superuser404notfound/AetherEngine
-  url: https://github.com/superuser404notfound/AetherEngine/tree/0839aeee18dd0818c5c307a3c5ecba8ea3161b22
+  url: https://github.com/superuser404notfound/AetherEngine/tree/5e6a6ca964baa62ad8131952d6800f842d9d5b8d
+  changed: true
+- name: Anime4K
+  version: "7684e95"
+  license: MIT
+  upstream: bloc97/Anime4K
+  url: https://github.com/bloc97/Anime4K/tree/7684e9586f8dcc738af08a1cdceb024cc184f426
   changed: true
 - name: FFmpegBuild
-  version: "3.11.1"
+  version: "4.4.0"
   license: LGPL-2.1-or-later
   upstream: superuser404notfound/FFmpegBuild
-  url: https://github.com/superuser404notfound/FFmpegBuild/tree/6b5d084664234649c258248d16111dbac64684be
+  url: https://github.com/superuser404notfound/FFmpegBuild/tree/a3f67010553d887dbd92d27f928d03007f941391
   changed: true
 - name: FFmpeg
-  version: "8.1.3"
+  version: "9.1"
   license: LGPL-2.1-or-later
   upstream: FFmpeg/FFmpeg
-  url: https://github.com/FFmpeg/FFmpeg/tree/1041abdc962f4cc4f394aa8de9dc5236c0c3b9e7
+  url: https://github.com/FFmpeg/FFmpeg/tree/74e4393595cf2b5857f0da925c4e0dd74ea306e5
   changed: true
 - name: dav1d
-  version: "1.5.4"
+  version: "1.5.5"
   license: BSD-2-Clause
   upstream: videolan/dav1d
-  url: https://github.com/videolan/dav1d/tree/54706fc6bc0cdecab7e9593974a4039cc038fca7
+  url: https://github.com/videolan/dav1d/tree/6c7bee685677fd997a431302be4fea8ea4017606
   changed: false
 - name: zimg
   version: "3.0.6"
@@ -30,16 +36,16 @@
   url: https://github.com/sekrit-twc/zimg/tree/f819b14e8f39d1282400b0d9543e8ef73c1b2bbd
   changed: false
 - name: libzvbi
-  version: "0.2.46"
+  version: "0.2.47"
   license: LGPL-2.1-or-later / MIT
   upstream: zapping-vbi/zvbi
-  url: https://github.com/zapping-vbi/zvbi/tree/34bb6f660c5c1bacd4a66cc7b22311e4ca3c1ab5
+  url: https://github.com/zapping-vbi/zvbi/tree/a6d4b371440e1e43952b8cb2fab0050f1249e23a
   changed: true
 - name: LibDovi
-  version: "2.1.0"
+  version: "2.3.0"
   license: MIT
   upstream: superuser404notfound/LibDovi
-  url: https://github.com/superuser404notfound/LibDovi/tree/0d7cce1d6836a30d13a3a2326e50a153af53f014
+  url: https://github.com/superuser404notfound/LibDovi/tree/7af1242159484b6954aec4a8d7ced1ede10acc2c
   changed: true
 - name: libdovi / dolby_vision
   version: "3.4.0"
@@ -47,12 +53,6 @@
   upstream: quietvoid/dovi_tool
   url: https://github.com/quietvoid/dovi_tool/tree/d1abe0e27ff2c7ab3339614d06db9f8a058af6b2
   changed: false
-- name: LibTrueHD
-  version: "3.1.0"
-  license: MIT / Apache-2.0
-  upstream: superuser404notfound/LibTrueHD
-  url: https://github.com/superuser404notfound/LibTrueHD/tree/73bee84d7ac7b8619db570e36490b92761fe91a6
-  changed: true
 - name: Rust runtime
   version: "1.98.1"
   license: MIT / Apache-2.0 with LLVM exception / Unicode-3.0
