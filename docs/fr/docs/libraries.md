@@ -15,7 +15,7 @@ description: Les cinq onglets, et comment afficher, trier et filtrer une bibliot
 
 Touchez le bouton de la bibliothèque, en haut à gauche, pour choisir une seule bibliothèque ou l’entrée qui les réunit toutes, comme **Tous les films**. Dans un nouveau profil, chaque onglet s’ouvre sur cette entrée commune.
 
-Pour réorganiser ou masquer des onglets, ouvrez **Réglages › Interface › Ordre des onglets**.
+Pour réorganiser ou masquer des onglets, ouvrez **Réglages › Ordre des onglets**.
 
 ## Modes {#modes}
 

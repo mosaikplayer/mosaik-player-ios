@@ -15,7 +15,7 @@ description: Die fünf Tabs und wie du eine Mediathek ansiehst, sortierst, filte
 
 Tippe oben links auf die Mediathektaste, um eine einzelne Mediathek oder den gemeinsamen Eintrag zu wählen, zum Beispiel **Alle Filme**. In einem neuen Profil ist in jedem Tab zuerst der gemeinsame Eintrag ausgewählt.
 
-Um Tabs neu anzuordnen oder auszublenden, öffne **Einstellungen › Darstellung › Tab-Reihenfolge**.
+Um Tabs neu anzuordnen oder auszublenden, öffne **Einstellungen › Tab-Reihenfolge**.
 
 ## Modi {#modes}
 

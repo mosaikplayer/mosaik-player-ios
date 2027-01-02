@@ -72,7 +72,7 @@ features:
       Each profile has its own privacy options under Settings › Privacy. The lock and the privacy blur are off until you turn them on.
 
       - Face ID or Touch ID, a 4- or 6-digit passcode, or both
-      - Privacy blur hides the app's content in the app switcher
+      - Privacy Blur hides the app's content in the app switcher
       - The lock returns whenever you leave the app
       - After five wrong passcodes, Mosaik makes you wait
     screenshot: { light: /assets/site/placeholder-light.svg, dark: /assets/site/placeholder-dark.svg, alt: "", width: 1206, height: 2622 }

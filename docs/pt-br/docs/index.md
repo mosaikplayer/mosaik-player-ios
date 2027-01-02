@@ -43,7 +43,7 @@ Um perfil é um usuário em um servidor, com as bibliotecas que você selecionou
 
 - **Trocar de perfil ou adicionar um:** toque na foto do perfil, no canto superior direito, e depois em **Trocar de perfil**. A janela que aparece tem o botão **Adicionar**.
 - **Mudar o nome de um perfil ou as bibliotecas dele:** abra **Ajustes**. O cartão no topo tem **Alterar nome do perfil** e **Escolher bibliotecas**.
-- **Apagar um perfil:** **Ajustes › Gerenciar perfis › Apagar perfil atual**. Isso remove do iPhone os dados de login, os ajustes, os dados em cache e os downloads do perfil. Nada muda no seu servidor.
+- **Apagar um perfil:** abra **Ajustes › Gerenciar perfis** e toque na lixeira ao lado do perfil. Isso remove do iPhone os dados de login, os ajustes, os dados em cache e os downloads do perfil. Nada muda no seu servidor.
 
 Não é possível mudar o usuário nem o servidor de um perfil. Para outro usuário ou outro servidor, adicione um perfil.
 

@@ -15,7 +15,7 @@ description: Las cinco pestañas y cómo ver, ordenar, filtrar y buscar en una b
 
 Toca el botón de la biblioteca, arriba a la izquierda, para elegir una sola biblioteca o la opción que las reúne todas, por ejemplo **Todas las películas**. En un perfil nuevo, cada pestaña se abre con esa opción.
 
-Para cambiar el orden de las pestañas u ocultarlas, abre **Ajustes › Interfaz › Orden de pestañas**.
+Para cambiar el orden de las pestañas u ocultarlas, abre **Ajustes › Orden de pestañas**.
 
 ## Modos {#modes}
 

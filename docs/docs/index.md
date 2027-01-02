@@ -43,7 +43,7 @@ A profile is one user on one server with the libraries you selected. Each profil
 
 - **Switch or add a profile:** tap the profile picture at the top right, then **Switch Profile**. The sheet has an **Add** button.
 - **Rename a profile or change its libraries:** open **Settings**. The card at the top has **Change Profile Name** and **Select Libraries**.
-- **Delete a profile:** **Settings › Manage Profiles › Delete Current Profile**. This removes the profile's sign-in, settings, cached data and downloads from the iPhone. Your server is not changed.
+- **Delete a profile:** open **Settings › Manage Profiles** and tap the trash button next to the profile. This removes the profile's sign-in, settings, cached data and downloads from the iPhone. Your server is not changed.
 
 The user and the server of a profile cannot be changed. For another user or server, add a profile.
 
@@ -63,5 +63,5 @@ On the same page:
 
 - **Custom Address**, for Plex: enter the server's address if Mosaik does not find a direct connection by itself. Mosaik tries this address first and keeps it only when the same server answers.
 - **Address**, for Jellyfin: change it when your server has a new one. Mosaik keeps it only when the same server answers.
-- **Re-authenticate:** sign in again when the server rejects the profile's sign-in. All data of the profile is kept.
+- **Reauthenticate:** sign in again when the server rejects the profile's sign-in. All data of the profile is kept.
 - **Reconnect:** check the connection again.

@@ -15,7 +15,7 @@ description: The five tabs, and how to view, sort, filter and search a library.
 
 Tap the library button at the top left to choose one library, or the combined entry such as **All Movies**. A new profile opens every tab on its combined entry.
 
-To reorder or hide tabs, open **Settings › Interface › Tab Order**.
+To reorder or hide tabs, open **Settings › Tab Order**.
 
 ## Modes
 
@@ -31,7 +31,7 @@ Photos has **Timeline**, **Collections** and **Playlists**. Music's Browse mode 
 ## View, sort and filter
 
 - **View:** the grid button at the top right offers **List**, **Tiny**, **Small**, **Medium** and **Large**. Some pages offer fewer sizes. Explore, for example, has only **Tiny**, **Small** and **Medium**.
-- **Sort:** choose a sort order such as Title, Release date, Date added or Duration. Tap the selected order again to reverse it.
+- **Sort:** choose a sort order such as Title, Release Date, Date Added or Duration. Tap the selected order again to reverse it.
 - **A–Z bar:** when a library with many titles is sorted by title, a bar at the edge jumps to a letter.
 - **Filter:** narrow Movies and Videos by watch status, genre, release date, rating, cast and crew, resolution, audio or subtitle language, HDR and more. Series and Music have their own filters. Some filters, such as genre and language, allow several values and can match any (**OR**) or all (**AND**) of them.
 - **Search:** the magnifier searches the current tab.

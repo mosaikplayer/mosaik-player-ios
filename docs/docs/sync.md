@@ -16,7 +16,7 @@ Mosaik keeps a copy of your library data on the iPhone. This makes grids, filter
 ## When it runs
 
 - **After setup:** Metadata Sync starts right away.
-- **By itself:** once a day at a time iOS chooses, while the iPhone is charging and online. Metadata Sync runs first, then Artwork Sync and Black Bar Detection. Under **Settings › Library Sync**, the three switches under **Schedules Sync** turn each process on or off. All are on at first.
+- **By itself:** once a day at a time iOS chooses, while the iPhone is charging and online. Metadata Sync runs first, then Artwork Sync and Black Bar Detection. Under **Settings › Library Sync**, the three switches under **Scheduled Sync** turn each process on or off. All are on at first.
 - **By hand:** open a process under **Sync Processes** and tap **Run Now**. The page shows the progress and the last runs. **Cancel** stops a run.
 - **For the libraries you are looking at:** pull down in the library. This runs only Metadata Sync. In Photos, it covers all photo libraries.
 
@@ -42,11 +42,11 @@ You can download movies, episodes, whole seasons and the videos in the Videos ta
 
 | Setting | What it does |
 | --- | --- |
-| WiFi only | Downloads only over Wi-Fi. On at first. |
+| Wi-Fi Only | Downloads only over Wi-Fi. On at first. |
 | Simultaneous Downloads | One, two or three at the same time. One at first. |
-| Maximum storage | Pauses downloads before they use more storage than you choose here. No limit at first. |
-| Keep free | Pauses downloads before the free storage on the iPhone falls below the amount you choose here. No limit at first. |
-| Delete after watched | Deletes a download after you have watched it. Off at first. |
+| Maximum Storage | Pauses downloads before they use more storage than you choose here. No limit at first. |
+| Keep Free | Pauses downloads before the free storage on the iPhone falls below the amount you choose here. No limit at first. |
+| Delete After Watched | Deletes a download after you have watched it. Off at first. |
 
 **Download Queue** on the same page shows what is still downloading. You can pause, resume or cancel it there. **Manage Downloads** lists the finished downloads and the storage they use. You can delete one or all of them there.
 

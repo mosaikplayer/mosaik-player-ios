@@ -15,7 +15,7 @@ description: As cinco abas e como ver, ordenar e filtrar uma biblioteca e fazer 
 
 Toque no botão da biblioteca, no canto superior esquerdo, para escolher uma só biblioteca ou a opção que reúne todas, como **Todos os filmes**. Em um perfil novo, todas as abas abrem com essa opção.
 
-Para reordenar ou ocultar abas, abra **Ajustes › Interface › Ordem das abas**.
+Para reordenar ou ocultar abas, abra **Ajustes › Ordem das abas**.
 
 ## Modos {#modes}
 

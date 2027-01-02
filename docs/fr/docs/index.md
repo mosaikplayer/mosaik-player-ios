@@ -43,7 +43,7 @@ Un profil correspond à un utilisateur sur un serveur, avec les bibliothèques q
 
 - **Changer de profil ou en ajouter un :** touchez la photo de profil en haut à droite, puis **Changer de profil**. La page qui s’ouvre contient un bouton **Ajouter**.
 - **Renommer un profil ou modifier ses bibliothèques :** ouvrez **Réglages**. La carte du haut contient **Modifier le nom du profil** et **Bibliothèques**.
-- **Supprimer un profil :** **Réglages › Gérer les profils › Supprimer le profil actuel**. Les informations de connexion, les réglages, les données en cache et les téléchargements du profil sont alors supprimés de l’iPhone. Votre serveur n’est pas modifié.
+- **Supprimer un profil :** ouvrez **Réglages › Gérer les profils** et touchez la corbeille à côté du profil. Les informations de connexion, les réglages, les données en cache et les téléchargements du profil sont alors supprimés de l’iPhone. Votre serveur n’est pas modifié.
 
 L’utilisateur et le serveur d’un profil ne peuvent pas être modifiés. Pour un autre utilisateur ou un autre serveur, ajoutez un profil.
 

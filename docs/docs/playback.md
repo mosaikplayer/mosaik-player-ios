@@ -49,7 +49,7 @@ The player has no speed control and no sleep timer.
 - The button shows for 5 seconds, and again whenever the controls are visible.
 - If a scene follows the credits, **Skip Credits** jumps to it.
 - If nothing follows the credits, **Skip Credits** marks the video as watched and starts the next item in the queue. Without a next item, the button does not appear.
-- To turn the buttons off, use **Show “Skip Intro and Credits” button** under **Settings › Playback**.
+- To turn the buttons off, use **Show “Skip Intro and Credits” Button** under **Settings › Playback**.
 
 ### Audio and subtitles
 
@@ -79,9 +79,9 @@ Three switches under **Settings › Playback** decide what happens when you leav
 
 | Setting | When on |
 | --- | --- |
-| Use iOS-wide playback UI | Video and music appear on the Lock Screen and in Control Center, with their controls. |
-| Auto background play | Sound continues when you leave the app or lock the iPhone. |
-| Auto picture in picture | A playing video continues in a small window when you leave the app. |
+| Use iOS-Wide Playback UI | Video and music appear on the Lock Screen and in Control Center, with their controls. |
+| Auto Background Play | Sound continues when you leave the app or lock the iPhone. |
+| Auto Picture in Picture | A playing video continues in a small window when you leave the app. |
 
 Each switch needs the one above it. Turning one off also turns off the ones below.
 

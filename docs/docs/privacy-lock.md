@@ -11,7 +11,7 @@ Under **Settings › Privacy**, each profile can be locked. These three switches
 | --- | --- |
 | Face ID or Touch ID | Unlocks the profile with the iPhone's sensor. |
 | Passcode | Unlocks the profile with a passcode of 4 or 6 digits. |
-| Privacy blur | Hides the app's content in the app switcher. |
+| Privacy Blur | Hides the app's content in the app switcher. |
 
 - With both Face ID or Touch ID and a passcode on, Mosaik asks for both, one after the other.
 - The lock returns when you leave the app.
@@ -22,7 +22,7 @@ A forgotten passcode cannot be reset.
 
 Without the passcode, you cannot open this profile again:
 
-- **If you can open another profile:** tap **Settings › Manage Profiles › Add Profile** and set up a new profile for the same user. Your other profiles stay. **Delete on device Profiles** in the same place also removes the locked one.
+- **If you can open another profile:** tap **Settings › Manage Profiles › Add Profile** and set up a new profile for the same user. Your other profiles stay. **Delete On-Device Profiles** in the same place also removes the locked one.
 - **If Mosaik opens with the locked profile:** delete the app and install it again.
 
 Deleting all profiles or the app removes every profile and its downloads from the iPhone. Your server and its libraries are not affected.
@@ -37,7 +37,7 @@ Deleting a profile removes all of this from the iPhone. If you delete only the a
 
 ## What leaves the iPhone
 
-Mosaik connects to Plex and to the Plex servers you choose, or for a Jellyfin profile only to the address of your Jellyfin server. With Plex, some trailers and pictures load from other servers that Plex points to. When you open a photo with a location, Mosaik sends the approximate location to Apple Maps to show the name of the place, and the photo's info shows a map of the area. **Photo places and maps** under **Settings › Privacy** turns both off.
+Mosaik connects to Plex and to the Plex servers you choose, or for a Jellyfin profile only to the address of your Jellyfin server. With Plex, some trailers and pictures load from other servers that Plex points to. When you open a photo with a location, Mosaik sends the approximate location to Apple Maps to show the name of the place, and the photo's info shows a map of the area. **Photo Places and Maps** under **Settings › Privacy** turns both off.
 
 Mosaik has no analytics, no advertising and no server run by the developer. The [privacy policy](/privacy/) has more about your data.
 

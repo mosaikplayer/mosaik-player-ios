@@ -43,7 +43,7 @@ Ein Profil gehört zu einer Person und einem Server und umfasst die Mediatheken,
 
 - **Profil wechseln oder hinzufügen:** Tippe oben rechts auf das Profilbild und dann auf **Profil wechseln**. Dort gibt es auch die Taste **Hinzufügen**.
 - **Profil umbenennen oder seine Mediatheken ändern:** Öffne die **Einstellungen**. Auf der Karte ganz oben findest du **Profilnamen ändern** und **Mediatheken wählen**.
-- **Profil löschen:** **Einstellungen › Profile verwalten › Aktuelles Profil löschen**. Das entfernt die Anmeldung, die Einstellungen, die gespeicherten Daten und die Downloads des Profils vom iPhone. Dein Server wird nicht verändert.
+- **Profil löschen:** Öffne **Einstellungen › Profile verwalten** und tippe auf den Papierkorb neben dem Profil. Das entfernt die Anmeldung, die Einstellungen, die gespeicherten Daten und die Downloads des Profils vom iPhone. Dein Server wird nicht verändert.
 
 Die Person und der Server eines Profils lassen sich nicht ändern. Lege für eine andere Person oder einen anderen Server ein weiteres Profil an.
 
