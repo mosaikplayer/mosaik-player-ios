@@ -22,7 +22,7 @@ Não é possível redefinir um código esquecido.
 
 Sem o código, você não consegue mais abrir o perfil:
 
-- **Se você conseguir abrir outro perfil:** toque em **Ajustes › Gerenciar perfis › Adicionar perfil** e configure um novo perfil para o mesmo usuário. Seus outros perfis são mantidos. **Apagar todos os perfis**, no mesmo lugar, remove também o perfil bloqueado.
+- **Se você conseguir abrir outro perfil:** toque em **Ajustes › Gerenciar perfis › Adicionar perfil** e configure um novo perfil para o mesmo usuário. Seus outros perfis são mantidos. **Apagar perfis deste dispositivo**, no mesmo lugar, remove também o perfil bloqueado.
 - **Se o Mosaik abrir com o perfil bloqueado:** apague o app e instale-o novamente.
 
 Apagar todos os perfis ou o app remove do iPhone todos os perfis e os downloads deles. Seu servidor e as bibliotecas dele não são afetados.

@@ -22,7 +22,7 @@ A forgotten passcode cannot be reset.
 
 Without the passcode, you cannot open this profile again:
 
-- **If you can open another profile:** tap **Settings › Manage Profiles › Add Profile** and set up a new profile for the same user. Your other profiles stay. **Delete all Profiles** in the same place also removes the locked one.
+- **If you can open another profile:** tap **Settings › Manage Profiles › Add Profile** and set up a new profile for the same user. Your other profiles stay. **Delete on device Profiles** in the same place also removes the locked one.
 - **If Mosaik opens with the locked profile:** delete the app and install it again.
 
 Deleting all profiles or the app removes every profile and its downloads from the iPhone. Your server and its libraries are not affected.

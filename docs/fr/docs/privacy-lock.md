@@ -22,7 +22,7 @@ Un code oublié ne peut pas être réinitialisé.
 
 Sans le code, vous ne pouvez plus ouvrir ce profil :
 
-- **Si vous pouvez ouvrir un autre profil :** touchez **Réglages › Gérer les profils › Ajouter un profil** et configurez un nouveau profil pour le même utilisateur. Vos autres profils sont conservés. Au même endroit, **Supprimer tous les profils** supprime aussi le profil verrouillé.
+- **Si vous pouvez ouvrir un autre profil :** touchez **Réglages › Gérer les profils › Ajouter un profil** et configurez un nouveau profil pour le même utilisateur. Vos autres profils sont conservés. Au même endroit, **Supprimer les profils de cet appareil** supprime aussi le profil verrouillé.
 - **Si Mosaik s’ouvre sur le profil verrouillé :** supprimez l’app, puis réinstallez-la.
 
 Si vous supprimez tous les profils ou l’app, tous les profils et leurs téléchargements sont supprimés de l’iPhone. Votre serveur et ses bibliothèques ne sont pas concernés.

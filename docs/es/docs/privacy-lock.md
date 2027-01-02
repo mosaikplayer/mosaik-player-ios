@@ -22,7 +22,7 @@ Un código olvidado no se puede restablecer.
 
 Sin el código no puedes volver a abrir este perfil:
 
-- **Si puedes abrir otro perfil:** toca **Ajustes › Gestionar perfiles › Añadir perfil** y configura un perfil nuevo para el mismo usuario. Tus otros perfiles se conservan. **Eliminar todos los perfiles**, en el mismo lugar, elimina también el perfil bloqueado.
+- **Si puedes abrir otro perfil:** toca **Ajustes › Gestionar perfiles › Añadir perfil** y configura un perfil nuevo para el mismo usuario. Tus otros perfiles se conservan. **Eliminar perfiles de este dispositivo**, en el mismo lugar, elimina también el perfil bloqueado.
 - **Si Mosaik se abre con el perfil bloqueado:** elimina la app y vuelve a instalarla.
 
 Si eliminas todos los perfiles o la app, se eliminan del iPhone todos los perfiles y sus descargas. Tu servidor y sus bibliotecas no se ven afectados.

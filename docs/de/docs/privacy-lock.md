@@ -22,7 +22,7 @@ Ein vergessener Code lässt sich nicht zurücksetzen.
 
 Ohne den Code kannst du dieses Profil nicht mehr öffnen:
 
-- **Wenn du ein anderes Profil öffnen kannst:** Tippe auf **Einstellungen › Profile verwalten › Profil hinzufügen** und richte ein neues Profil für dieselbe Person ein. Deine anderen Profile bleiben erhalten. **Alle Profile löschen** an derselben Stelle entfernt auch das gesperrte Profil.
+- **Wenn du ein anderes Profil öffnen kannst:** Tippe auf **Einstellungen › Profile verwalten › Profil hinzufügen** und richte ein neues Profil für dieselbe Person ein. Deine anderen Profile bleiben erhalten. **Profile auf diesem Gerät löschen** an derselben Stelle entfernt auch das gesperrte Profil.
 - **Wenn sich Mosaik mit dem gesperrten Profil öffnet:** Lösche die App und installiere sie neu.
 
 Löschst du alle Profile oder die App, werden alle Profile und ihre Downloads vom iPhone entfernt. Dein Server und seine Mediatheken sind davon nicht betroffen.
